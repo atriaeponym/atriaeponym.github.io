@@ -132,6 +132,16 @@
         "Stannar på enheten"
       ],
       "tagline": "För anställda i den franska privata sektorn: era pensionsbesked kontrollerade år för år mot de officiella tabellerna, kvartal och poäng omräknade, avvikelser hittade på några sekunder. Inget lämnar er enhet."
+    },
+    "squashcall": {
+      "tagline": "Professionell squash live: ställning poäng för poäng, lottningar, världsranking och tips. Gratis, utan reklam.",
+      "features": [
+        "Liveställning",
+        "Lottningar och resultat",
+        "Favoritspelare",
+        "Tips",
+        "Världsranking"
+      ]
     }
   }
 }

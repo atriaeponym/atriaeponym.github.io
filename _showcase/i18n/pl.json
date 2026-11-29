@@ -132,6 +132,16 @@
         "Nic nie opuszcza urządzenia"
       ],
       "tagline": "Dla pracowników sektora prywatnego we Francji: wyciągi emerytalne sprawdzane rok po roku według oficjalnych tabel, kwartały i punkty przeliczone, nieprawidłowości wykryte w kilka sekund. Nic nie opuszcza urządzenia."
+    },
+    "squashcall": {
+      "tagline": "Zawodowy squash na żywo: wynik punkt po punkcie, drabinki, ranking światowy i typy. Za darmo, bez reklam.",
+      "features": [
+        "Wynik na żywo",
+        "Drabinki i wyniki",
+        "Ulubieni zawodnicy",
+        "Typy",
+        "Ranking światowy"
+      ]
     }
   }
 }

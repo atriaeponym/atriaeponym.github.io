@@ -43,7 +43,7 @@ CATEGORY = {"familypocket": "FinanceApplication", "speedgps": "TravelApplication
             "dicteednb": "EducationalApplication", "parfumpocket": "ShoppingApplication",
             "stockcockpit": "FinanceApplication", "soundcatch": "MultimediaApplication",
             "diapo": "MultimediaApplication", "phototheque": "MultimediaApplication", "impostorshield": "SecurityApplication",
-            "assistantretraite": "FinanceApplication"}
+            "assistantretraite": "FinanceApplication", "squashcall": "SportsApplication"}
 PLATFORMS = ("android", "iphone", "mac")
 
 TEXT = {

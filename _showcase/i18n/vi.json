@@ -132,6 +132,16 @@
         "Ở lại trên thiết bị"
       ],
       "tagline": "Dành cho người làm công trong khu vực tư nhân tại Pháp: bảng kê hưu trí của quý vị được kiểm tra từng năm theo biểu chuẩn chính thức, tính lại quý và điểm, phát hiện sai lệch trong vài giây. Không gì rời khỏi thiết bị của quý vị."
+    },
+    "squashcall": {
+      "tagline": "Squash chuyên nghiệp trực tiếp: tỉ số từng điểm, nhánh đấu, bảng xếp hạng thế giới và dự đoán. Miễn phí, không quảng cáo.",
+      "features": [
+        "Tỉ số trực tiếp",
+        "Nhánh đấu và kết quả",
+        "Tay vợt yêu thích",
+        "Dự đoán",
+        "Xếp hạng thế giới"
+      ]
     }
   }
 }

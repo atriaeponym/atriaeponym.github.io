@@ -659,6 +659,50 @@
           "url": "assistant-retraite/privacy/"
         }
       ]
+    },
+    {
+      "id": "squashcall",
+      "name": "Squash Call",
+      "icon": "icons/squashcall.png",
+      "tagline": {
+        "fr": "Le squash professionnel en direct : score point par point, tableaux, classement mondial et pronostics. Gratuit, sans pub.",
+        "en": "Professional squash live: point-by-point scores, draws, world ranking and predictions. Free, no ads."
+      },
+      "features": {
+        "fr": [
+          "Score en direct",
+          "Tableaux et résultats",
+          "Joueurs favoris",
+          "Pronostics",
+          "Classement mondial"
+        ],
+        "en": [
+          "Live score",
+          "Draws and results",
+          "Favourite players",
+          "Predictions",
+          "World ranking"
+        ]
+      },
+      "more_features": false,
+      "platforms": [
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "soon"
+        },
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "soon"
+        }
+      ],
+      "more": "squashcall/",
+      "privacy": [
+        {
+          "url": "squashcall/privacy/"
+        }
+      ]
     }
   ]
 }

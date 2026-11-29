@@ -132,6 +132,16 @@
         "Blijft op uw toestel"
       ],
       "tagline": "Voor werknemers in de Franse private sector: uw pensioenoverzichten jaar na jaar gecontroleerd met de officiële tabellen, kwartalen en punten herberekend, afwijkingen in enkele seconden gevonden. Niets verlaat uw toestel."
+    },
+    "squashcall": {
+      "tagline": "Professioneel squash live: score punt voor punt, schema's, wereldranglijst en voorspellingen. Gratis, zonder reclame.",
+      "features": [
+        "Live score",
+        "Schema's en uitslagen",
+        "Favoriete spelers",
+        "Voorspellingen",
+        "Wereldranglijst"
+      ]
     }
   }
 }

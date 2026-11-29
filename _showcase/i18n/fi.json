@@ -132,6 +132,16 @@
         "Pysyy laitteella"
       ],
       "tagline": "Ranskan yksityisen sektorin palkansaajille: eläkeotteenne tarkistetaan vuosi vuodelta virallisia taulukoita vasten, neljännekset ja pisteet lasketaan uudelleen, poikkeamat löytyvät sekunneissa. Mikään ei lähde laitteeltanne."
+    },
+    "squashcall": {
+      "tagline": "Ammattilaissquash suorana: tilanne piste pisteeltä, kaaviot, maailmanranking ja veikkaukset. Ilmainen, ei mainoksia.",
+      "features": [
+        "Suora tilanne",
+        "Kaaviot ja tulokset",
+        "Suosikkipelaajat",
+        "Veikkaukset",
+        "Maailmanranking"
+      ]
     }
   }
 }

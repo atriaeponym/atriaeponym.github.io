@@ -132,6 +132,16 @@
         "Nada sai do aparelho"
       ],
       "tagline": "Para empregados do setor privado na França: seus extratos de aposentadoria conferidos ano a ano com as tabelas oficiais, trimestres e pontos recalculados, anomalias encontradas em segundos. Nada sai do seu aparelho."
+    },
+    "squashcall": {
+      "tagline": "O squash profissional ao vivo: placar ponto a ponto, chaves, ranking mundial e palpites. Grátis, sem anúncios.",
+      "features": [
+        "Placar ao vivo",
+        "Chaves e resultados",
+        "Jogadores favoritos",
+        "Palpites",
+        "Ranking mundial"
+      ]
     }
   }
 }

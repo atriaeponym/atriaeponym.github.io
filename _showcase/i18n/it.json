@@ -132,6 +132,16 @@
         "Tutto resta sul dispositivo"
       ],
       "tagline": "Per i dipendenti del settore privato in Francia: i suoi estratti pensionistici verificati anno per anno sulle tabelle ufficiali, trimestri e punti ricalcolati, anomalie individuate in pochi secondi. Nulla lascia il suo dispositivo."
+    },
+    "squashcall": {
+      "tagline": "Lo squash professionistico in diretta: punteggio punto per punto, tabelloni, ranking mondiale e pronostici. Gratis, senza pubblicità.",
+      "features": [
+        "Punteggio in diretta",
+        "Tabelloni e risultati",
+        "Giocatori preferiti",
+        "Pronostici",
+        "Ranking mondiale"
+      ]
     }
   }
 }
