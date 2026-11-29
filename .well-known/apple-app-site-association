@@ -2,30 +2,74 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["U3W9377B5Y.com.atriaeponym.maclive"],
+        "appIDs": [
+          "U3W9377B5Y.com.atriaeponym.maclive"
+        ],
         "components": [
-          { "/": "/maclive/p", "comment": "Pairing link from the Mac's QR code; the secret stays in the fragment" }
+          {
+            "/": "/maclive/p",
+            "comment": "Pairing link from the Mac's QR code; the secret stays in the fragment"
+          }
         ]
       },
       {
-        "appIDs": ["U3W9377B5Y.com.atriaeponym.familypocket"],
+        "appIDs": [
+          "U3W9377B5Y.com.atriaeponym.familypocket"
+        ],
         "components": [
-          { "/": "/familypocket/join", "comment": "Family invitation link, code in ?t=" },
-          { "/": "/familypocket/join/*", "comment": "Family invitation link, code in ?t=" }
+          {
+            "/": "/familypocket/join",
+            "comment": "Family invitation link, code in ?t="
+          },
+          {
+            "/": "/familypocket/join/*",
+            "comment": "Family invitation link, code in ?t="
+          }
         ]
       },
       {
-        "appIDs": ["U3W9377B5Y.com.atriaeponym.stockcockpit"],
+        "appIDs": [
+          "U3W9377B5Y.com.atriaeponym.stockcockpit"
+        ],
         "components": [
-          { "/": "/stockcockpit/liste", "comment": "Share link of a list; the list stays in the fragment" },
-          { "/": "/stockcockpit/liste/*", "comment": "Share link of a list; the list stays in the fragment" }
+          {
+            "/": "/stockcockpit/liste",
+            "comment": "Share link of a list; the list stays in the fragment"
+          },
+          {
+            "/": "/stockcockpit/liste/*",
+            "comment": "Share link of a list; the list stays in the fragment"
+          }
         ]
       },
       {
-        "appIDs": ["U3W9377B5Y.com.atriaeponym.courses"],
+        "appIDs": [
+          "U3W9377B5Y.com.atriaeponym.courses"
+        ],
         "components": [
-          { "/": "/yaplusdlait/rejoindre", "comment": "Family invitation link, code in ?c=" },
-          { "/": "/yaplusdlait/rejoindre/*", "comment": "Family invitation link, code in ?c=" }
+          {
+            "/": "/yaplusdlait/rejoindre",
+            "comment": "Family invitation link, code in ?c="
+          },
+          {
+            "/": "/yaplusdlait/rejoindre/*",
+            "comment": "Family invitation link, code in ?c="
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "U3W9377B5Y.com.atriaeponym.squashpronos"
+        ],
+        "components": [
+          {
+            "/": "/squashcall/auth",
+            "comment": "Sign-in link from the e-mail; the session stays in the fragment"
+          },
+          {
+            "/": "/squashcall/auth/*",
+            "comment": "Sign-in link from the e-mail; the session stays in the fragment"
+          }
         ]
       }
     ]

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#16110a">
+<title>Squash Call</title>
+<link rel="icon" href="/squashcall/icon.png">
+<style>
+:root{color-scheme:dark}
+body{margin:0;background:#16110a radial-gradient(ellipse at 0 0,rgba(242,167,59,.16),transparent 55%) no-repeat;
+color:#ece6dc;font:16px/1.6 -apple-system,"Segoe UI",system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 16px 24px}
+h1{color:#f2a73b;font-weight:400;font-size:28px;line-height:1.25;margin:0 0 6px}
+h2{color:#db4e33;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:30px 0 8px}
+.sub{color:#a39a8c;font-size:14px}
+.box{border:1px solid rgba(242,167,59,.45);border-radius:12px;padding:4px 18px;margin:22px 0;background:rgba(255,255,255,.03)}
+a{color:#f2a73b}
+ul{padding-inline-start:22px}
+nav{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);font-size:13px;line-height:2}
+nav a{margin-inline-end:12px;text-decoration:none;color:#bdb3a4}
+footer{color:#8f8678;font-size:13px;margin-top:18px}
+</style>
+<style>
+.hero{display:flex;gap:18px;align-items:center;margin:0 0 8px}
+.hero img{width:96px;height:96px;border-radius:22px;flex:none}
+form{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+input{flex:1 1 240px;font:inherit;padding:12px 14px;border-radius:10px;border:1px solid rgba(242,167,59,.45);background:#1c1b1e;color:#ece6dc}
+button{font:inherit;font-weight:700;padding:12px 18px;border-radius:10px;border:0;background:#f2a73b;color:#16110a;cursor:pointer}
+button.danger{background:#db4e33;color:#fff}
+button[disabled]{opacity:.5;cursor:default}
+a.btn{display:inline-block;font-weight:700;padding:12px 18px;border-radius:10px;background:#f2a73b;color:#16110a;text-decoration:none}
+.msg{margin:14px 0;padding:12px 16px;border-radius:10px;background:rgba(255,255,255,.05)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<div class="hero"><img src="/squashcall/icon.png" alt="Squash Call" width="96" height="96"><div><h1 id="t"></h1></div></div>
+<p id="x"></p>
+<p><a id="go" class="btn" href="squashpronos://auth"></a></p>
+<footer>© 2026 Atria.Eponym · <a href="https://atriaeponym.com">atriaeponym.com</a></footer>
+</main>
+<script>
+(() => {
+const T = {"fr": {"title": "Connexion à Squash Call", "text": "Si l'application ne s'est pas ouverte toute seule, touchez le bouton ci-dessous, sur le téléphone où Squash Call est installé.", "open": "Ouvrir Squash Call"}, "en": {"title": "Sign in to Squash Call", "text": "If the app did not open by itself, tap the button below, on the phone where Squash Call is installed.", "open": "Open Squash Call"}, "de": {"title": "Anmeldung bei Squash Call", "text": "Falls sich die App nicht von selbst geöffnet hat, tippen Sie auf dem Telefon, auf dem Squash Call installiert ist, auf die Schaltfläche unten.", "open": "Squash Call öffnen"}, "es": {"title": "Inicio de sesión en Squash Call", "text": "Si la aplicación no se ha abierto sola, toque el botón de abajo en el teléfono donde está instalada Squash Call.", "open": "Abrir Squash Call"}, "it": {"title": "Accesso a Squash Call", "text": "Se l'app non si è aperta da sola, tocchi il pulsante qui sotto sul telefono in cui è installata Squash Call.", "open": "Apri Squash Call"}, "pt-PT": {"title": "Iniciar sessão no Squash Call", "text": "Se a aplicação não abriu sozinha, toque no botão abaixo, no telemóvel onde o Squash Call está instalado.", "open": "Abrir o Squash Call"}, "pt-BR": {"title": "Entrar no Squash Call", "text": "Se o app não abriu sozinho, toque no botão abaixo, no celular onde o Squash Call está instalado.", "open": "Abrir o Squash Call"}, "nl": {"title": "Aanmelden bij Squash Call", "text": "Als de app niet vanzelf is geopend, tik dan op de knop hieronder, op de telefoon waarop Squash Call is geïnstalleerd.", "open": "Squash Call openen"}, "sv": {"title": "Logga in i Squash Call", "text": "Om appen inte öppnades av sig själv trycker du på knappen nedan, på telefonen där Squash Call är installerad.", "open": "Öppna Squash Call"}, "nb": {"title": "Logg inn i Squash Call", "text": "Hvis appen ikke åpnet seg selv, trykker du på knappen nedenfor, på telefonen der Squash Call er installert.", "open": "Åpne Squash Call"}, "fi": {"title": "Kirjautuminen Squash Calliin", "text": "Jos sovellus ei avautunut itsestään, napauta alla olevaa painiketta puhelimessa, johon Squash Call on asennettu.", "open": "Avaa Squash Call"}, "pl": {"title": "Logowanie do Squash Call", "text": "Jeśli aplikacja nie otworzyła się sama, dotknij przycisku poniżej na telefonie, na którym jest zainstalowana aplikacja Squash Call.", "open": "Otwórz Squash Call"}, "el": {"title": "Σύνδεση στο Squash Call", "text": "Αν η εφαρμογή δεν άνοιξε μόνη της, πατήστε το κουμπί παρακάτω, στο τηλέφωνο όπου είναι εγκατεστημένο το Squash Call.", "open": "Άνοιγμα του Squash Call"}, "tr": {"title": "Squash Call'a giriş", "text": "Uygulama kendiliğinden açılmadıysa, Squash Call'un yüklü olduğu telefonda aşağıdaki düğmeye dokunun.", "open": "Squash Call'u aç"}, "ru": {"title": "Вход в Squash Call", "text": "Если приложение не открылось само, нажмите кнопку ниже на телефоне, где установлено Squash Call.", "open": "Открыть Squash Call"}, "uk": {"title": "Вхід до Squash Call", "text": "Якщо застосунок не відкрився сам, натисніть кнопку нижче на телефоні, де встановлено Squash Call.", "open": "Відкрити Squash Call"}, "ar": {"title": "تسجيل الدخول إلى Squash Call", "text": "إذا لم يُفتح التطبيق تلقائيًا، فالمسوا الزر أدناه على الهاتف المثبَّت عليه Squash Call.", "open": "فتح Squash Call"}, "he": {"title": "כניסה ל־Squash Call", "text": "אם האפליקציה לא נפתחה מעצמה, הקישו על הכפתור למטה בטלפון שבו מותקנת Squash Call.", "open": "פתיחת Squash Call"}, "fa": {"title": "ورود به Squash Call", "text": "اگر برنامه خودبه‌خود باز نشد، روی تلفنی که Squash Call روی آن نصب است، دکمهٔ زیر را لمس کنید.", "open": "باز کردن Squash Call"}, "ur": {"title": "Squash Call میں سائن ان", "text": "اگر ایپ خود بخود نہیں کھلی تو اس فون پر جہاں Squash Call انسٹال ہے، نیچے دیا گیا بٹن دبائیں۔", "open": "Squash Call کھولیں"}, "hi": {"title": "Squash Call में साइन इन", "text": "अगर ऐप अपने आप नहीं खुला, तो उस फ़ोन पर नीचे दिया गया बटन दबाएँ जिस पर Squash Call इंस्टॉल है।", "open": "Squash Call खोलें"}, "bn": {"title": "Squash Call-এ সাইন ইন", "text": "অ্যাপটি নিজে থেকে না খুললে, যে ফোনে Squash Call ইনস্টল করা আছে সেখানে নিচের বোতামটি স্পর্শ করুন।", "open": "Squash Call খুলুন"}, "th": {"title": "เข้าสู่ระบบ Squash Call", "text": "หากแอปไม่เปิดขึ้นเอง โปรดแตะปุ่มด้านล่างบนโทรศัพท์ที่ติดตั้ง Squash Call ไว้", "open": "เปิด Squash Call"}, "vi": {"title": "Đăng nhập Squash Call", "text": "Nếu ứng dụng không tự mở, xin quý vị chạm vào nút bên dưới trên điện thoại đã cài Squash Call.", "open": "Mở Squash Call"}, "id": {"title": "Masuk ke Squash Call", "text": "Jika aplikasi tidak terbuka dengan sendirinya, ketuk tombol di bawah pada ponsel tempat Squash Call terpasang.", "open": "Buka Squash Call"}, "ja": {"title": "Squash Call へのログイン", "text": "アプリが自動で開かなかった場合は、Squash Call をインストールした電話で下のボタンをタップしてください。", "open": "Squash Call を開く"}, "ko": {"title": "Squash Call 로그인", "text": "앱이 자동으로 열리지 않았다면 Squash Call이 설치된 휴대폰에서 아래 버튼을 눌러 주세요.", "open": "Squash Call 열기"}, "zh-Hans": {"title": "登录 Squash Call", "text": "如果应用没有自动打开，请在安装了 Squash Call 的手机上点按下面的按钮。", "open": "打开 Squash Call"}};
+const rtl = ["ar", "he", "fa", "ur"];
+let lang = "en";
+for (const l of navigator.languages || [navigator.language || "en"]) {
+  const c = l.toLowerCase();
+  if (c.startsWith("pt")) { lang = c.includes("br") ? "pt-BR" : "pt-PT"; break; }
+  if (c.startsWith("zh")) { lang = "zh-Hans"; break; }
+  const k = c === "iw" ? "he" : c === "in" ? "id" : c.split("-")[0];
+  if (T[k]) { lang = k; break; }
+}
+document.documentElement.lang = lang;
+document.documentElement.dir = rtl.includes(lang) ? "rtl" : "ltr";
+document.getElementById("t").textContent = T[lang].title;
+document.getElementById("x").textContent = T[lang].text;
+const go = document.getElementById("go");
+go.textContent = T[lang].open;
+go.href = "squashpronos://auth" + location.hash;
+})();
+</script>
+</body>
+</html>
