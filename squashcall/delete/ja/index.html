@@ -101,9 +101,9 @@ $("ask").addEventListener("submit", e => {
 $("del").addEventListener("click", async () => {
   $("del").disabled = true;
   try {
-    // no Content-Type on this DELETE: storage refuses an empty JSON body (400)
-    await fetch(T.sb + "/storage/v1/object/sp-avatars/" + uid + ".jpg", { method: "DELETE",
-      headers: { apikey: T.key, Authorization: "Bearer " + token } }).catch(() => null);
+    // the bucket form with a JSON body (a bodiless DELETE carrying a JSON content type is refused, 400)
+    await fetch(T.sb + "/storage/v1/object/sp-avatars", { method: "DELETE", headers: h(token),
+      body: JSON.stringify({ prefixes: [uid + ".jpg"] }) }).catch(() => null);
     const r = await fetch(T.sb + "/rest/v1/rpc/sp_delete_me", { method: "POST", headers: h(token), body: "{}" });
     if (!r.ok) throw r.status;
     token = null; $("confirm").hidden = true; say(T.done);
