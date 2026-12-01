@@ -540,6 +540,12 @@
       "paid": true,
       "platforms": [
         {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "live",
+          "url": "https://apps.apple.com/app/id6828105901"
+        },
+        {
           "platform": "mac",
           "channel": "msstore",
           "status": "live",
@@ -650,7 +656,8 @@
         {
           "platform": "mac",
           "channel": "appstore",
-          "status": "soon"
+          "status": "live",
+          "url": "https://apps.apple.com/app/id6828129348"
         }
       ],
       "more": "assistant-retraite/",
