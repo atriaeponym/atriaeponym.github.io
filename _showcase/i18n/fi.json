@@ -142,6 +142,15 @@
         "Veikkaukset",
         "Maailmanranking"
       ]
+    },
+    "carburant": {
+      "features": [
+        "Jokaisen aseman päivätyt hinnat",
+        "Lähellä tai reitin varrella",
+        "Latausasemat, hinta per kWh",
+        "Hälytykset hinnan laskusta",
+        "Ranska, Espanja, Italia, Portugali"
+      ]
     }
   }
 }

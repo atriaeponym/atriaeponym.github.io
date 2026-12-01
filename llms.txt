@@ -89,6 +89,12 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - Microsoft Store (Windows): https://apps.microsoft.com/detail/9N0M531S5SS2
 - App Store (Mac): https://apps.apple.com/fr/app/assistant-retraite/id6828129348
 
+### Mon Carburant
+- The cheapest fuel around you or along your route, with the date of every price. No ads, no account.
+- FR : Le carburant le moins cher autour de vous ou sur votre trajet, avec la date de chaque prix. Sans publicité, sans compte.
+- App Store (iPhone): https://apps.apple.com/fr/app/id6836313271
+- Page: https://atriaeponym.com/carburant/
+
 ### Squash Call
 - Professional squash live: point-by-point scores, draws, world ranking and predictions. Free, no ads.
 - FR : Le squash professionnel en direct : score point par point, tableaux, classement mondial et pronostics. Gratuit, sans pub.

@@ -142,6 +142,15 @@
         "Tips",
         "Världsranking"
       ]
+    },
+    "carburant": {
+      "features": [
+        "Priser med datum från varje station",
+        "Nära dig eller längs din rutt",
+        "Laddstationer, pris per kWh",
+        "Prisbevakning när priset sjunker",
+        "Frankrike, Spanien, Italien, Portugal"
+      ]
     }
   }
 }

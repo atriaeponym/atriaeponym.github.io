@@ -142,6 +142,15 @@
         "Typy",
         "Ranking światowy"
       ]
+    },
+    "carburant": {
+      "features": [
+        "Ceny każdej stacji z datą",
+        "W pobliżu lub na trasie",
+        "Stacje ładowania: cena za kWh",
+        "Alerty o spadku ceny",
+        "Francja, Hiszpania, Włochy, Portugalia"
+      ]
     }
   }
 }

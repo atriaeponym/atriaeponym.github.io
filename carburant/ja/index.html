@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#141416">
+<title>現在地周辺の燃料価格を日付つきで表示 – Mon Carburant</title>
+<meta name="description" content="燃料価格アプリです。現在地の周辺やルート沿いで最も安いスタンドを、各価格の日付とともに表示します。広告はありません。">
+<link rel="canonical" href="https://atriaeponym.com/carburant/ja/">
+<link rel="alternate" hreflang="fr" href="https://atriaeponym.com/carburant/">
+<link rel="alternate" hreflang="en" href="https://atriaeponym.com/carburant/en/">
+<link rel="alternate" hreflang="de" href="https://atriaeponym.com/carburant/de/">
+<link rel="alternate" hreflang="es" href="https://atriaeponym.com/carburant/es/">
+<link rel="alternate" hreflang="it" href="https://atriaeponym.com/carburant/it/">
+<link rel="alternate" hreflang="pt-PT" href="https://atriaeponym.com/carburant/pt/">
+<link rel="alternate" hreflang="pt-BR" href="https://atriaeponym.com/carburant/pt-br/">
+<link rel="alternate" hreflang="nl" href="https://atriaeponym.com/carburant/nl/">
+<link rel="alternate" hreflang="sv" href="https://atriaeponym.com/carburant/sv/">
+<link rel="alternate" hreflang="nb" href="https://atriaeponym.com/carburant/nb/">
+<link rel="alternate" hreflang="fi" href="https://atriaeponym.com/carburant/fi/">
+<link rel="alternate" hreflang="pl" href="https://atriaeponym.com/carburant/pl/">
+<link rel="alternate" hreflang="el" href="https://atriaeponym.com/carburant/el/">
+<link rel="alternate" hreflang="tr" href="https://atriaeponym.com/carburant/tr/">
+<link rel="alternate" hreflang="ru" href="https://atriaeponym.com/carburant/ru/">
+<link rel="alternate" hreflang="uk" href="https://atriaeponym.com/carburant/uk/">
+<link rel="alternate" hreflang="ar" href="https://atriaeponym.com/carburant/ar/">
+<link rel="alternate" hreflang="he" href="https://atriaeponym.com/carburant/he/">
+<link rel="alternate" hreflang="fa" href="https://atriaeponym.com/carburant/fa/">
+<link rel="alternate" hreflang="ur" href="https://atriaeponym.com/carburant/ur/">
+<link rel="alternate" hreflang="hi" href="https://atriaeponym.com/carburant/hi/">
+<link rel="alternate" hreflang="bn" href="https://atriaeponym.com/carburant/bn/">
+<link rel="alternate" hreflang="th" href="https://atriaeponym.com/carburant/th/">
+<link rel="alternate" hreflang="vi" href="https://atriaeponym.com/carburant/vi/">
+<link rel="alternate" hreflang="id" href="https://atriaeponym.com/carburant/id/">
+<link rel="alternate" hreflang="ja" href="https://atriaeponym.com/carburant/ja/">
+<link rel="alternate" hreflang="ko" href="https://atriaeponym.com/carburant/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://atriaeponym.com/carburant/zh/">
+<link rel="alternate" hreflang="x-default" href="https://atriaeponym.com/carburant/en/">
+<link rel="icon" href="/icons/carburant.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atria.Eponym">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://atriaeponym.com/carburant/ja/">
+<meta property="og:title" content="現在地周辺の燃料価格を日付つきで表示 – Mon Carburant">
+<meta property="og:description" content="燃料価格アプリです。現在地の周辺やルート沿いで最も安いスタンドを、各価格の日付とともに表示します。広告はありません。">
+<meta property="og:image" content="https://atriaeponym.com/icons/carburant.png">
+<meta name="twitter:card" content="summary">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#141416;--ink:#f2efe8;--muted:#a7a29a;--accent:#e9c46a;--accent2:#d4a64a;--on:#1a1306;
+      --line:rgba(255,255,255,.07);--card:rgba(255,255,255,.035)}
+html{background:var(--bg)}
+body{min-height:100vh;color:var(--ink);line-height:1.6;font-size:16px;
+     background:radial-gradient(circle at 92% 0,rgba(233,196,106,.16) 0,rgba(233,196,106,.04) 32%,transparent 60%),var(--bg) fixed;
+     font-family:-apple-system,'Segoe UI',Roboto,'Noto Sans',Helvetica,sans-serif;
+     display:flex;flex-direction:column;align-items:center;padding:48px 16px 32px;overflow-x:hidden}
+main{width:100%;max-width:640px;min-width:0;flex:1}
+.hero{text-align:center;max-width:520px;margin:0 auto}
+.icon{width:128px;height:128px;border-radius:29px;box-shadow:0 16px 40px rgba(0,0,0,.6);display:block;margin:0 auto 22px}
+h1{font-size:34px;font-weight:800;letter-spacing:-.5px;line-height:1.15}
+h1 .sub{display:block;margin-top:8px;font-size:19px;font-weight:600;letter-spacing:0;color:var(--muted)}
+.kicker{margin-top:14px;font-family:Menlo,'SF Mono',Consolas,monospace;font-size:12.5px;font-weight:700;letter-spacing:4px;color:var(--accent)}
+.lead{margin:22px auto 0;font-size:17.5px;max-width:520px}
+.promise{margin-top:10px;color:var(--muted);font-size:15px}
+.stores{display:grid;gap:12px;margin:30px auto 0;max-width:340px}
+.store{display:flex;align-items:center;gap:14px;padding:12px 18px;border-radius:14px;text-align:start;text-decoration:none;
+       color:var(--ink);background:#1d1d20;border:1px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .15s,box-shadow .15s}
+.store:hover,.store:focus-visible{transform:translateY(-1px);box-shadow:0 10px 26px rgba(0,0,0,.45)}
+.store.mine{background:linear-gradient(180deg,var(--accent),var(--accent2));border-color:var(--accent);color:var(--on)}
+.store.mine small{color:rgba(0,0,0,.6)}
+.store svg{flex:none;width:28px;height:28px;fill:currentColor}
+.store small{display:block;font-size:12px;color:var(--muted);line-height:1.3}
+.store b{display:block;font-size:17px;line-height:1.3}
+.store i{display:block;font-style:normal;font-size:12px;opacity:.75}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:40px -16px 0;padding:6px 16px 14px;
+       -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 16px),transparent 100%)}
+.shots figure{flex:none;width:200px;scroll-snap-align:center}
+.shots img{width:200px;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 12px 30px rgba(0,0,0,.5);display:block}
+section{margin-top:44px}
+h2{font-size:22px;line-height:1.3;font-weight:750;margin-bottom:12px}
+h2::before{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--accent);margin-bottom:12px}
+h3{font-size:13px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--accent);margin:20px 0 8px}
+section p+p{margin-top:10px}
+ul,ol{padding-left:22px;margin:10px 0}
+li{margin:6px 0}
+li::marker{color:var(--accent)}
+a{color:var(--accent)}
+.note{color:var(--muted);font-size:14.5px;margin-top:12px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:10px 0;padding:0 18px}
+.faq summary{cursor:pointer;font-weight:650;padding:14px 0;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 0 14px;color:#d9d5cd}
+.disclaimer{margin-top:36px;padding:14px 18px;border-left:3px solid var(--accent);background:var(--card);border-radius:0 12px 12px 0;font-size:14px;color:var(--muted)}
+footer{width:100%;max-width:640px;margin-top:48px;padding-top:18px;border-top:1px solid var(--line);text-align:center;font-size:13.5px;color:var(--muted)}
+footer a{color:var(--ink)}
+footer p+p{margin-top:6px}
+@media (max-width:380px){h1{font-size:29px}.kicker{font-size:11px;letter-spacing:2px}body{padding-top:36px}}
+
+.store.soon{opacity:.55;box-shadow:none;cursor:default}
+.store.soon:hover{transform:none}
+.shots figure.wide{width:340px}
+.shots figure.wide img{width:340px;border-radius:12px}
+.lang{position:absolute;top:16px;right:16px;font-size:13.5px}
+.lang a{color:var(--muted);text-decoration:none;border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+body{position:relative}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+html[dir=rtl] .lang{right:auto;left:16px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Mon Carburant", "url": "https://atriaeponym.com/carburant/ja/", "description": "燃料価格アプリです。現在地の周辺やルート沿いで最も安いスタンドを、各価格の日付とともに表示します。広告はありません。", "inLanguage": "ja", "applicationCategory": "TravelApplication", "operatingSystem": "iOS 17+", "image": "https://atriaeponym.com/icons/carburant.png", "screenshot": ["https://atriaeponym.com/carburant/img/en-1.jpg", "https://atriaeponym.com/carburant/img/en-2.jpg", "https://atriaeponym.com/carburant/img/en-3.jpg", "https://atriaeponym.com/carburant/img/en-4.jpg", "https://atriaeponym.com/carburant/img/en-5.jpg", "https://atriaeponym.com/carburant/img/en-6.jpg"], "offers": {"@type": "Offer", "price": "0.99", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Atria.Eponym", "url": "https://atriaeponym.com/"}, "sameAs": ["https://apps.apple.com/fr/app/id6836313271"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "周辺で最も安いスタンドを見つけるにはどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "Mon Carburant を開いてください。リストには、現在地の周辺にあるスタンドが、選択した燃料について安い順に、半径 5～50 km の範囲で表示されます。市町村の周辺や、地図上で選んだ地点の周辺を検索することもできます。"}}, {"@type": "Question", "name": "表示される価格はどこから取得していますか？", "acceptedAnswer": {"@type": "Answer", "text": "各国の公開ファイルから取得しています：フランス（prix-carburants.gouv.fr）、スペイン、イタリア、ポルトガル。アプリは価格を修正することも、作り出すこともありません。スタンドが申告した内容と、その日時を表示します。"}}, {"@type": "Question", "name": "価格は最新ですか？", "acceptedAnswer": {"@type": "Answer", "text": "すべての価格に、いつの価格かを表示します。7日より古い価格は別にまとめます。そのため、価格が今日のものか先週のものかを確認できます。給油機に表示された価格が正式な価格です。"}}, {"@type": "Question", "name": "充電スタンドの価格も表示されますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。フランスでは、事業者が価格を申告している充電スタンドについて、kWh あたりの価格、出力、空いている充電口を表示します。"}}, {"@type": "Question", "name": "Mon Carburant の料金はいくらですか？", "acceptedAnswer": {"@type": "Answer", "text": "最初の14日間は無料で、アプリのすべての機能をご利用いただけます。クレジットカードもアカウントも不要です。その後はサブスクリプションとなります：月額 €0.99 または年額 €9.99。契約期間の縛りはなく、ご利用のストアの定期購入からいつでも解約できます。"}}, {"@type": "Question", "name": "位置情報はどのように使われますか？", "acceptedAnswer": {"@type": "Answer", "text": "位置情報は、端末内で距離を計算するために使用します。広告なし、アカウント不要、利用状況の計測なし。「設定」画面では、端末の外に出るものをすべて詳しく説明しています：ダウンロードする価格ファイル、背景地図、ルートの計算。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atria.Eponym", "item": "https://atriaeponym.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "Mon Carburant", "item": "https://atriaeponym.com/carburant/ja/"}]}</script>
+</head>
+<body>
+<div class="lang"><a href="/carburant/en/" hreflang="en" lang="en">English</a></div>
+<main>
+<div class="hero">
+<img class="icon" src="/icons/carburant.png" width="128" height="128" alt="Mon Carburant のアイコン：黄色の背景に、しずくと稲妻のマークが付いた濃い色の給油機">
+<h1>Mon Carburant<span class="sub">燃料と充電スタンドの価格</span></h1>
+<div class="kicker">日付つきの価格 · ルート · 充電スタンド · アラート</div>
+<p class="lead">Mon Carburant は燃料価格アプリです。現在地の周辺、市町村内、またはルート沿いで最も安いスタンドを表示します。対象は軽油、SP95-E10、SP98、SP95、E85、GPLc と、価格を申告している充電スタンドの kWh あたりの価格です。どの価格もスタンドが国に申告したもので、日付とともに表示します。広告なし、アカウント不要。</p>
+<p class="promise">広告なし · アカウント不要 · 14日間の無料お試し</p>
+<div class="stores">
+<a class="store" data-os="ios" href="https://apps.apple.com/fr/app/id6836313271" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.3-.1 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.5-1-2.5-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span><small></small><b>App Store</b><i>iPhone、iOS 17 以降</i></span></a>
+<div class="store soon" data-os="android" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 2.6c-.3.3-.4.7-.4 1.2v16.4c0 .5.1.9.4 1.2l9.2-9.4-9.2-9.4zm10.4 8.2 2.7-2.8L6.1 1.6c-.4-.2-.8-.3-1.1-.2l9.6 9.4zm0 2.4L5 22.6c.3.1.7 0 1.1-.2l11.2-6.4-2.7-2.8zm3.9-4.5-3.1 3.3 3.1 3.2 3.4-1.9c1-.6 1-1.5 0-2.1l-3.4-2.5z"/></svg><span><small>近日公開</small><b>Google Play</b><i>Android 8 以降</i></span></div>
+</div>
+</div>
+<div class="shots" role="list" aria-label="スクリーンショット">
+<figure><img src="/carburant/img/en-1.jpg" alt="iPhone の Mon Carburant：周辺のスタンドを価格順に並べたリスト。各価格がいつのものかも表示" width="400" height="869" loading="eager" decoding="async"></figure>
+<figure><img src="/carburant/img/en-2.jpg" alt="iPhone の Mon Carburant：地図上のスタンドと、それぞれの価格" width="400" height="869" loading="eager" decoding="async"></figure>
+<figure><img src="/carburant/img/en-3.jpg" alt="iPhone の Mon Carburant：スタンドの詳細。燃料の種類、価格とその日付" width="400" height="869" loading="lazy" decoding="async"></figure>
+<figure><img src="/carburant/img/en-4.jpg" alt="iPhone の Mon Carburant：ルート近くで最も安いスタンド" width="400" height="869" loading="lazy" decoding="async"></figure>
+<figure><img src="/carburant/img/en-5.jpg" alt="iPhone の Mon Carburant：お気に入りのスタンドと価格アラート" width="400" height="869" loading="lazy" decoding="async"></figure>
+<figure><img src="/carburant/img/en-6.jpg" alt="iPhone の Mon Carburant：読み込んだファイルに含まれる最近の価格を数える「信頼性」画面" width="400" height="869" loading="lazy" decoding="async"></figure>
+</div>
+<section>
+<h2>このアプリでできること</h2>
+<ul>
+<li>現在地または市町村の周辺にあるスタンドを、半径 5～50 km の範囲で、リストまたは地図に表示します。</li>
+<li>軽油、SP95-E10、SP98、SP95、E85、GPLc を、それぞれの色で表示します。</li>
+<li>すべての価格に、いつの価格かを表示します。7日より古い価格は別にまとめます。</li>
+<li>フランスでは、ルート近くで最も安いスタンドを表示します。</li>
+<li>お気に入りのスタンドを登録でき、価格が下がったとき、または設定した基準額を下回ったときにアラートでお知らせします。</li>
+<li>満タンの価格と、遠くのスタンドまで遠回りした場合にいくら節約できるかを表示します。</li>
+<li>「ここへ行く」で、端末のナビゲーションアプリを開きます。</li>
+</ul>
+</section>
+<section>
+<h2>フランス、スペイン、イタリア、ポルトガル</h2>
+<ul>
+<li>価格は各国の公開ファイルから取得しています：フランス（prix-carburants.gouv.fr）、スペイン、イタリア、ポルトガル。</li>
+<li>フランスでは、事業者が価格を申告している充電スタンドも表示します：kWh あたりの価格、出力、空いている充電口。</li>
+<li>ブランドは OpenStreetMap から取得しています。</li>
+</ul>
+</section>
+<section>
+<h2>信頼できる価格</h2>
+<ul>
+<li>アプリは価格を修正することも、作り出すこともありません。スタンドが申告した内容と、その日時を表示します。</li>
+<li>「信頼性」画面では、読み込んだファイルに含まれる最近の価格と、価格のないスタンドの数を確認できます。</li>
+<li>ネットワークがないときも、最後に読み込んだリストをその日付とともにご利用いただけます。</li>
+</ul>
+</section>
+<section>
+<h2>プライバシー</h2>
+<ul>
+<li>広告なし、アカウント不要、利用状況の計測なし。</li>
+<li>位置情報は、端末内で距離を計算するために使用します。</li>
+<li>「設定」では、端末の外に出るものをすべて詳しく説明しています：ダウンロードする価格ファイル、背景地図、ルートの計算。</li>
+</ul>
+<p><a href="/carburant/privacy/ja/">プライバシーポリシー</a></p>
+</section>
+<section>
+<h2>無料お試しとサブスクリプション</h2>
+<ul>
+<li>14日間の無料お試しで、アプリのすべての機能をご利用いただけます。クレジットカードもアカウントも不要です。</li>
+<li>その後はサブスクリプションとなります：月額 €0.99 または年額 €9.99。契約期間の縛りはなく、ご利用のストアの定期購入からいつでも解約できます。</li>
+<li>サブスクリプションにより、支払い済みの期間中アプリをご利用いただけます。価格は公開ファイルから、ブランドは OpenStreetMap から取得しています。これらの情報源は Atria.Eponym から独立しており、変更または終了されることがあります。</li>
+</ul>
+<p class="note">Mon Carburant は、いかなる国やブランドとも関係がありません。価格は現状のまま提供されます。給油機に表示された価格が正式な価格です。</p>
+</section>
+<section class="faq">
+<h2>よくある質問</h2>
+<details><summary>周辺で最も安いスタンドを見つけるにはどうすればよいですか？</summary><p>Mon Carburant を開いてください。リストには、現在地の周辺にあるスタンドが、選択した燃料について安い順に、半径 5～50 km の範囲で表示されます。市町村の周辺や、地図上で選んだ地点の周辺を検索することもできます。</p></details>
+<details><summary>表示される価格はどこから取得していますか？</summary><p>各国の公開ファイルから取得しています：フランス（prix-carburants.gouv.fr）、スペイン、イタリア、ポルトガル。アプリは価格を修正することも、作り出すこともありません。スタンドが申告した内容と、その日時を表示します。</p></details>
+<details><summary>価格は最新ですか？</summary><p>すべての価格に、いつの価格かを表示します。7日より古い価格は別にまとめます。そのため、価格が今日のものか先週のものかを確認できます。給油機に表示された価格が正式な価格です。</p></details>
+<details><summary>充電スタンドの価格も表示されますか？</summary><p>はい。フランスでは、事業者が価格を申告している充電スタンドについて、kWh あたりの価格、出力、空いている充電口を表示します。</p></details>
+<details><summary>Mon Carburant の料金はいくらですか？</summary><p>最初の14日間は無料で、アプリのすべての機能をご利用いただけます。クレジットカードもアカウントも不要です。その後はサブスクリプションとなります：月額 €0.99 または年額 €9.99。契約期間の縛りはなく、ご利用のストアの定期購入からいつでも解約できます。</p></details>
+<details><summary>位置情報はどのように使われますか？</summary><p>位置情報は、端末内で距離を計算するために使用します。広告なし、アカウント不要、利用状況の計測なし。「設定」画面では、端末の外に出るものをすべて詳しく説明しています：ダウンロードする価格ファイル、背景地図、ルートの計算。</p></details>
+</section>
+</main>
+<footer>
+<p><a href="/ja/">Atria.Eponym のすべてのアプリ</a> · <a href="/carburant/privacy/ja/">プライバシーポリシー</a></p>
+<p>Atria.Eponym、フランスを拠点とする個人開発者 · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+</footer>
+<script>
+// Highlights the store of the visitor's device. No redirect: search engines and visitors see the same page.
+(function () {
+  var ua = navigator.userAgent || "", os =
+    /Android/i.test(ua) ? "android" :
+    /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? "ios" :
+    /Macintosh/.test(ua) ? "mac" : /Windows NT/i.test(ua) ? "windows" : "";
+  var el = document.querySelector('a.store[data-os="' + os + '"]') || document.querySelector("a.store");
+  if (el) { el.classList.add("mine"); el.parentNode.insertBefore(el, el.parentNode.firstChild); }
+})();
+</script>
+</body>
+</html>

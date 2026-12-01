@@ -668,6 +668,52 @@
       ]
     },
     {
+      "id": "carburant",
+      "name": "Mon Carburant",
+      "icon": "icons/carburant.png",
+      "tagline": {
+        "fr": "Le carburant le moins cher autour de vous ou sur votre trajet, avec la date de chaque prix. Sans publicité, sans compte.",
+        "en": "The cheapest fuel around you or along your route, with the date of every price. No ads, no account."
+      },
+      "features": {
+        "fr": [
+          "Prix datés de chaque station",
+          "Autour de vous ou sur votre trajet",
+          "Bornes de recharge au kWh",
+          "Alertes de baisse de prix",
+          "France, Espagne, Italie, Portugal"
+        ],
+        "en": [
+          "Dated prices from every station",
+          "Around you or along your route",
+          "Charging stations, per kWh",
+          "Price drop alerts",
+          "France, Spain, Italy, Portugal"
+        ]
+      },
+      "more_features": true,
+      "paid": true,
+      "platforms": [
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "live",
+          "url": "https://apps.apple.com/fr/app/id6836313271"
+        },
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "soon"
+        }
+      ],
+      "more": "carburant/",
+      "privacy": [
+        {
+          "url": "carburant/privacy/"
+        }
+      ]
+    },
+    {
       "id": "squashcall",
       "name": "Squash Call",
       "icon": "icons/squashcall.png",

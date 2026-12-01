@@ -142,6 +142,15 @@
         "Tipps",
         "Weltrangliste"
       ]
+    },
+    "carburant": {
+      "features": [
+        "Preise jeder Tankstelle mit Datum",
+        "In Ihrer Nähe oder auf Ihrer Route",
+        "Ladestationen, Preis pro kWh",
+        "Alarme bei sinkendem Preis",
+        "Frankreich, Spanien, Italien, Portugal"
+      ]
     }
   }
 }

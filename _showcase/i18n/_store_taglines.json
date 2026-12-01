@@ -168,6 +168,34 @@
    "ur": "اپنی ڈسکوں اور فولڈروں میں بکھری تصاویر کو ایک ہی فوٹو لائبریری میں جمع کیجیے، تاریخ کے لحاظ سے ترتیب شدہ اور ڈپلیکیٹس کے بغیر، پھر ثابت کیجیے کہ کوئی بھی ضائع نہیں ہوئی۔ آپ کی اصل فائلیں کبھی تبدیل نہیں کی جاتیں۔",
    "vi": "Tập hợp ảnh nằm rải rác trên các ổ đĩa và thư mục của quý vị vào một thư viện ảnh duy nhất, sắp xếp theo ngày và không trùng lặp, rồi chứng minh rằng không ảnh nào bị mất. Bản gốc của quý vị không bao giờ bị thay đổi.",
    "zh": "将分散在各个磁盘和文件夹中的照片汇集到一个按日期排序、没有重复的照片库中，并证明没有任何一张丢失。您的原始文件永远不会被修改。"
+  },
+  "carburant": {
+   "ar": "أرخص وقود بالقرب منك أو على مسارك، مع تاريخ كل سعر. بلا إعلانات، بلا حساب.",
+   "bn": "আপনার আশপাশে বা আপনার যাত্রাপথে সবচেয়ে সস্তা জ্বালানি, প্রতিটি দামের তারিখসহ। কোনো বিজ্ঞাপন নেই, কোনো অ্যাকাউন্ট নেই।",
+   "de": "Der günstigste Kraftstoff in Ihrer Nähe oder auf Ihrer Route, mit dem Datum jedes Preises. Ohne Werbung, ohne Konto.",
+   "el": "Το φθηνότερο καύσιμο γύρω σας ή στη διαδρομή σας, με την ημερομηνία κάθε τιμής. Χωρίς διαφημίσεις, χωρίς λογαριασμό.",
+   "es": "El carburante más barato cerca de usted o en su ruta, con la fecha de cada precio. Sin publicidad, sin cuenta.",
+   "fa": "ارزان‌ترین سوخت در اطراف شما یا در مسیرتان، همراه با تاریخ هر قیمت. بدون تبلیغات، بدون حساب کاربری.",
+   "fi": "Edullisin polttoaine lähellä tai reitin varrella, jokaisen hinnan päiväyksen kera. Ei mainoksia, ei tiliä.",
+   "he": "הדלק הזול ביותר בסביבתכם או במסלול שלכם, עם התאריך של כל מחיר. בלי פרסומות, בלי חשבון.",
+   "hi": "आपके आसपास या आपके रास्ते पर सबसे सस्ता ईंधन, हर कीमत की तारीख़ के साथ। कोई विज्ञापन नहीं, कोई खाता नहीं।",
+   "id": "Bahan bakar termurah di sekitar Anda atau di sepanjang rute Anda, dengan tanggal setiap harga. Tanpa iklan, tanpa akun.",
+   "it": "Il carburante meno caro vicino a lei o sul suo percorso, con la data di ogni prezzo. Senza pubblicità, senza account.",
+   "ja": "現在地の周辺やルート沿いで最も安い燃料を、各価格の日付とともに表示します。広告なし、アカウント不要。",
+   "ko": "내 주변이나 경로에서 가장 저렴한 연료를 각 가격의 날짜와 함께 보여 드립니다. 광고 없음, 계정 없음.",
+   "nb": "Det billigste drivstoffet nær deg eller langs ruten din, med dato for hver pris. Ingen reklame, ingen konto.",
+   "nl": "De goedkoopste brandstof bij u in de buurt of op uw route, met de datum van elke prijs. Geen reclame, geen account.",
+   "pl": "Najtańsze paliwo w pobliżu lub na trasie, z datą każdej ceny. Bez reklam, bez konta.",
+   "pt": "O combustível mais barato perto de si ou no seu trajeto, com a data de cada preço. Sem publicidade, sem conta.",
+   "pt-br": "O combustível mais barato perto de você ou na sua rota, com a data de cada preço. Sem anúncios, sem conta.",
+   "ru": "Самое дешёвое топливо рядом с вами или на маршруте, с датой каждой цены. Без рекламы, без учётной записи.",
+   "sv": "Det billigaste drivmedlet nära dig eller längs din rutt, med datum för varje pris. Ingen reklam, inget konto.",
+   "th": "น้ำมันที่ถูกที่สุดรอบตัวคุณหรือบนเส้นทางของคุณ พร้อมวันที่ของทุกราคา ไม่มีโฆษณา ไม่ต้องมีบัญชี",
+   "tr": "Çevrenizdeki veya rotanızdaki en ucuz yakıt, her fiyatın tarihiyle birlikte. Reklam yok, hesap yok.",
+   "uk": "Найдешевше пальне поруч із вами або на маршруті, з датою кожної ціни. Без реклами, без облікового запису.",
+   "ur": "آپ کے آس پاس یا آپ کے راستے پر سب سے سستا ایندھن، ہر قیمت کی تاریخ کے ساتھ۔ کوئی اشتہار نہیں، کوئی اکاؤنٹ نہیں۔",
+   "vi": "Nhiên liệu rẻ nhất quanh bạn hoặc trên lộ trình của bạn, kèm ngày của từng mức giá. Không quảng cáo, không tài khoản.",
+   "zh": "您周边或路线沿途最便宜的燃油，每个价格都标明日期。无广告，无需账号。"
   }
  }
 }

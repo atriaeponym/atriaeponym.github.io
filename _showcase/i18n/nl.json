@@ -142,6 +142,15 @@
         "Voorspellingen",
         "Wereldranglijst"
       ]
+    },
+    "carburant": {
+      "features": [
+        "Prijzen met datum van elk tankstation",
+        "Bij u in de buurt of op uw route",
+        "Laadstations, prijs per kWh",
+        "Prijsmeldingen bij een prijsdaling",
+        "Frankrijk, Spanje, Italië, Portugal"
+      ]
     }
   }
 }

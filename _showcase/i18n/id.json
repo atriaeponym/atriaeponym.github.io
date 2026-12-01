@@ -142,6 +142,15 @@
         "Tebakan",
         "Peringkat dunia"
       ]
+    },
+    "carburant": {
+      "features": [
+        "Harga bertanggal dari setiap SPBU",
+        "Di sekitar Anda atau di sepanjang rute Anda",
+        "Stasiun pengisian daya, harga per kWh",
+        "Peringatan penurunan harga",
+        "Prancis, Spanyol, Italia, Portugal"
+      ]
     }
   }
 }

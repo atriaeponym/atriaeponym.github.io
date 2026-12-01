@@ -142,6 +142,15 @@
         "Dự đoán",
         "Xếp hạng thế giới"
       ]
+    },
+    "carburant": {
+      "features": [
+        "Giá kèm ngày của từng trạm",
+        "Quanh bạn hoặc trên lộ trình của bạn",
+        "Trạm sạc, giá mỗi kWh",
+        "Cảnh báo khi giá giảm",
+        "Pháp, Tây Ban Nha, Ý, Bồ Đào Nha"
+      ]
     }
   }
 }

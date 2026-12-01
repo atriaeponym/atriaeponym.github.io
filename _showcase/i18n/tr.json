@@ -142,6 +142,15 @@
         "Tahminler",
         "Dünya sıralaması"
       ]
+    },
+    "carburant": {
+      "features": [
+        "Her istasyonun tarihli fiyatları",
+        "Çevrenizde veya rotanızda",
+        "Şarj istasyonları, kWh başına fiyat",
+        "Fiyat düşüşü uyarıları",
+        "Fransa, İspanya, İtalya, Portekiz"
+      ]
     }
   }
 }
