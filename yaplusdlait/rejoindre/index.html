@@ -16,7 +16,9 @@
   p { color: var(--muted); margin: 0 0 18px; }
   ol { padding-left: 22px; margin: 0 0 22px; }
   li { margin-bottom: 10px; }
-  .code { font: 800 30px/1 ui-monospace, Menlo, monospace; letter-spacing: 4px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; text-align: center; margin-bottom: 22px; }
+  .code { font: 800 28px/1 ui-monospace, Menlo, monospace; letter-spacing: 3px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 14px 14px 18px; margin-bottom: 22px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  #copy { font: 700 15px -apple-system, Roboto, sans-serif; letter-spacing: 0; border: 0; border-radius: 12px; padding: 10px 14px; background: var(--ink); color: var(--page); cursor: pointer; }
+  .store.alt { background: var(--card); color: var(--ink); border: 1px solid var(--line); }
   .store { display: block; text-align: center; font-weight: 700; color: var(--page); background: var(--ink); border-radius: 16px; padding: 15px; text-decoration: none; margin-bottom: 10px; }
   .store[hidden] { display: none; }
   footer { color: var(--muted); font-size: 13px; margin-top: 30px; }
@@ -29,28 +31,46 @@
   <p data-t="lead">Quelqu'un de votre famille vous invite sur sa liste de courses partagée.</p>
   <ol>
     <li data-t="step1">Installez l'application Y'a plus d'lait !</li>
-    <li data-t="step2">Rouvrez ce lien : l'application s'ouvre sur l'invitation. Ou tapez ce code dans l'onglet Famille :</li>
+    <li data-t="step2">Ouvrez-la et touchez « On m'a invité ».</li>
+    <li data-t="step3">Copiez le code ci-dessous, puis touchez « Coller » dans l'appli.</li>
   </ol>
-  <div class="code" id="code">—</div>
-  <a class="store" id="play" href="https://play.google.com/store/apps/details?id=com.atriaeponym.courses">Google Play</a>
-  <!-- the App Store number is known once the app is first sent: the link appears then -->
-  <a class="store" id="appstore" hidden>App Store</a>
+  <div class="code"><span id="code">—</span><button id="copy" type="button" data-t="copy">Copier</button></div>
+  <a class="store" id="appstore" href="https://apps.apple.com/app/id6836298329">App Store</a>
+  <a class="store alt" id="play" href="https://play.google.com/store/apps/details?id=com.atriaeponym.courses">Google Play</a>
   <p data-t="expiry">Le code est valable 10 minutes. Passé ce délai, demandez-en un nouveau.</p>
   <footer data-t="footer">Aucun compte, aucun e-mail, aucun mot de passe. Atria.Eponym, développeur individuel établi en France.</footer>
 </main>
 <script>
   // the code travels in ?c=, never sent anywhere by this page
   const code = (new URLSearchParams(location.search).get("c") || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
-  document.getElementById("code").textContent = code ? code.replace(/(.{4})(?=.)/g, "$1 ") : "—";
+  // the code in one block, never with a space (Romain, 01/12/2026: the space was copied with it)
+  document.getElementById("code").textContent = code || "—";
+  const copy = document.getElementById("copy");
+  copy.hidden = !code;
+  copy.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(code); } catch (e) {
+      const t = document.createElement("textarea"); t.value = code; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove();
+    }
+    copy.textContent = copy.dataset.done;
+  });
+  // this phone's store first
+  if (/android/i.test(navigator.userAgent)) {
+    const play = document.getElementById("play"), apple = document.getElementById("appstore");
+    play.classList.remove("alt"); apple.classList.add("alt"); apple.before(play);
+  }
   const en = {
     title: "Join your family's list",
     lead: "Someone in your family is inviting you to their shared shopping list.",
     step1: "Install the app Who's finished the milk?",
-    step2: "Open this link again: the app opens on the invitation. Or type this code in the Family tab:",
+    step2: "Open it and tap « I've been invited ».",
+    step3: "Copy the code below, then tap « Paste » in the app.",
+    copy: "Copy",
     expiry: "The code is valid for 10 minutes. After that, please ask for a new one.",
     footer: "No account, no e-mail, no password. Atria.Eponym, independent developer based in France.",
   };
+  copy.dataset.done = "Copié";
   if (!(navigator.language || "fr").toLowerCase().startsWith("fr")) {
+    copy.dataset.done = "Copied";
     document.documentElement.lang = "en";
     document.title = "Join a family — Who's finished the milk?";
     document.querySelectorAll("[data-t]").forEach(e => { e.textContent = en[e.dataset.t]; });
