@@ -43,7 +43,7 @@
 <script>
   // the code travels in ?c=, never sent anywhere by this page
   const code = (new URLSearchParams(location.search).get("c") || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
-  // the code in one block, never with a space (Romain, 01/12/2026: the space was copied with it)
+  // the code in one block, never with a space: a space would be copied with it
   document.getElementById("code").textContent = code || "—";
   const copy = document.getElementById("copy");
   copy.hidden = !code;
