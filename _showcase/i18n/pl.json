@@ -151,6 +151,16 @@
         "Alerty o spadku ceny",
         "Francja, Hiszpania, Włochy, Portugalia"
       ]
+    },
+    "fxy": {
+      "features": [
+        "Igor, Origin, Excel i przyrządy",
+        "Wykresy 2D i powierzchnie 3D",
+        "Dopasowanie z niepewnościami",
+        "Analizy i serie (Pro)",
+        "Dane zostają u Państwa"
+      ],
+      "tagline": "Otwieraj pliki Igor, Origin, Excel lub z przyrządów, twórz wykresy i dopasowuj krzywe z niepewnością każdego parametru."
     }
   }
 }

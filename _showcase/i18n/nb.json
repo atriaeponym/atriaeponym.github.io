@@ -151,6 +151,16 @@
         "Prisvarsler når prisen synker",
         "Frankrike, Spania, Italia, Portugal"
       ]
+    },
+    "fxy": {
+      "features": [
+        "Igor, Origin, Excel og instrumenter",
+        "2D-grafer og 3D-flater",
+        "Tilpasning med usikkerheter",
+        "Analyser og satser (Pro)",
+        "Dataene dine blir hos deg"
+      ],
+      "tagline": "Åpne filer fra Igor, Origin, Excel eller instrumenter, plott dem og tilpass en kurve med usikkerheten til hver parameter."
     }
   }
 }

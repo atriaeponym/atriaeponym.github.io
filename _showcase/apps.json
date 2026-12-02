@@ -756,6 +756,50 @@
           "url": "squashcall/privacy/"
         }
       ]
+    },
+    {
+      "id": "fxy",
+      "name": "f(x,y)",
+      "icon": "icons/fxy.png",
+      "tagline": {
+        "fr": "Ouvrez vos fichiers Igor, Origin, Excel ou d'instrument, tracez-les et ajustez une courbe avec l'incertitude de chaque paramètre.",
+        "en": "Open Igor, Origin, Excel or instrument files, plot them and fit a curve with the uncertainty of every parameter."
+      },
+      "features": {
+        "fr": [
+          "Igor, Origin, Excel et instruments",
+          "Graphes 2D et surfaces 3D",
+          "Ajustement avec incertitudes",
+          "Analyses et lots (Pro)",
+          "Vos données restent chez vous"
+        ],
+        "en": [
+          "Igor, Origin, Excel and instruments",
+          "2D graphs and 3D surfaces",
+          "Fits with uncertainties",
+          "Analyses and batches (Pro)",
+          "Your data stays with you"
+        ]
+      },
+      "more_features": false,
+      "platforms": [
+        {
+          "platform": "mac",
+          "channel": "msstore",
+          "status": "live",
+          "url": "https://apps.microsoft.com/detail/9MWW0K6GB4RM"
+        },
+        {
+          "platform": "mac",
+          "channel": "appstore",
+          "status": "soon"
+        }
+      ],
+      "privacy": [
+        {
+          "url": "fxy/privacy/"
+        }
+      ]
     }
   ]
 }

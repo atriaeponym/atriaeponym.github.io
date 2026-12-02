@@ -151,6 +151,16 @@
         "Cảnh báo khi giá giảm",
         "Pháp, Tây Ban Nha, Ý, Bồ Đào Nha"
       ]
+    },
+    "fxy": {
+      "features": [
+        "Igor, Origin, Excel và thiết bị đo",
+        "Đồ thị 2D và mặt 3D",
+        "Khớp kèm độ bất định",
+        "Phân tích và xử lý hàng loạt (Pro)",
+        "Dữ liệu ở lại với bạn"
+      ],
+      "tagline": "Mở tệp Igor, Origin, Excel hoặc của thiết bị đo, vẽ đồ thị và khớp đường cong kèm độ bất định của từng tham số."
     }
   }
 }

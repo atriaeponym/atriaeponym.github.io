@@ -151,6 +151,16 @@
         "Peringatan penurunan harga",
         "Prancis, Spanyol, Italia, Portugal"
       ]
+    },
+    "fxy": {
+      "features": [
+        "Igor, Origin, Excel, dan instrumen",
+        "Grafik 2D dan permukaan 3D",
+        "Fit dengan ketidakpastian",
+        "Analisis dan batch (Pro)",
+        "Data Anda tetap pada Anda"
+      ],
+      "tagline": "Buka file Igor, Origin, Excel, atau instrumen, buat grafiknya, dan fit kurva dengan ketidakpastian setiap parameter."
     }
   }
 }

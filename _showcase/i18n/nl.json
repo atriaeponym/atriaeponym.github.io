@@ -151,6 +151,16 @@
         "Prijsmeldingen bij een prijsdaling",
         "Frankrijk, Spanje, Italië, Portugal"
       ]
+    },
+    "fxy": {
+      "features": [
+        "Igor, Origin, Excel en instrumenten",
+        "2D-grafieken en 3D-oppervlakken",
+        "Fits met onzekerheden",
+        "Analyses en batches (Pro)",
+        "Uw gegevens blijven bij u"
+      ],
+      "tagline": "Open Igor-, Origin-, Excel- of instrumentbestanden, zet ze in een grafiek en fit een curve met de onzekerheid van elke parameter."
     }
   }
 }

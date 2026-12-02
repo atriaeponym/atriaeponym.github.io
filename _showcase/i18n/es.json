@@ -151,6 +151,16 @@
         "Alertas de bajada de precio",
         "Francia, España, Italia, Portugal"
       ]
+    },
+    "fxy": {
+      "features": [
+        "Igor, Origin, Excel e instrumentos",
+        "Gráficos 2D y superficies 3D",
+        "Ajustes con incertidumbres",
+        "Análisis y lotes (Pro)",
+        "Sus datos se quedan con usted"
+      ],
+      "tagline": "Abra archivos de Igor, Origin, Excel o de instrumentos, grafíquelos y ajuste una curva con la incertidumbre de cada parámetro."
     }
   }
 }

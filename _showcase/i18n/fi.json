@@ -151,6 +151,16 @@
         "Hälytykset hinnan laskusta",
         "Ranska, Espanja, Italia, Portugali"
       ]
+    },
+    "fxy": {
+      "features": [
+        "Igor, Origin, Excel ja mittalaitteet",
+        "2D-kuvaajat ja 3D-pinnat",
+        "Sovitukset epävarmuuksineen",
+        "Analyysit ja erät (Pro)",
+        "Tietosi pysyvät sinulla"
+      ],
+      "tagline": "Avaa Igor-, Origin-, Excel- tai mittalaitetiedostoja, piirrä ne ja sovita käyrä jokaisen parametrin epävarmuuden kanssa."
     }
   }
 }

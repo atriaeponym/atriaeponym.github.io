@@ -151,6 +151,16 @@
         "Fiyat düşüşü uyarıları",
         "Fransa, İspanya, İtalya, Portekiz"
       ]
+    },
+    "fxy": {
+      "features": [
+        "Igor, Origin, Excel ve cihazlar",
+        "2B grafikler ve 3B yüzeyler",
+        "Belirsizlikli eğri uydurma",
+        "Analizler ve toplu işlem (Pro)",
+        "Verileriniz sizde kalır"
+      ],
+      "tagline": "Igor, Origin, Excel veya cihaz dosyalarınızı açın, grafiğini çizin ve her parametrenin belirsizliğiyle eğri uydurun."
     }
   }
 }

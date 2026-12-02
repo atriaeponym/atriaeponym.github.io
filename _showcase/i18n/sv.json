@@ -151,6 +151,16 @@
         "Prisbevakning när priset sjunker",
         "Frankrike, Spanien, Italien, Portugal"
       ]
+    },
+    "fxy": {
+      "features": [
+        "Igor, Origin, Excel och instrument",
+        "2D-grafer och 3D-ytor",
+        "Anpassning med osäkerheter",
+        "Analyser och batcher (Pro)",
+        "Dina data stannar hos dig"
+      ],
+      "tagline": "Öppna filer från Igor, Origin, Excel eller instrument, rita dem och anpassa en kurva med osäkerheten för varje parameter."
     }
   }
 }

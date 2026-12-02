@@ -151,6 +151,16 @@
         "Alarme bei sinkendem Preis",
         "Frankreich, Spanien, Italien, Portugal"
       ]
+    },
+    "fxy": {
+      "features": [
+        "Igor, Origin, Excel und Geräte",
+        "2D-Graphen und 3D-Flächen",
+        "Fits mit Unsicherheiten",
+        "Analysen und Stapel (Pro)",
+        "Ihre Daten bleiben bei Ihnen"
+      ],
+      "tagline": "Öffnen Sie Igor-, Origin-, Excel- oder Gerätedateien, plotten Sie sie und fitten Sie Kurven mit der Unsicherheit jedes Parameters."
     }
   }
 }

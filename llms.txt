@@ -99,3 +99,8 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - Professional squash live: point-by-point scores, draws, world ranking and predictions. Free, no ads.
 - FR : Le squash professionnel en direct : score point par point, tableaux, classement mondial et pronostics. Gratuit, sans pub.
 - Page: https://atriaeponym.com/squashcall/
+
+### f(x,y)
+- Open Igor, Origin, Excel or instrument files, plot them and fit a curve with the uncertainty of every parameter.
+- FR : Ouvrez vos fichiers Igor, Origin, Excel ou d'instrument, tracez-les et ajustez une courbe avec l'incertitude de chaque paramètre.
+- Microsoft Store (Windows): https://apps.microsoft.com/detail/9MWW0K6GB4RM
