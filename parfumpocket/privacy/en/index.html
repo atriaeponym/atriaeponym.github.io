@@ -43,7 +43,7 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
 </head>
 <body>
 <h1>Privacy policy — <bdi>Perfume Price Tracker</bdi></h1>
-<div class="sub">Last updated: 10 November 2026 · <a href="../">Français</a></div>
+<div class="sub">Last updated: 2 December 2026 · <a href="../">Français</a></div>
 
 <p><bdi>Perfume Price Tracker</bdi> follows the price of perfumes at several online shops, shows how it
 changes and tells you when a good offer appears.</p>
@@ -64,7 +64,7 @@ e-mail address or age.</p>
 
 <h2>Prices</h2>
 <p>The catalogue and the prices come from the shops' public pages, read every day by the app's
-service, hosted by <strong>Supabase</strong> in Paris (European Union). Your phone downloads these
+server (Hetzner, Germany), and are kept by <strong>Supabase</strong> in Paris (European Union). Your phone downloads these
 prices; it sends nothing about you. As with any Internet exchange, the host sees the connection's
 IP address; the app links it to nothing.</p>
 
@@ -99,7 +99,10 @@ shop's own privacy policy.</p>
 <h2>Third-party services</h2>
 <ul>
   <li><strong>Supabase</strong>: hosting of the catalogue and prices (processor, European Union).</li>
-  <li><strong>GitHub</strong>: runs the daily price reading, with no user data.</li>
+  <li><strong>Hetzner</strong>: the server that runs the daily price reading (Nuremberg, Germany,
+      European Union), with no user data.</li>
+  <li><strong>GitHub</strong>: builds the catalogue's search index, and runs a fallback price reading
+      when the server is unavailable, with no user data.</li>
   <li><strong>Google</strong> and <strong>Apple</strong>: distribution of the app.</li>
 </ul>
 
@@ -109,6 +112,6 @@ shop's own privacy policy.</p>
 everything it stored on your phone. You can also contact the French data protection authority,
 the CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
 
-<footer>Perfume Price Tracker — Atria.Eponym · France<br>Privacy policy, version of 10 November 2026</footer>
+<footer>Perfume Price Tracker — Atria.Eponym · France<br>Privacy policy, version of 2 December 2026</footer>
 </body>
 </html>

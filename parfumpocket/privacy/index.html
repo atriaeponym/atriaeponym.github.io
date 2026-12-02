@@ -43,7 +43,7 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
 </head>
 <body>
 <h1>Politique de confidentialité — <bdi>Perfume Price Tracker</bdi></h1>
-<div class="sub">Dernière mise à jour : 10 novembre 2026 · <a href="en/">English</a></div>
+<div class="sub">Dernière mise à jour : 2 décembre 2026 · <a href="en/">English</a></div>
 
 <p><bdi>Perfume Price Tracker</bdi> suit le prix des parfums chez plusieurs boutiques en ligne, montre leur
 évolution et prévient quand une offre intéressante apparaît.</p>
@@ -65,7 +65,7 @@ votre téléphone</strong>. L'application ne vous demande ni nom, ni adresse e-m
 
 <h2>Les prix</h2>
 <p>Le catalogue et les prix viennent des pages publiques des boutiques, relevées chaque jour par
-le service de l'application, hébergé par <strong>Supabase</strong> à Paris (Union européenne).
+le serveur de l'application (Hetzner, Allemagne), et sont conservés par <strong>Supabase</strong> à Paris (Union européenne).
 Votre téléphone télécharge ces prix ; il n'envoie rien sur vous. Comme pour tout échange sur
 Internet, l'hébergeur voit l'adresse IP de connexion ; l'application ne la relie à rien.</p>
 
@@ -103,8 +103,10 @@ la politique de confidentialité de la boutique.</p>
 <ul>
   <li><strong>Supabase</strong> : hébergement du catalogue et des prix (sous-traitant, Union
       européenne).</li>
-  <li><strong>GitHub</strong> : exécution du relevé quotidien des prix, sans aucune donnée
-      d'utilisateur.</li>
+  <li><strong>Hetzner</strong> : serveur qui fait le relevé quotidien des prix (Nuremberg, Allemagne,
+      Union européenne), sans aucune donnée d'utilisateur.</li>
+  <li><strong>GitHub</strong> : construction de l'index de recherche du catalogue, et relevé des prix de
+      secours si le serveur est indisponible, sans aucune donnée d'utilisateur.</li>
   <li><strong>Google</strong> et <strong>Apple</strong> : distribution de l'application.</li>
 </ul>
 
@@ -114,6 +116,6 @@ la politique de confidentialité de la boutique.</p>
 efface tout ce qu'elle a enregistré sur votre téléphone. Vous pouvez aussi saisir la CNIL
 (<a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
 
-<footer>Perfume Price Tracker — Atria.Eponym · France<br>Politique de confidentialité, version du 10 novembre 2026</footer>
+<footer>Perfume Price Tracker — Atria.Eponym · France<br>Politique de confidentialité, version du 2 décembre 2026</footer>
 </body>
 </html>
