@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/nb/","description":"Gratis app for aksjekurser: Euronext Paris og CAC 40, europeiske og amerikanske aksjer, forsinket 15 min, dagens vinnere og tapere. Uten reklame og konto.","inLanguage":"nb","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/nb/","description":"Gratis app for aksjekurser: Euronext Paris og CAC 40, europeiske og amerikanske aksjer, forsinket 15 min, dagens vinnere og tapere. Uten reklame og konto.","inLanguage":"nb","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"nb","mainEntity":[{"@type":"Question","name":"Er Stock Cockpit gratis?","acceptedAnswer":{"@type":"Answer","text":"Ja. Stock Cockpit er gratis, uten reklame og uten konto. På Android kan du gi en donasjon fra skjermen « À propos » (Om); den låser ikke opp noen funksjon."}},{"@type":"Question","name":"Er kursene forsinket?","acceptedAnswer":{"@type":"Answer","text":"Ja. Kursene er forsinket minst 15 minutter og hentes hvert minutt. Klokkeslettet og kilden for kursen vises alltid ved siden av prisen."}},{"@type":"Question","name":"Hvilke børser dekkes?","acceptedAnswer":{"@type":"Answer","text":"Euronext Paris, inkludert Euronext Growth og Euronext Access, Euronext Amsterdam, Brussel, Lisboa og Milano, samt amerikanske og britiske aksjer og aksjer fra andre europeiske land som er notert i euro på Tradegate."}},{"@type":"Question","name":"Kan man se vinnere og tapere i CAC 40?","acceptedAnswer":{"@type":"Answer","text":"Ja. Fanen « Palmarès » viser de 5 største vinnerne og de 5 største taperne på siste handelsdag for CAC 40, Dow Jones, Nasdaq 100, DAX, Euro Stoxx 50 og FTSE 100."}},{"@type":"Question","name":"Gir Stock Cockpit investeringsråd?","acceptedAnswer":{"@type":"Answer","text":"Nei. Dataene gis kun til informasjon og utgjør ikke investeringsrådgivning. Kontroller alltid en kurs hos banken eller megleren din før du legger inn en ordre."}},{"@type":"Question","name":"Hvordan deler jeg en aksjeliste?","acceptedAnswer":{"@type":"Answer","text":"Åpne menyen for listen og del den: appen lager en lenke som inneholder navnet på listen og aksjenes tickere, uten kurser og uten noe om deg. Den som åpner lenken, legger til listen med ett trykk. På en Windows-PC kopieres lenken til utklippstavlen; for å legge til en mottatt liste limer du inn lenken i « Importer une liste » (Importer en liste)."}},{"@type":"Question","name":"Hvilke enheter fungerer Stock Cockpit på?","acceptedAnswer":{"@type":"Answer","text":"På Android 8 eller nyere, via Google Play, og på PC med Windows 10 (versjon 1809) eller Windows 11, via Microsoft Store. Appens grensesnitt er på fransk."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/nb/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/nb/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="Skjermbilder">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="Skjermen « Marchés » (Markeder) i Stock Cockpit på Android: dagens trend for CAC 40, Dow Jones og S&amp;P 500, deretter en liste over aksjer fra Paris-børsen med kurs i euro og dagens endring" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="Siden til en aksje i Stock Cockpit: kursen til LVMH på Euronext Paris, dagens endring, merket « différé 15 min » (forsinket 15 min) med klokkeslettet for kursen, og diagrammet for handelsdagen med høyeste og laveste kurs" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="Topplisten for CAC 40 i Stock Cockpit: handelsdagens 5 største vinnere og 5 største tapere, med kurs og prosentvis endring" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="Søk etter en aksje på navn i Stock Cockpit, med handelsplassen (Tradegate eller Euronext) og en knapp for å legge den til i en liste" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="Skjermen « Marchés » (Markeder) i Stock Cockpit på Android: dagens trend for CAC 40, Dow Jones og S&amp;P 500, deretter en liste over aksjer fra Paris-børsen med kurs i euro og dagens endring" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="Siden for en aksje i Stock Cockpit: kursen til TotalEnergies på Euronext Paris, dagens endring og handelsdagens interaktive diagram fra TradingView" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="Topplisten for CAC 40 i Stock Cockpit: handelsdagens 5 største vinnere og 5 største tapere, med kurs og prosentvis endring" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>Kurser fra Paris-børsen og de store markedene</h2>
 <p>Søk etter en aksje på navn eller ticker og legg den til i listen din: siste kurs, dagens endring
-og kurven for handelsdagen vises på startskjermen.</p>
+og kurven for handelsdagen vises på startskjermen. Startskjermen fremhever dagens største oppgang og største nedgang i listen din.</p>
 <ul>
 <li><b>Euronext</b>: Paris, inkludert Euronext Growth og Euronext Access, samt Amsterdam, Brussel, Lisboa og Milano,
 med de forsinkede kursene som Euronext publiserer.</li>
@@ -148,14 +159,13 @@ med de forsinkede kursene som Euronext publiserer.</li>
 <section>
 <h2>Et oversiktlig diagram for hver aksje</h2>
 <p>Trykk på en aksje: kurs, endring i euro og i prosent, åpningskurs, dagens høyeste og laveste
-og forrige dags sluttkurs. Diagrammet har en prisskala, en tidsakse og markerer høyeste og laveste kurs.</p>
-<p>Det dekker dagens handel og uken, deretter én måned, seks måneder, ett år, fem år og ti år, etter hvert som aksjens
-historikk bygges opp.</p>
+og forrige dags sluttkurs. Det interaktive diagrammet leveres gratis av TradingView: du zoomer med to fingre, og et langt trykk viser dato og verdi.</p>
+<p>Det dekker dagen, uken, én måned, tre måneder, ett år, fem år eller hele aksjens historikk.</p>
 </section>
 <section>
 <h2>Dagens trend for CAC 40 og de viktigste indeksene</h2>
 <p>Øverst på skjermen: CAC 40, Dow Jones, S&amp;P 500, Nasdaq 100, DAX, Euro Stoxx 50 og FTSE 100, med dagens endring
-og status for børsen (åpen, eller når den åpner).</p>
+og status for børsen (åpen, eller når den åpner). Trykk på en indeks for å åpne diagrammet for flere år.</p>
 <p class="note">En indeks kan ikke handles: trenden måles på et indeksfond (ETF) som følger den, notert i euro
 på Tradegate. Den kan derfor avvike litt fra selve indeksen, for eksempel på grunn av eurokursen for amerikanske
 og britiske indekser.</p>
@@ -194,6 +204,7 @@ banken eller megleren din før du legger inn en ordre.</li>
 <li>Ingen konto, ingen reklame, ingen analyseverktøy.</li>
 <li>Listene dine blir værende på telefonen eller PC-en din.</li>
 <li>Når du søker etter en aksje, sendes bare den innskrevne teksten til appens tjeneste, uten noe som identifiserer deg.</li>
+<li>For å vise et diagram kobler enheten din seg direkte til TradingViews servere, som for en nettside: de ser enhetens IP-adresse og symbolet som vises. Appen sender dem ingenting annet.</li>
 </ul>
 <p>Detaljene står i <a href="/stockcockpit/privacy/en/">personvernerklæringen (på engelsk)</a>.</p>
 </section>

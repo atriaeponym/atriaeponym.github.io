@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/","description":"Appli gratuite de suivi de la Bourse de Paris : cours des actions du CAC 40, d'Europe et des US, différés de 15 min, palmarès du jour. Sans pub ni compte.","inLanguage":"fr","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/","description":"Appli gratuite de suivi de la Bourse de Paris : cours des actions du CAC 40, d'Europe et des US, différés de 15 min, palmarès du jour. Sans pub ni compte.","inLanguage":"fr","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Stock Cockpit est-elle gratuite ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Stock Cockpit est gratuite, sans publicité et sans compte. Sur Android, un don est possible depuis l'écran À propos ; il ne débloque aucune fonction."}},{"@type":"Question","name":"Les cours sont-ils différés ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Les cours sont différés d'au moins 15 minutes et relevés chaque minute. L'heure du cours et sa source sont toujours affichées à côté du prix."}},{"@type":"Question","name":"Quelles bourses sont couvertes ?","acceptedAnswer":{"@type":"Answer","text":"Euronext Paris, y compris Euronext Growth et Euronext Access, Euronext Amsterdam, Bruxelles, Lisbonne et Milan, ainsi que les actions américaines, britanniques et d'autres pays d'Europe cotées en euros sur Tradegate."}},{"@type":"Question","name":"Peut-on voir le palmarès du CAC 40 ?","acceptedAnswer":{"@type":"Answer","text":"Oui. L'onglet Palmarès montre les 5 plus fortes hausses et les 5 plus fortes baisses de la dernière séance pour le CAC 40, le Dow Jones, le Nasdaq 100, le DAX, l'Euro Stoxx 50 et le FTSE 100."}},{"@type":"Question","name":"Stock Cockpit donne-t-elle des conseils d'investissement ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les données sont fournies à titre d'information et ne constituent pas un conseil en investissement. Vérifiez toujours un cours auprès de votre intermédiaire avant de passer un ordre."}},{"@type":"Question","name":"Comment partager une liste d'actions ?","acceptedAnswer":{"@type":"Answer","text":"Ouvrez le menu de la liste et partagez-la : l'appli crée un lien qui contient le nom de la liste et les codes des actions, sans aucun cours ni rien sur vous. La personne qui l'ouvre ajoute la liste en un geste. Sur PC Windows, le lien est copié dans le presse-papiers ; pour ajouter une liste reçue, collez son lien dans « Importer une liste »."}},{"@type":"Question","name":"Sur quels appareils fonctionne Stock Cockpit ?","acceptedAnswer":{"@type":"Answer","text":"Sur Android 8 ou plus récent, par Google Play, et sur PC avec Windows 10 (version 1809) ou Windows 11, par le Microsoft Store."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/fr/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="Captures d&#x27;écran">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="Écran Marchés de Stock Cockpit sur Android : tendance du jour du CAC 40, du Dow Jones et du S&amp;P 500, puis une liste d&#x27;actions de la Bourse de Paris avec leur cours en euros et leur variation du jour" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="Fiche d&#x27;une action dans Stock Cockpit : cours de LVMH sur Euronext Paris, variation du jour, mention « différé 15 min » avec l&#x27;heure du cours, et graphique de la séance avec son plus haut et son plus bas" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="Palmarès du CAC 40 dans Stock Cockpit : les 5 plus fortes hausses et les 5 plus fortes baisses de la séance, avec cours et variation en pourcentage" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="Recherche d&#x27;une action par son nom dans Stock Cockpit, avec sa place de cotation (Tradegate ou Euronext) et un bouton pour l&#x27;ajouter à sa liste" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="Écran Marchés de Stock Cockpit sur Android : tendance du jour du CAC 40, du Dow Jones et du S&amp;P 500, puis une liste d&#x27;actions de la Bourse de Paris avec leur cours en euros et leur variation du jour" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="Fiche d&#x27;une action dans Stock Cockpit : cours de TotalEnergies sur Euronext Paris, variation du jour et graphique interactif de la séance fourni par TradingView" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="Palmarès du CAC 40 dans Stock Cockpit : les 5 plus fortes hausses et les 5 plus fortes baisses de la séance, avec cours et variation en pourcentage" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>Les cours de la Bourse de Paris et des grandes places</h2>
 <p>Cherchez une action par son nom ou son code, ajoutez-la à votre liste : son dernier cours, sa variation du jour
-et la courbe de la séance s'affichent sur l'écran d'accueil.</p>
+et la courbe de la séance s'affichent sur l'écran d'accueil. L'accueil met en avant la plus forte hausse et la plus forte baisse du jour dans votre liste.</p>
 <ul>
 <li><b>Euronext</b> : Paris, y compris Euronext Growth et Euronext Access, ainsi qu'Amsterdam, Bruxelles, Lisbonne et Milan,
 avec les cours différés publiés par Euronext.</li>
@@ -148,14 +159,13 @@ avec les cours différés publiés par Euronext.</li>
 <section>
 <h2>Un graphique lisible pour chaque action</h2>
 <p>Touchez une action : son cours, sa variation en euros et en pourcentage, l'ouverture, les plus haut et plus bas du jour
-et la clôture de la veille. Le graphique a une échelle de prix, un axe du temps, et son plus haut et son plus bas marqués.</p>
-<p>Il couvre la séance du jour et la semaine, puis un mois, six mois, un an, cinq ans et dix ans, à mesure que l'historique
-de l'action se construit.</p>
+et la clôture de la veille. Le graphique interactif est fourni gratuitement par TradingView : il se zoome avec deux doigts, et un appui long affiche la date et la valeur.</p>
+<p>Il couvre la journée, la semaine, un mois, trois mois, un an, cinq ans ou tout l'historique de l'action.</p>
 </section>
 <section>
 <h2>La tendance du jour du CAC 40 et des grands indices</h2>
 <p>En haut de l'écran : CAC 40, Dow Jones, S&amp;P 500, Nasdaq 100, DAX, Euro Stoxx 50 et FTSE 100, avec leur variation
-du jour et l'état de leur place de cotation (ouverte, ou quand elle ouvre).</p>
+du jour et l'état de leur place de cotation (ouverte, ou quand elle ouvre). Touchez un indice pour ouvrir son graphique sur plusieurs années.</p>
 <p class="note">Un indice ne se négocie pas : sa tendance est mesurée sur un fonds indiciel (ETF) qui le suit, coté en euros
 sur Tradegate. Elle peut donc s'écarter un peu de l'indice lui-même, par exemple avec le cours de l'euro pour les indices
 américains et britanniques.</p>
@@ -194,6 +204,7 @@ votre intermédiaire avant de passer un ordre.</li>
 <li>Aucun compte, aucune publicité, aucun outil de mesure d'audience.</li>
 <li>Vos listes restent sur votre téléphone ou votre PC.</li>
 <li>Quand vous cherchez une action, seul le texte saisi part vers le service de l'appli, sans rien qui vous identifie.</li>
+<li>Pour afficher un graphique, votre appareil se connecte directement aux serveurs de TradingView, comme pour une page web : ils voient son adresse IP et le symbole affiché. L'appli ne leur envoie rien d'autre.</li>
 </ul>
 <p>Le détail est dans la <a href="/stockcockpit/privacy/">politique de confidentialité</a>.</p>
 </section>

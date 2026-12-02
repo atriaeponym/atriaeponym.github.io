@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/th/","description":"แอปฟรีสำหรับติดตามราคาหุ้น: Euronext Paris และ CAC 40 หุ้นยุโรปและสหรัฐฯ ล่าช้า 15 นาที หุ้นขึ้นลงแรงประจำวัน ไม่มีโฆษณา ไม่ต้องมีบัญชี","inLanguage":"th","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/th/","description":"แอปฟรีสำหรับติดตามราคาหุ้น: Euronext Paris และ CAC 40 หุ้นยุโรปและสหรัฐฯ ล่าช้า 15 นาที หุ้นขึ้นลงแรงประจำวัน ไม่มีโฆษณา ไม่ต้องมีบัญชี","inLanguage":"th","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"th","mainEntity":[{"@type":"Question","name":"Stock Cockpit ใช้ฟรีหรือไม่","acceptedAnswer":{"@type":"Answer","text":"ใช่ Stock Cockpit ใช้ฟรี ไม่มีโฆษณา และไม่ต้องมีบัญชี บน Android สามารถบริจาคได้จากหน้าจอ “À propos” (เกี่ยวกับ) ซึ่งไม่ได้ปลดล็อกฟีเจอร์ใด"}},{"@type":"Question","name":"ราคาล่าช้าหรือไม่","acceptedAnswer":{"@type":"Answer","text":"ใช่ ราคาล่าช้าอย่างน้อย 15 นาทีและอัปเดตทุกนาที เวลาของราคาและแหล่งที่มาจะแสดงข้างราคาเสมอ"}},{"@type":"Question","name":"ครอบคลุมตลาดหุ้นใดบ้าง","acceptedAnswer":{"@type":"Answer","text":"Euronext Paris รวมถึง Euronext Growth และ Euronext Access, Euronext Amsterdam, บรัสเซลส์, ลิสบอน และมิลาน ตลอดจนหุ้นสหรัฐฯ สหราชอาณาจักร และประเทศอื่นในยุโรปที่ซื้อขายเป็นยูโรบน Tradegate"}},{"@type":"Question","name":"ดูหุ้นขึ้นลงแรงของ CAC 40 ได้หรือไม่","acceptedAnswer":{"@type":"Answer","text":"ได้ แท็บ “Palmarès” แสดงหุ้นที่ขึ้นมากที่สุด 5 ตัวและลงมากที่สุด 5 ตัวของรอบการซื้อขายล่าสุดสำหรับ CAC 40, Dow Jones, Nasdaq 100, DAX, Euro Stoxx 50 และ FTSE 100"}},{"@type":"Question","name":"Stock Cockpit ให้คำแนะนำการลงทุนหรือไม่","acceptedAnswer":{"@type":"Answer","text":"ไม่ ข้อมูลมีไว้เพื่อเป็นข้อมูลเท่านั้น และไม่ถือเป็นคำแนะนำการลงทุน โปรดตรวจสอบราคากับโบรกเกอร์ของคุณทุกครั้งก่อนส่งคำสั่ง"}},{"@type":"Question","name":"แชร์รายการหุ้นได้อย่างไร","acceptedAnswer":{"@type":"Answer","text":"เปิดเมนูของรายการแล้วแชร์: แอปจะสร้างลิงก์ที่มีชื่อรายการและรหัสหุ้น โดยไม่มีราคาและไม่มีข้อมูลใดเกี่ยวกับคุณ ผู้ที่เปิดลิงก์จะเพิ่มรายการได้ในการแตะครั้งเดียว บนพีซี Windows ลิงก์จะถูกคัดลอกไปยังคลิปบอร์ด หากต้องการเพิ่มรายการที่ได้รับ ให้วางลิงก์ใน “Importer une liste” (นำเข้ารายการ)"}},{"@type":"Question","name":"Stock Cockpit ใช้งานบนอุปกรณ์ใดได้บ้าง","acceptedAnswer":{"@type":"Answer","text":"บน Android 8 ขึ้นไป ผ่าน Google Play และบนพีซีที่ใช้ Windows 10 (เวอร์ชัน 1809) หรือ Windows 11 ผ่าน Microsoft Store อินเทอร์เฟซของแอปเป็นภาษาฝรั่งเศส"}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/th/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/th/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="ภาพหน้าจอ">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="หน้าจอตลาดของ Stock Cockpit บน Android: แนวโน้มประจำวันของ CAC 40, Dow Jones และ S&amp;P 500 ตามด้วยรายการหุ้นในตลาดหุ้นปารีสพร้อมราคาเป็นยูโรและการเปลี่ยนแปลงประจำวัน" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="หน้าหุ้นใน Stock Cockpit: ราคาของ LVMH บน Euronext Paris การเปลี่ยนแปลงประจำวัน ป้าย “différé 15 min” (ล่าช้า 15 นาที) พร้อมเวลาของราคา และกราฟของรอบการซื้อขายพร้อมจุดสูงสุดและต่ำสุด" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="หุ้นขึ้นลงแรงของ CAC 40 ใน Stock Cockpit: หุ้นที่ขึ้นมากที่สุด 5 ตัวและลงมากที่สุด 5 ตัวของรอบการซื้อขาย พร้อมราคาและการเปลี่ยนแปลงเป็นเปอร์เซ็นต์" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="การค้นหาหุ้นตามชื่อใน Stock Cockpit พร้อมตลาดที่ซื้อขาย (Tradegate หรือ Euronext) และปุ่มเพิ่มลงในรายการ" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="หน้าจอตลาดของ Stock Cockpit บน Android: แนวโน้มประจำวันของ CAC 40, Dow Jones และ S&amp;P 500 ตามด้วยรายการหุ้นในตลาดหุ้นปารีสพร้อมราคาเป็นยูโรและการเปลี่ยนแปลงประจำวัน" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="หน้าหุ้นใน Stock Cockpit: ราคา TotalEnergies ใน Euronext Paris การเปลี่ยนแปลงของวัน และกราฟแบบโต้ตอบของวันทำการจาก TradingView" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="หุ้นขึ้นลงแรงของ CAC 40 ใน Stock Cockpit: หุ้นที่ขึ้นมากที่สุด 5 ตัวและลงมากที่สุด 5 ตัวของรอบการซื้อขาย พร้อมราคาและการเปลี่ยนแปลงเป็นเปอร์เซ็นต์" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>ราคาหุ้นในตลาดหุ้นปารีสและตลาดหลักทั่วโลก</h2>
 <p>ค้นหาหุ้นตามชื่อหรือรหัส แล้วเพิ่มลงในรายการของคุณ: ราคาล่าสุด การเปลี่ยนแปลงประจำวัน
-และเส้นกราฟของรอบการซื้อขายจะแสดงบนหน้าจอหลัก</p>
+และเส้นกราฟของรอบการซื้อขายจะแสดงบนหน้าจอหลัก หน้าแรกจะเน้นหุ้นที่ขึ้นมากที่สุดและลงมากที่สุดของวันในรายการของคุณ</p>
 <ul>
 <li><b>Euronext</b>: ปารีส รวมถึง Euronext Growth และ Euronext Access ตลอดจนอัมสเตอร์ดัม บรัสเซลส์ ลิสบอน และมิลาน
 พร้อมราคาล่าช้าที่ Euronext เผยแพร่</li>
@@ -148,14 +159,13 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 <section>
 <h2>กราฟที่อ่านง่ายสำหรับหุ้นทุกตัว</h2>
 <p>แตะหุ้นตัวใดก็ได้: ราคา การเปลี่ยนแปลงเป็นยูโรและเปอร์เซ็นต์ ราคาเปิด ราคาสูงสุดและต่ำสุดของวัน
-และราคาปิดของวันก่อนหน้า กราฟมีสเกลราคา แกนเวลา และจุดสูงสุดกับต่ำสุดกำกับไว้</p>
-<p>ครอบคลุมรอบการซื้อขายวันนี้และสัปดาห์นี้ จากนั้นหนึ่งเดือน หกเดือน หนึ่งปี ห้าปี และสิบปี ตามที่ข้อมูลย้อนหลัง
-ของหุ้นสะสมเพิ่มขึ้น</p>
+และราคาปิดของวันก่อนหน้า กราฟแบบโต้ตอบให้บริการฟรีโดย TradingView คุณสามารถใช้สองนิ้วเพื่อซูม และกดค้างเพื่อดูวันที่และมูลค่า</p>
+<p>กราฟครอบคลุมช่วงวัน สัปดาห์ หนึ่งเดือน สามเดือน หนึ่งปี ห้าปี หรือประวัติทั้งหมดของหุ้น</p>
 </section>
 <section>
 <h2>แนวโน้มประจำวันของ CAC 40 และดัชนีหลัก</h2>
 <p>ด้านบนของหน้าจอ: CAC 40, Dow Jones, S&amp;P 500, Nasdaq 100, DAX, Euro Stoxx 50 และ FTSE 100 พร้อมการเปลี่ยนแปลง
-ประจำวันและสถานะของตลาด (เปิดอยู่ หรือจะเปิดเมื่อใด)</p>
+ประจำวันและสถานะของตลาด (เปิดอยู่ หรือจะเปิดเมื่อใด) แตะที่ดัชนีเพื่อเปิดกราฟย้อนหลังหลายปีของดัชนีนั้น</p>
 <p class="note">ดัชนีไม่สามารถซื้อขายได้โดยตรง แนวโน้มจึงวัดจากกองทุนดัชนี (ETF) ที่อ้างอิงดัชนีนั้น ซึ่งซื้อขายเป็นยูโร
 บน Tradegate จึงอาจต่างจากตัวดัชนีเล็กน้อย เช่น จากอัตราแลกเปลี่ยนยูโรสำหรับดัชนีของสหรัฐฯ
 และสหราชอาณาจักร</p>
@@ -194,6 +204,7 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 <li>ไม่ต้องมีบัญชี ไม่มีโฆษณา ไม่มีเครื่องมือวัดผู้เข้าชม</li>
 <li>รายการของคุณอยู่บนโทรศัพท์หรือพีซีของคุณ</li>
 <li>เมื่อคุณค้นหาหุ้น จะมีเพียงข้อความที่พิมพ์ส่งไปยังบริการของแอป โดยไม่มีข้อมูลใดที่ระบุตัวคุณ</li>
+<li>ในการแสดงกราฟ อุปกรณ์ของคุณจะเชื่อมต่อกับเซิร์ฟเวอร์ของ TradingView โดยตรง เช่นเดียวกับการเปิดหน้าเว็บ เซิร์ฟเวอร์จะเห็นที่อยู่ IP ของอุปกรณ์และสัญลักษณ์ที่แสดง แอปไม่ส่งข้อมูลอื่นใดให้อีก</li>
 </ul>
 <p>รายละเอียดอยู่ใน<a href="/stockcockpit/privacy/en/">นโยบายความเป็นส่วนตัว (ภาษาอังกฤษ)</a></p>
 </section>

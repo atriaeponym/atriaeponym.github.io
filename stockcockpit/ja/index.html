@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/ja/","description":"Euronext Paris・CAC 40、欧州株・米国株の株価を15分遅れで表示する無料アプリ。値上がり・値下がりランキング付き。広告なし、アカウント不要。","inLanguage":"ja","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/ja/","description":"Euronext Paris・CAC 40、欧州株・米国株の株価を15分遅れで表示する無料アプリ。値上がり・値下がりランキング付き。広告なし、アカウント不要。","inLanguage":"ja","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"Stock Cockpit は無料ですか？","acceptedAnswer":{"@type":"Answer","text":"はい。Stock Cockpit は無料で、広告もアカウントも不要です。Android では 「À propos」（このアプリについて）画面から寄付ができますが、寄付によって使える機能が増えることはありません。"}},{"@type":"Question","name":"株価は遅れて表示されますか？","acceptedAnswer":{"@type":"Answer","text":"はい。株価は少なくとも15分遅れで、1分ごとに更新されます。株価の時刻と提供元は常に株価の横に表示されます。"}},{"@type":"Question","name":"どの取引所に対応していますか？","acceptedAnswer":{"@type":"Answer","text":"Euronext Growth と Euronext Access を含む Euronext Paris、Euronext Amsterdam、ブリュッセル、リスボン、ミラノ、そして Tradegate でユーロ建てで取引されている米国・英国・その他の欧州諸国の株式です。"}},{"@type":"Question","name":"CAC 40 のランキングは見られますか？","acceptedAnswer":{"@type":"Answer","text":"はい。「Palmarès」 タブで、CAC 40、ダウ平均、Nasdaq 100、DAX、Euro Stoxx 50、FTSE 100 の直近の取引日の値上がり上位5銘柄と値下がり上位5銘柄を確認できます。"}},{"@type":"Question","name":"Stock Cockpit は投資助言をしますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。データは情報提供のみを目的としており、投資助言ではありません。注文を出す前に、必ずご利用の証券会社で株価をご確認ください。"}},{"@type":"Question","name":"銘柄リストはどのように共有しますか？","acceptedAnswer":{"@type":"Answer","text":"リストのメニューを開いて共有します。アプリがリスト名と銘柄コードだけを含むリンクを作成します。株価もお客様に関する情報も含まれません。リンクを開いた方はワンタップでリストを追加できます。Windows PC ではリンクがクリップボードにコピーされます。受け取ったリストを追加するには、リンクを 「Importer une liste」（リストをインポート）に貼り付けてください。"}},{"@type":"Question","name":"Stock Cockpit はどの端末で使えますか？","acceptedAnswer":{"@type":"Answer","text":"Android 8 以降では Google Play から、Windows 10（バージョン 1809）または Windows 11 の PC では Microsoft Store からご利用いただけます。アプリの画面表示はフランス語です。"}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/ja/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/ja/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="スクリーンショット">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="Android 版 Stock Cockpit のマーケット画面：CAC 40、ダウ平均、S&amp;P 500 の当日の動きと、パリ証券取引所の銘柄リスト（ユーロ建て株価と当日の騰落率）" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="Stock Cockpit の銘柄画面：Euronext Paris の LVMH の株価、当日の騰落、株価の時刻付きの 「différé 15 min」（15分遅れ）表示、高値と安値を示した当日のチャート" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="Stock Cockpit の CAC 40 ランキング：当日の値上がり上位5銘柄と値下がり上位5銘柄、株価と騰落率" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="Stock Cockpit で銘柄名から検索する画面：取引市場（Tradegate または Euronext）とリストに追加するボタン" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="Android 版 Stock Cockpit のマーケット画面：CAC 40、ダウ平均、S&amp;P 500 の当日の動きと、パリ証券取引所の銘柄リスト（ユーロ建て株価と当日の騰落率）" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="Stock Cockpit の銘柄画面：Euronext Paris の TotalEnergies の株価、当日の騰落、TradingView 提供の当日のインタラクティブチャート" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="Stock Cockpit の CAC 40 ランキング：当日の値上がり上位5銘柄と値下がり上位5銘柄、株価と騰落率" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>パリ証券取引所と主要市場の株価</h2>
 <p>銘柄名またはコードで検索してリストに追加すると、最新の株価、当日の騰落、
-当日のチャートがホーム画面に表示されます。</p>
+当日のチャートがホーム画面に表示されます。ホーム画面では、リスト内で当日の値上がり率と値下がり率が最も大きい銘柄を強調表示します。</p>
 <ul>
 <li><b>Euronext</b>：Euronext Growth と Euronext Access を含むパリ、およびアムステルダム、ブリュッセル、リスボン、ミラノ。
 Euronext が公表する遅延株価を使用します。</li>
@@ -148,14 +159,13 @@ Euronext が公表する遅延株価を使用します。</li>
 <section>
 <h2>銘柄ごとの見やすいチャート</h2>
 <p>銘柄をタップすると、株価、ユーロとパーセントでの騰落、始値、当日の高値と安値、
-前日終値が表示されます。チャートには価格の目盛り、時間軸、高値と安値の印があります。</p>
-<p>当日と1週間に加え、銘柄の履歴が蓄積されるにつれて、1か月、6か月、1年、5年、10年の期間も
-表示できるようになります。</p>
+前日終値が表示されます。インタラクティブなチャートは TradingView が無料で提供しています。2本の指で拡大でき、長押しすると日付と値が表示されます。</p>
+<p>当日、1週間、1か月、3か月、1年、5年、または銘柄の全期間を表示できます。</p>
 </section>
 <section>
 <h2>CAC 40 と主要指数の当日の動き</h2>
 <p>画面上部に CAC 40、ダウ平均、S&amp;P 500、Nasdaq 100、DAX、Euro Stoxx 50、FTSE 100 の当日の騰落と、
-各市場の状態（取引中、または取引開始時刻）を表示します。</p>
+各市場の状態（取引中、または取引開始時刻）を表示します。指数をタップすると、数年分のチャートが開きます。</p>
 <p class="note">指数そのものは売買できないため、その動きは指数に連動するインデックスファンド（ETF）で測定しています。ETF は
 Tradegate でユーロ建てで取引されています。そのため、米国や英国の指数ではユーロの為替レートなどにより、
 指数そのものとわずかに異なる場合があります。</p>
@@ -194,6 +204,7 @@ Nasdaq 100、DAX、Euro Stoxx 50、FTSE 100 の値上がり上位5銘柄と値�
 <li>アカウントなし、広告なし、アクセス解析ツールなし。</li>
 <li>リストはお使いのスマートフォンまたは PC に保存されます。</li>
 <li>銘柄を検索すると、入力した文字列だけがアプリのサービスに送られ、お客様を特定する情報は送られません。</li>
+<li>チャートを表示するとき、お客様の端末はウェブページを開く場合と同じように TradingView のサーバーに直接接続します。サーバーには端末の IP アドレスと表示中の銘柄コードが伝わります。アプリがそれ以外の情報を送ることはありません。</li>
 </ul>
 <p>詳しくは<a href="/stockcockpit/privacy/en/">プライバシーポリシー（英語）</a>をご覧ください。</p>
 </section>

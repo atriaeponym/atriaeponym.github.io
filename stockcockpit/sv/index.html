@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/sv/","description":"Gratis app för aktiekurser: Euronext Paris och CAC 40, europeiska och amerikanska aktier, fördröjda 15 min, dagens vinnare och förlorare. Utan reklam.","inLanguage":"sv","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/sv/","description":"Gratis app för aktiekurser: Euronext Paris och CAC 40, europeiska och amerikanska aktier, fördröjda 15 min, dagens vinnare och förlorare. Utan reklam.","inLanguage":"sv","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"sv","mainEntity":[{"@type":"Question","name":"Är Stock Cockpit gratis?","acceptedAnswer":{"@type":"Answer","text":"Ja. Stock Cockpit är gratis, utan reklam och utan konto. På Android går det att ge en donation från skärmen ”À propos” (Om); den låser inte upp någon funktion."}},{"@type":"Question","name":"Är kurserna fördröjda?","acceptedAnswer":{"@type":"Answer","text":"Ja. Kurserna är fördröjda minst 15 minuter och hämtas varje minut. Kursens klockslag och källa visas alltid bredvid priset."}},{"@type":"Question","name":"Vilka börser täcks?","acceptedAnswer":{"@type":"Answer","text":"Euronext Paris, inklusive Euronext Growth och Euronext Access, Euronext Amsterdam, Bryssel, Lissabon och Milano, samt amerikanska och brittiska aktier och aktier från andra europeiska länder som är noterade i euro på Tradegate."}},{"@type":"Question","name":"Kan man se vinnare och förlorare i CAC 40?","acceptedAnswer":{"@type":"Answer","text":"Ja. Fliken ”Palmarès” visar de 5 största vinnarna och de 5 största förlorarna under senaste handelsdagen för CAC 40, Dow Jones, Nasdaq 100, DAX, Euro Stoxx 50 och FTSE 100."}},{"@type":"Question","name":"Ger Stock Cockpit investeringsråd?","acceptedAnswer":{"@type":"Answer","text":"Nej. Uppgifterna tillhandahålls endast i informationssyfte och utgör inte investeringsrådgivning. Kontrollera alltid en kurs hos din bank eller mäklare innan du lägger en order."}},{"@type":"Question","name":"Hur delar jag en aktielista?","acceptedAnswer":{"@type":"Answer","text":"Öppna listans meny och dela den: appen skapar en länk som innehåller listans namn och aktiernas kortnamn, utan kurser och utan något om dig. Den som öppnar länken lägger till listan med ett tryck. På en Windows-dator kopieras länken till urklipp; för att lägga till en mottagen lista klistrar du in länken i ”Importer une liste” (Importera en lista)."}},{"@type":"Question","name":"Vilka enheter fungerar Stock Cockpit på?","acceptedAnswer":{"@type":"Answer","text":"På Android 8 eller senare, via Google Play, och på datorer med Windows 10 (version 1809) eller Windows 11, via Microsoft Store. Appens gränssnitt är på franska."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/sv/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/sv/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="Skärmbilder">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="Skärmen ”Marchés” (Marknader) i Stock Cockpit på Android: dagens trend för CAC 40, Dow Jones och S&amp;P 500, därunder en lista med aktier från Parisbörsen med kurs i euro och dagens förändring" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="En akties sida i Stock Cockpit: kursen för LVMH på Euronext Paris, dagens förändring, märkningen ”différé 15 min” (fördröjd 15 min) med kursens klockslag och diagrammet för handelsdagen med högsta och lägsta notering" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="Topplistan för CAC 40 i Stock Cockpit: handelsdagens 5 största vinnare och 5 största förlorare, med kurs och procentuell förändring" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="Sökning efter en aktie på namn i Stock Cockpit, med handelsplats (Tradegate eller Euronext) och en knapp för att lägga till den i en lista" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="Skärmen ”Marchés” (Marknader) i Stock Cockpit på Android: dagens trend för CAC 40, Dow Jones och S&amp;P 500, därunder en lista med aktier från Parisbörsen med kurs i euro och dagens förändring" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="En akties sida i Stock Cockpit: kursen för TotalEnergies på Euronext Paris, dagens förändring och handelsdagens interaktiva diagram från TradingView" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="Topplistan för CAC 40 i Stock Cockpit: handelsdagens 5 största vinnare och 5 största förlorare, med kurs och procentuell förändring" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>Kurser från Parisbörsen och de stora marknaderna</h2>
 <p>Sök efter en aktie på namn eller kortnamn och lägg till den i din lista: senaste kurs, dagens förändring
-och handelsdagens kurva visas på startskärmen.</p>
+och handelsdagens kurva visas på startskärmen. Startskärmen lyfter fram dagens största uppgång och största nedgång i din lista.</p>
 <ul>
 <li><b>Euronext</b>: Paris, inklusive Euronext Growth och Euronext Access, samt Amsterdam, Bryssel, Lissabon och Milano,
 med de fördröjda kurser som Euronext publicerar.</li>
@@ -148,14 +159,13 @@ med de fördröjda kurser som Euronext publicerar.</li>
 <section>
 <h2>Ett tydligt diagram för varje aktie</h2>
 <p>Tryck på en aktie: kurs, förändring i euro och i procent, öppningskurs, dagens högsta och lägsta
-samt föregående dags stängning. Diagrammet har en prisskala, en tidsaxel och markerar högsta och lägsta notering.</p>
-<p>Det täcker dagens handel och veckan, sedan en månad, sex månader, ett år, fem år och tio år, i takt med att aktiens
-historik byggs upp.</p>
+samt föregående dags stängning. Det interaktiva diagrammet tillhandahålls kostnadsfritt av TradingView: du zoomar med två fingrar, och en lång tryckning visar datum och värde.</p>
+<p>Det täcker dagen, veckan, en månad, tre månader, ett år, fem år eller aktiens hela historik.</p>
 </section>
 <section>
 <h2>Dagens trend för CAC 40 och de viktigaste indexen</h2>
 <p>Överst på skärmen: CAC 40, Dow Jones, S&amp;P 500, Nasdaq 100, DAX, Euro Stoxx 50 och FTSE 100, med dagens förändring
-och status för respektive börs (öppen, eller när den öppnar).</p>
+och status för respektive börs (öppen, eller när den öppnar). Tryck på ett index för att öppna dess diagram över flera år.</p>
 <p class="note">Ett index går inte att handla: trenden mäts på en indexfond (ETF) som följer indexet och är noterad i euro
 på Tradegate. Den kan därför avvika något från själva indexet, till exempel på grund av eurokursen för amerikanska
 och brittiska index.</p>
@@ -194,6 +204,7 @@ din bank eller mäklare innan du lägger en order.</li>
 <li>Inget konto, ingen reklam, inga analysverktyg.</li>
 <li>Dina listor stannar på din telefon eller dator.</li>
 <li>När du söker efter en aktie skickas bara den inskrivna texten till appens tjänst, utan något som identifierar dig.</li>
+<li>För att visa ett diagram ansluter din enhet direkt till TradingViews servrar, som för en webbsida: de ser enhetens IP-adress och den visade symbolen. Appen skickar inget annat till dem.</li>
 </ul>
 <p>Detaljerna finns i <a href="/stockcockpit/privacy/en/">integritetspolicyn (på engelska)</a>.</p>
 </section>

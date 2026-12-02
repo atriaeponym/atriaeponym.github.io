@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/nl/","description":"Gratis app voor aandelenkoersen: Euronext Parijs en CAC 40, Europese en VS-aandelen, 15 min vertraagd, stijgers en dalers van de dag. Zonder reclame.","inLanguage":"nl","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/nl/","description":"Gratis app voor aandelenkoersen: Euronext Parijs en CAC 40, Europese en VS-aandelen, 15 min vertraagd, stijgers en dalers van de dag. Zonder reclame.","inLanguage":"nl","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"nl","mainEntity":[{"@type":"Question","name":"Is Stock Cockpit gratis?","acceptedAnswer":{"@type":"Answer","text":"Ja. Stock Cockpit is gratis, zonder reclame en zonder account. Op Android is een donatie mogelijk via het scherm “À propos” (Over); daarmee wordt geen enkele functie ontgrendeld."}},{"@type":"Question","name":"Zijn de koersen vertraagd?","acceptedAnswer":{"@type":"Answer","text":"Ja. De koersen zijn minstens 15 minuten vertraagd en worden elke minuut opgehaald. Het tijdstip van de koers en de bron staan altijd naast de prijs."}},{"@type":"Question","name":"Welke beurzen worden gedekt?","acceptedAnswer":{"@type":"Answer","text":"Euronext Parijs, inclusief Euronext Growth en Euronext Access, Euronext Amsterdam, Brussel, Lissabon en Milaan, en daarnaast Amerikaanse en Britse aandelen en aandelen uit andere Europese landen die in euro op Tradegate genoteerd staan."}},{"@type":"Question","name":"Kan ik de stijgers en dalers van de CAC 40 zien?","acceptedAnswer":{"@type":"Answer","text":"Ja. Het tabblad “Palmarès” toont de 5 grootste stijgers en de 5 grootste dalers van de laatste handelsdag voor de CAC 40, de Dow Jones, de Nasdaq 100, de DAX, de Euro Stoxx 50 en de FTSE 100."}},{"@type":"Question","name":"Geeft Stock Cockpit beleggingsadvies?","acceptedAnswer":{"@type":"Answer","text":"Nee. De gegevens zijn uitsluitend bedoeld ter informatie en vormen geen beleggingsadvies. Controleer een koers altijd bij uw bank of broker voordat u een order plaatst."}},{"@type":"Question","name":"Hoe deel ik een lijst met aandelen?","acceptedAnswer":{"@type":"Answer","text":"Open het menu van de lijst en deel hem: de app maakt een link met de naam van de lijst en de tickersymbolen van de aandelen, zonder koersen en zonder iets over u. Wie de link opent, voegt de lijst met één tik toe. Op een Windows-pc wordt de link naar het klembord gekopieerd; om een ontvangen lijst toe te voegen, plakt u de link in “Importer une liste” (Lijst importeren)."}},{"@type":"Question","name":"Op welke apparaten werkt Stock Cockpit?","acceptedAnswer":{"@type":"Answer","text":"Op Android 8 of nieuwer, via Google Play, en op pc's met Windows 10 (versie 1809) of Windows 11, via de Microsoft Store. De interface van de app is in het Frans."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/nl/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/nl/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="Schermafbeeldingen">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="Scherm “Marchés” (Markten) van Stock Cockpit op Android: dagtrend van de CAC 40, de Dow Jones en de S&amp;P 500, daaronder een lijst met aandelen van de beurs van Parijs met hun koers in euro en hun dagverandering" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="Pagina van een aandeel in Stock Cockpit: koers van LVMH op Euronext Parijs, dagverandering, de vermelding “différé 15 min” (15 min vertraagd) met het tijdstip van de koers, en de grafiek van de handelsdag met de hoogste en laagste stand" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="Ranglijst van de CAC 40 in Stock Cockpit: de 5 grootste stijgers en de 5 grootste dalers van de handelsdag, met koers en procentuele verandering" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="Een aandeel zoeken op naam in Stock Cockpit, met de handelsplaats (Tradegate of Euronext) en een knop om het aan een lijst toe te voegen" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="Scherm “Marchés” (Markten) van Stock Cockpit op Android: dagtrend van de CAC 40, de Dow Jones en de S&amp;P 500, daaronder een lijst met aandelen van de beurs van Parijs met hun koers in euro en hun dagverandering" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="Pagina van een aandeel in Stock Cockpit: koers van TotalEnergies op Euronext Paris, dagverandering en interactieve grafiek van de handelsdag van TradingView" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="Ranglijst van de CAC 40 in Stock Cockpit: de 5 grootste stijgers en de 5 grootste dalers van de handelsdag, met koers en procentuele verandering" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>Koersen van de beurs van Parijs en de grote beurzen</h2>
 <p>Zoek een aandeel op naam of op tickersymbool en voeg het toe aan uw lijst: de laatste koers, de dagverandering
-en het verloop van de handelsdag verschijnen op het startscherm.</p>
+en het verloop van de handelsdag verschijnen op het startscherm. Het startscherm toont de grootste stijger en de grootste daler van de dag in uw lijst.</p>
 <ul>
 <li><b>Euronext</b>: Parijs, inclusief Euronext Growth en Euronext Access, en ook Amsterdam, Brussel, Lissabon en Milaan,
 met de vertraagde koersen die Euronext publiceert.</li>
@@ -148,14 +159,13 @@ met de vertraagde koersen die Euronext publiceert.</li>
 <section>
 <h2>Een overzichtelijke grafiek voor elk aandeel</h2>
 <p>Tik op een aandeel: de koers, de verandering in euro en in procenten, de opening, de hoogste en laagste stand van de dag
-en het slot van de vorige dag. De grafiek heeft een prijsschaal, een tijdas en markeert de hoogste en laagste stand.</p>
-<p>Hij beslaat de huidige handelsdag en de week, daarna een maand, zes maanden, een jaar, vijf jaar en tien jaar, naarmate de koershistorie
-van het aandeel wordt opgebouwd.</p>
+en het slot van de vorige dag. De interactieve grafiek wordt gratis geleverd door TradingView: u zoomt met twee vingers, en door lang te drukken ziet u de datum en de waarde.</p>
+<p>Ze beslaat de dag, de week, een maand, drie maanden, een jaar, vijf jaar of de volledige historie van het aandeel.</p>
 </section>
 <section>
 <h2>De dagtrend van de CAC 40 en de belangrijkste indices</h2>
 <p>Bovenaan het scherm: CAC 40, Dow Jones, S&amp;P 500, Nasdaq 100, DAX, Euro Stoxx 50 en FTSE 100, met hun dagverandering
-en de status van hun beurs (open, of wanneer die opengaat).</p>
+en de status van hun beurs (open, of wanneer die opengaat). Tik op een index om de grafiek ervan over meerdere jaren te openen.</p>
 <p class="note">Een index zelf is niet verhandelbaar: de trend wordt gemeten op een indexfonds (ETF) dat de index volgt en in euro
 op Tradegate genoteerd staat. De trend kan daardoor licht afwijken van de index zelf, bijvoorbeeld door de eurokoers bij Amerikaanse
 en Britse indices.</p>
@@ -194,6 +204,7 @@ uw bank of broker voordat u een order plaatst.</li>
 <li>Geen account, geen reclame, geen analysetools.</li>
 <li>Uw lijsten blijven op uw telefoon of uw pc.</li>
 <li>Wanneer u een aandeel zoekt, gaat alleen de ingevoerde tekst naar de dienst van de app, zonder iets wat u identificeert.</li>
+<li>Om een grafiek te tonen maakt uw apparaat rechtstreeks verbinding met de servers van TradingView, zoals bij een webpagina: zij zien het IP-adres van uw apparaat en het getoonde symbool. De app stuurt hun verder niets.</li>
 </ul>
 <p>De details staan in het <a href="/stockcockpit/privacy/en/">privacybeleid (in het Engels)</a>.</p>
 </section>

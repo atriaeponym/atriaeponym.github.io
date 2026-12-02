@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/tr/","description":"Ücretsiz borsa takip uygulaması: Euronext Paris ve CAC 40, Avrupa ve ABD hisseleri, 15 dk gecikmeli, günün sıralaması. Reklamsız, hesapsız.","inLanguage":"tr","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/tr/","description":"Ücretsiz borsa takip uygulaması: Euronext Paris ve CAC 40, Avrupa ve ABD hisseleri, 15 dk gecikmeli, günün sıralaması. Reklamsız, hesapsız.","inLanguage":"tr","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"tr","mainEntity":[{"@type":"Question","name":"Stock Cockpit ücretsiz mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Stock Cockpit ücretsizdir, reklam ve hesap gerektirmez. Android'de Hakkında ekranından bağış yapılabilir; bağış hiçbir özelliğin kilidini açmaz."}},{"@type":"Question","name":"Fiyatlar gecikmeli mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Fiyatlar en az 15 dakika gecikmelidir ve her dakika güncellenir. Fiyatın saati ve kaynağı her zaman fiyatın yanında gösterilir."}},{"@type":"Question","name":"Hangi borsalar kapsanıyor?","acceptedAnswer":{"@type":"Answer","text":"Euronext Growth ve Euronext Access dahil Euronext Paris, Euronext Amsterdam, Brüksel, Lizbon ve Milano ile Tradegate'te euro cinsinden işlem gören ABD, Birleşik Krallık ve diğer Avrupa ülkelerinin hisseleri."}},{"@type":"Question","name":"CAC 40 sıralaması görülebilir mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. “Palmarès” sekmesi CAC 40, Dow Jones, Nasdaq 100, DAX, Euro Stoxx 50 ve FTSE 100 için son seansın en çok yükselen 5 ve en çok düşen 5 hissesini gösterir."}},{"@type":"Question","name":"Stock Cockpit yatırım tavsiyesi veriyor mu?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Veriler yalnızca bilgi amaçlı sunulur ve yatırım tavsiyesi niteliği taşımaz. Emir vermeden önce bir fiyatı her zaman aracı kurumunuzla doğrulayın."}},{"@type":"Question","name":"Bir hisse listesi nasıl paylaşılır?","acceptedAnswer":{"@type":"Answer","text":"Listenin menüsünü açın ve listeyi paylaşın: uygulama, listenin adını ve hisselerin kodlarını içeren, hiçbir fiyat ve sizinle ilgili hiçbir bilgi içermeyen bir bağlantı oluşturur. Bağlantıyı açan kişi listeyi tek dokunuşla ekler. Windows PC'de bağlantı panoya kopyalanır; aldığınız bir listeyi eklemek için bağlantısını “Importer une liste” (Liste içe aktar) alanına yapıştırın."}},{"@type":"Question","name":"Stock Cockpit hangi cihazlarda çalışır?","acceptedAnswer":{"@type":"Answer","text":"Google Play üzerinden Android 8 veya üzeri sürümlerde ve Microsoft Store üzerinden Windows 10 (sürüm 1809) veya Windows 11 yüklü bilgisayarlarda. Uygulamanın arayüzü Fransızcadır."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/tr/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/tr/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="Ekran görüntüleri">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="Android&#x27;de Stock Cockpit Piyasalar ekranı: CAC 40, Dow Jones ve S&amp;P 500&#x27;ün günlük eğilimi, ardından Paris Borsası hisselerinin euro cinsinden fiyatları ve günlük değişimleriyle bir liste" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="Stock Cockpit&#x27;te bir hisse sayfası: Euronext Paris&#x27;te LVMH fiyatı, günlük değişim, fiyatın saatiyle birlikte “différé 15 min” (15 dk gecikmeli) ibaresi ve en yüksek ile en düşük değerleriyle seans grafiği" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="Stock Cockpit&#x27;te CAC 40 sıralaması: seansın en çok yükselen 5 ve en çok düşen 5 hissesi, fiyat ve yüzde değişimle" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="Stock Cockpit&#x27;te bir hisseyi adıyla arama; işlem gördüğü piyasa (Tradegate veya Euronext) ve onu bir listeye ekleme düğmesiyle" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="Android&#x27;de Stock Cockpit Piyasalar ekranı: CAC 40, Dow Jones ve S&amp;P 500&#x27;ün günlük eğilimi, ardından Paris Borsası hisselerinin euro cinsinden fiyatları ve günlük değişimleriyle bir liste" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="Stock Cockpit&#x27;te bir hisse sayfası: TotalEnergies&#x27;in Euronext Paris&#x27;teki fiyatı, günlük değişim ve TradingView tarafından sağlanan etkileşimli seans grafiği" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="Stock Cockpit&#x27;te CAC 40 sıralaması: seansın en çok yükselen 5 ve en çok düşen 5 hissesi, fiyat ve yüzde değişimle" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>Paris Borsası'nın ve büyük piyasaların hisse fiyatları</h2>
 <p>Bir hisseyi adıyla veya koduyla arayın ve listenize ekleyin: son fiyatı, günlük değişimi
-ve seans eğrisi ana ekranda görünür.</p>
+ve seans eğrisi ana ekranda görünür. Ana ekran, listenizde günün en çok yükselen ve en çok düşen hissesini öne çıkarır.</p>
 <ul>
 <li><b>Euronext</b>: Euronext Growth ve Euronext Access dahil Paris ile Amsterdam, Brüksel, Lizbon ve Milano,
 Euronext'in yayımladığı gecikmeli fiyatlarla.</li>
@@ -148,14 +159,13 @@ Euronext'in yayımladığı gecikmeli fiyatlarla.</li>
 <section>
 <h2>Her hisse için okunaklı bir grafik</h2>
 <p>Bir hisseye dokunun: fiyatı, euro ve yüzde olarak değişimi, açılışı, günün en yüksek ve en düşük değeri
-ve önceki kapanış. Grafikte fiyat ölçeği, zaman ekseni ve işaretli en yüksek ile en düşük değer bulunur.</p>
-<p>Grafik, günün seansını ve haftayı, ardından hissenin geçmişi oluştukça bir ayı, altı ayı, bir yılı, beş yılı ve on yılı
-kapsar.</p>
+ve önceki kapanış. Etkileşimli grafik TradingView tarafından ücretsiz sağlanır: iki parmakla yakınlaştırırsınız, uzun basınca tarih ve değer görünür.</p>
+<p>Günü, haftayı, bir ayı, üç ayı, bir yılı, beş yılı veya hissenin tüm geçmişini kapsar.</p>
 </section>
 <section>
 <h2>CAC 40'ın ve ana endekslerin günlük eğilimi</h2>
 <p>Ekranın üstünde: CAC 40, Dow Jones, S&amp;P 500, Nasdaq 100, DAX, Euro Stoxx 50 ve FTSE 100, günlük değişimleri
-ve piyasalarının durumu (açık ya da ne zaman açılacağı) ile birlikte.</p>
+ve piyasalarının durumu (açık ya da ne zaman açılacağı) ile birlikte. Birkaç yıllık grafiğini açmak için bir endekse dokunun.</p>
 <p class="note">Bir endeks alınıp satılamaz: eğilimi, onu takip eden ve Tradegate'te euro cinsinden işlem gören bir endeks fonu (ETF)
 üzerinden ölçülür. Bu nedenle, örneğin ABD ve Birleşik Krallık endekslerinde euro kuru yüzünden, endeksin kendisinden
 biraz farklı olabilir.</p>
@@ -194,6 +204,7 @@ aracı kurumunuzla doğrulayın.</li>
 <li>Hesap yok, reklam yok, ziyaretçi ölçüm aracı yok.</li>
 <li>Listeleriniz telefonunuzda veya bilgisayarınızda kalır.</li>
 <li>Bir hisse aradığınızda, yalnızca yazdığınız metin uygulamanın hizmetine gider; sizi tanımlayan hiçbir şey gitmez.</li>
+<li>Bir grafiği göstermek için cihazınız, bir web sayfasında olduğu gibi doğrudan TradingView sunucularına bağlanır: bu sunucular cihazın IP adresini ve gösterilen sembolü görür. Uygulama onlara başka hiçbir şey göndermez.</li>
 </ul>
 <p>Ayrıntılar <a href="/stockcockpit/privacy/en/">gizlilik politikasında (İngilizce)</a> yer alır.</p>
 </section>

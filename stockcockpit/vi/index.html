@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/vi/","description":"Ứng dụng miễn phí theo dõi giá cổ phiếu: Euronext Paris và CAC 40, cổ phiếu châu Âu và Mỹ, trễ 15 phút, biến động mạnh nhất trong ngày. Không quảng cáo.","inLanguage":"vi","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/vi/","description":"Ứng dụng miễn phí theo dõi giá cổ phiếu: Euronext Paris và CAC 40, cổ phiếu châu Âu và Mỹ, trễ 15 phút, biến động mạnh nhất trong ngày. Không quảng cáo.","inLanguage":"vi","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"vi","mainEntity":[{"@type":"Question","name":"Stock Cockpit có miễn phí không?","acceptedAnswer":{"@type":"Answer","text":"Có. Stock Cockpit miễn phí, không quảng cáo và không cần tài khoản. Trên Android, có thể ủng hộ từ màn hình “À propos” (Giới thiệu); việc này không mở khóa tính năng nào."}},{"@type":"Question","name":"Giá có bị trễ không?","acceptedAnswer":{"@type":"Answer","text":"Có. Giá trễ ít nhất 15 phút và được cập nhật mỗi phút. Thời điểm của giá và nguồn luôn được hiển thị bên cạnh giá."}},{"@type":"Question","name":"Những sàn giao dịch nào được hỗ trợ?","acceptedAnswer":{"@type":"Answer","text":"Euronext Paris, gồm cả Euronext Growth và Euronext Access, Euronext Amsterdam, Brussels, Lisbon và Milan, cùng các cổ phiếu Mỹ, Anh và các nước châu Âu khác niêm yết bằng euro trên Tradegate."}},{"@type":"Question","name":"Có xem được bảng biến động mạnh của CAC 40 không?","acceptedAnswer":{"@type":"Answer","text":"Có. Thẻ “Palmarès” hiển thị 5 mã tăng mạnh nhất và 5 mã giảm mạnh nhất của phiên gần nhất cho CAC 40, Dow Jones, Nasdaq 100, DAX, Euro Stoxx 50 và FTSE 100."}},{"@type":"Question","name":"Stock Cockpit có đưa ra lời khuyên đầu tư không?","acceptedAnswer":{"@type":"Answer","text":"Không. Dữ liệu chỉ mang tính chất thông tin và không phải là lời khuyên đầu tư. Hãy luôn kiểm tra giá với công ty môi giới trước khi đặt lệnh."}},{"@type":"Question","name":"Làm thế nào để chia sẻ một danh sách cổ phiếu?","acceptedAnswer":{"@type":"Answer","text":"Mở menu của danh sách và chia sẻ: ứng dụng tạo một đường liên kết chứa tên danh sách và mã cổ phiếu, không có giá và không có thông tin gì về bạn. Người mở liên kết sẽ thêm danh sách chỉ với một chạm. Trên máy tính Windows, đường liên kết được sao chép vào bộ nhớ tạm; để thêm danh sách nhận được, hãy dán đường liên kết vào “Importer une liste” (Nhập danh sách)."}},{"@type":"Question","name":"Stock Cockpit chạy trên những thiết bị nào?","acceptedAnswer":{"@type":"Answer","text":"Trên Android 8 trở lên, qua Google Play, và trên máy tính chạy Windows 10 (phiên bản 1809) hoặc Windows 11, qua Microsoft Store. Giao diện của ứng dụng bằng tiếng Pháp."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/vi/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/vi/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="Ảnh chụp màn hình">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="Màn hình Thị trường của Stock Cockpit trên Android: xu hướng trong ngày của CAC 40, Dow Jones và S&amp;P 500, tiếp theo là danh sách cổ phiếu Sở giao dịch Paris với giá bằng euro và mức thay đổi trong ngày" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="Trang một cổ phiếu trong Stock Cockpit: giá LVMH trên Euronext Paris, mức thay đổi trong ngày, nhãn “différé 15 min” (trễ 15 phút) kèm thời điểm của giá, và biểu đồ phiên với mức cao nhất và thấp nhất" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="Bảng biến động mạnh của CAC 40 trong Stock Cockpit: 5 mã tăng mạnh nhất và 5 mã giảm mạnh nhất của phiên, kèm giá và mức thay đổi theo phần trăm" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="Tìm cổ phiếu theo tên trong Stock Cockpit, kèm nơi giao dịch (Tradegate hoặc Euronext) và nút thêm vào danh sách" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="Màn hình Thị trường của Stock Cockpit trên Android: xu hướng trong ngày của CAC 40, Dow Jones và S&amp;P 500, tiếp theo là danh sách cổ phiếu Sở giao dịch Paris với giá bằng euro và mức thay đổi trong ngày" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="Trang của một cổ phiếu trong Stock Cockpit: giá TotalEnergies trên Euronext Paris, biến động trong ngày và biểu đồ tương tác của phiên do TradingView cung cấp" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="Bảng biến động mạnh của CAC 40 trong Stock Cockpit: 5 mã tăng mạnh nhất và 5 mã giảm mạnh nhất của phiên, kèm giá và mức thay đổi theo phần trăm" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>Giá cổ phiếu Sở giao dịch Paris và các thị trường lớn</h2>
 <p>Tìm cổ phiếu theo tên hoặc mã rồi thêm vào danh sách: giá gần nhất, mức thay đổi trong ngày
-và đường biểu diễn của phiên sẽ hiển thị trên màn hình chính.</p>
+và đường biểu diễn của phiên sẽ hiển thị trên màn hình chính. Màn hình chính làm nổi bật mã tăng mạnh nhất và mã giảm mạnh nhất trong ngày trong danh sách của bạn.</p>
 <ul>
 <li><b>Euronext</b>: Paris, gồm cả Euronext Growth và Euronext Access, cùng Amsterdam, Brussels, Lisbon và Milan,
 với giá trễ do Euronext công bố.</li>
@@ -148,14 +159,13 @@ với giá trễ do Euronext công bố.</li>
 <section>
 <h2>Biểu đồ dễ đọc cho từng cổ phiếu</h2>
 <p>Chạm vào một cổ phiếu: giá, mức thay đổi bằng euro và phần trăm, giá mở cửa, giá cao nhất và thấp nhất trong ngày
-và giá đóng cửa hôm trước. Biểu đồ có thang giá, trục thời gian, và đánh dấu mức cao nhất và thấp nhất.</p>
-<p>Biểu đồ bao gồm phiên hôm nay và tuần này, sau đó là một tháng, sáu tháng, một năm, năm năm và mười năm, khi dữ liệu lịch sử
-của cổ phiếu được tích lũy.</p>
+và giá đóng cửa hôm trước. Biểu đồ tương tác do TradingView cung cấp miễn phí: bạn phóng to bằng hai ngón tay, và nhấn giữ để xem ngày và giá trị.</p>
+<p>Biểu đồ bao gồm ngày, tuần, một tháng, ba tháng, một năm, năm năm hoặc toàn bộ lịch sử của cổ phiếu.</p>
 </section>
 <section>
 <h2>Xu hướng trong ngày của CAC 40 và các chỉ số chính</h2>
 <p>Ở đầu màn hình: CAC 40, Dow Jones, S&amp;P 500, Nasdaq 100, DAX, Euro Stoxx 50 và FTSE 100, kèm mức thay đổi
-trong ngày và trạng thái của sàn (đang mở, hoặc khi nào mở cửa).</p>
+trong ngày và trạng thái của sàn (đang mở, hoặc khi nào mở cửa). Chạm vào một chỉ số để mở biểu đồ nhiều năm của chỉ số đó.</p>
 <p class="note">Chỉ số không thể giao dịch trực tiếp: xu hướng được đo trên một quỹ chỉ số (ETF) mô phỏng chỉ số đó, niêm yết bằng euro
 trên Tradegate. Vì vậy, xu hướng có thể chênh lệch đôi chút so với chính chỉ số, chẳng hạn do tỷ giá euro đối với các chỉ số
 của Mỹ và Anh.</p>
@@ -194,6 +204,7 @@ công ty môi giới trước khi đặt lệnh.</li>
 <li>Không tài khoản, không quảng cáo, không công cụ đo lường lượt truy cập.</li>
 <li>Danh sách của bạn được lưu trên điện thoại hoặc máy tính của bạn.</li>
 <li>Khi bạn tìm một cổ phiếu, chỉ văn bản đã nhập được gửi đến dịch vụ của ứng dụng, không kèm thông tin nào nhận diện bạn.</li>
+<li>Để hiển thị biểu đồ, thiết bị của bạn kết nối trực tiếp với máy chủ của TradingView, giống như khi mở một trang web: họ thấy địa chỉ IP của thiết bị và mã đang hiển thị. Ứng dụng không gửi cho họ bất cứ thông tin nào khác.</li>
 </ul>
 <p>Chi tiết có trong <a href="/stockcockpit/privacy/en/">chính sách quyền riêng tư (bằng tiếng Anh)</a>.</p>
 </section>

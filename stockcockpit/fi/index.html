@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/fi/","description":"Ilmainen osakekurssisovellus: Euronext Pariisi ja CAC 40, Euroopan ja USA:n osakkeet, 15 min viiveellä, päivän nousijat ja laskijat. Ei mainoksia.","inLanguage":"fi","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/fi/","description":"Ilmainen osakekurssisovellus: Euronext Pariisi ja CAC 40, Euroopan ja USA:n osakkeet, 15 min viiveellä, päivän nousijat ja laskijat. Ei mainoksia.","inLanguage":"fi","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fi","mainEntity":[{"@type":"Question","name":"Onko Stock Cockpit ilmainen?","acceptedAnswer":{"@type":"Answer","text":"Kyllä. Stock Cockpit on ilmainen, eikä siinä ole mainoksia tai tiliä. Androidilla voi lahjoittaa ”À propos” (Tietoja) -näkymästä; lahjoitus ei avaa mitään toimintoa."}},{"@type":"Question","name":"Ovatko kurssit viivästettyjä?","acceptedAnswer":{"@type":"Answer","text":"Kyllä. Kurssit ovat vähintään 15 minuuttia viivästettyjä, ja ne haetaan minuutin välein. Kurssin kellonaika ja lähde näkyvät aina hinnan vieressä."}},{"@type":"Question","name":"Mitkä pörssit ovat mukana?","acceptedAnswer":{"@type":"Answer","text":"Euronext Pariisi, mukaan lukien Euronext Growth ja Euronext Access, Euronext Amsterdam, Bryssel, Lissabon ja Milano sekä yhdysvaltalaiset, brittiläiset ja muiden Euroopan maiden osakkeet, jotka on noteerattu euroina Tradegatessa."}},{"@type":"Question","name":"Näkeekö sovelluksesta CAC 40:n nousijat ja laskijat?","acceptedAnswer":{"@type":"Answer","text":"Kyllä. ”Palmarès” -välilehti näyttää edellisen kaupankäyntipäivän 5 suurinta nousijaa ja 5 suurinta laskijaa indekseistä CAC 40, Dow Jones, Nasdaq 100, DAX, Euro Stoxx 50 ja FTSE 100."}},{"@type":"Question","name":"Antaako Stock Cockpit sijoitusneuvoja?","acceptedAnswer":{"@type":"Answer","text":"Ei. Tiedot ovat vain tiedoksi, eivätkä ne ole sijoitusneuvontaa. Tarkistakaa kurssi aina pankiltanne tai välittäjältänne ennen toimeksiannon tekemistä."}},{"@type":"Question","name":"Miten osakelista jaetaan?","acceptedAnswer":{"@type":"Answer","text":"Avatkaa listan valikko ja jakakaa lista: sovellus luo linkin, joka sisältää listan nimen ja osakkeiden tunnukset, ilman kursseja ja ilman mitään tietoja teistä. Linkin avaaja lisää listan yhdellä napautuksella. Windows-tietokoneella linkki kopioidaan leikepöydälle; vastaanotetun listan lisäätte liittämällä sen linkin kohtaan ”Importer une liste” (Tuo lista)."}},{"@type":"Question","name":"Millä laitteilla Stock Cockpit toimii?","acceptedAnswer":{"@type":"Answer","text":"Android 8:lla tai uudemmalla Google Playn kautta sekä tietokoneilla, joissa on Windows 10 (versio 1809) tai Windows 11, Microsoft Storen kautta. Sovelluksen käyttöliittymä on ranskankielinen."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/fi/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/fi/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="Kuvakaappaukset">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="Stock Cockpitin ”Marchés” (Markkinat) -näkymä Androidilla: CAC 40:n, Dow Jonesin ja S&amp;P 500:n päivän suunta sekä lista Pariisin pörssin osakkeista kurssin ja päivän muutoksen kera euroina" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="Osakkeen sivu Stock Cockpitissa: LVMH:n kurssi Euronext Pariisissa, päivän muutos, merkintä ”différé 15 min” (15 min viive) kurssin kellonajan kanssa sekä kaupankäyntipäivän kaavio ylimpine ja alimpine arvoineen" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="CAC 40:n kärkilista Stock Cockpitissa: kaupankäyntipäivän 5 suurinta nousijaa ja 5 suurinta laskijaa kurssin ja prosenttimuutoksen kera" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="Osakkeen haku nimellä Stock Cockpitissa, kaupankäyntipaikka (Tradegate tai Euronext) ja painike, jolla osakkeen voi lisätä listaan" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="Stock Cockpitin ”Marchés” (Markkinat) -näkymä Androidilla: CAC 40:n, Dow Jonesin ja S&amp;P 500:n päivän suunta sekä lista Pariisin pörssin osakkeista kurssin ja päivän muutoksen kera euroina" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="Osakkeen sivu Stock Cockpitissa: TotalEnergiesin kurssi Euronext Parisissa, päivän muutos ja TradingView&#x27;n tarjoama kaupankäyntipäivän interaktiivinen kaavio" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="CAC 40:n kärkilista Stock Cockpitissa: kaupankäyntipäivän 5 suurinta nousijaa ja 5 suurinta laskijaa kurssin ja prosenttimuutoksen kera" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>Pariisin pörssin ja suurten markkinoiden kurssit</h2>
 <p>Hakekaa osake nimellä tai kaupankäyntitunnuksella ja lisätkää se listaanne: viimeisin kurssi, päivän muutos
-ja kaupankäyntipäivän käyrä näkyvät aloitusnäytöllä.</p>
+ja kaupankäyntipäivän käyrä näkyvät aloitusnäytöllä. Aloitusnäyttö nostaa esiin listanne päivän suurimman nousijan ja suurimman laskijan.</p>
 <ul>
 <li><b>Euronext</b>: Pariisi, mukaan lukien Euronext Growth ja Euronext Access, sekä Amsterdam, Bryssel, Lissabon ja Milano,
 Euronextin julkaisemin viivästetyin kurssein.</li>
@@ -148,14 +159,13 @@ Euronextin julkaisemin viivästetyin kurssein.</li>
 <section>
 <h2>Selkeä kaavio jokaisesta osakkeesta</h2>
 <p>Napauttakaa osaketta: kurssi, muutos euroina ja prosentteina, avauskurssi, päivän ylin ja alin
-sekä edellisen päivän päätöskurssi. Kaaviossa on hinta-asteikko, aika-akseli sekä merkityt ylin ja alin arvo.</p>
-<p>Se kattaa kuluvan kaupankäyntipäivän ja viikon, sitten kuukauden, kuusi kuukautta, vuoden, viisi vuotta ja kymmenen vuotta sitä mukaa kuin osakkeen
-historia kertyy.</p>
+sekä edellisen päivän päätöskurssi. Interaktiivisen kaavion tarjoaa maksutta TradingView: sitä zoomataan kahdella sormella, ja pitkä painallus näyttää päivämäärän ja arvon.</p>
+<p>Se kattaa päivän, viikon, kuukauden, kolme kuukautta, vuoden, viisi vuotta tai osakkeen koko historian.</p>
 </section>
 <section>
 <h2>CAC 40:n ja tärkeimpien indeksien päivän suunta</h2>
 <p>Näytön yläosassa: CAC 40, Dow Jones, S&amp;P 500, Nasdaq 100, DAX, Euro Stoxx 50 ja FTSE 100 päivän muutoksineen
-sekä pörssin tila (auki tai milloin se aukeaa).</p>
+sekä pörssin tila (auki tai milloin se aukeaa). Napauttakaa indeksiä avataksenne sen usean vuoden kaavion.</p>
 <p class="note">Indeksillä itsellään ei voi käydä kauppaa: sen suunta mitataan indeksiä seuraavasta indeksirahastosta (ETF), joka on noteerattu euroina
 Tradegatessa. Se voi siksi poiketa hieman itse indeksistä, esimerkiksi euron kurssin vuoksi yhdysvaltalaisissa
 ja brittiläisissä indekseissä.</p>
@@ -194,6 +204,7 @@ pankiltanne tai välittäjältänne ennen toimeksiannon tekemistä.</li>
 <li>Ei tiliä, ei mainoksia, ei kävijäanalytiikkaa.</li>
 <li>Listanne pysyvät puhelimessanne tai tietokoneellanne.</li>
 <li>Kun haette osaketta, sovelluksen palveluun lähtee vain kirjoittamanne teksti ilman mitään, mikä tunnistaisi teidät.</li>
+<li>Kaavion näyttämiseksi laitteenne ottaa yhteyden suoraan TradingView'n palvelimiin, kuten verkkosivua avattaessa: ne näkevät laitteen IP-osoitteen ja näytettävän symbolin. Sovellus ei lähetä niille mitään muuta.</li>
 </ul>
 <p>Yksityiskohdat löytyvät <a href="/stockcockpit/privacy/en/">tietosuojakäytännöstä (englanniksi)</a>.</p>
 </section>

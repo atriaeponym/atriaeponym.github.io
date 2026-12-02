@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/hi/","description":"शेयरों के भाव देखने का मुफ़्त ऐप: Euronext Paris और CAC 40, यूरोप और अमेरिका के शेयर, 15 मिनट की देरी से, दिन के बड़े उतार-चढ़ाव। विज्ञापन और खाते के बिना।","inLanguage":"hi","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/hi/","description":"शेयरों के भाव देखने का मुफ़्त ऐप: Euronext Paris और CAC 40, यूरोप और अमेरिका के शेयर, 15 मिनट की देरी से, दिन के बड़े उतार-चढ़ाव। विज्ञापन और खाते के बिना।","inLanguage":"hi","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"hi","mainEntity":[{"@type":"Question","name":"क्या Stock Cockpit मुफ़्त है?","acceptedAnswer":{"@type":"Answer","text":"हाँ। Stock Cockpit मुफ़्त है, बिना विज्ञापन और बिना खाते के। Android पर, “À propos” (परिचय) स्क्रीन से दान दिया जा सकता है; इससे कोई सुविधा अनलॉक नहीं होती।"}},{"@type":"Question","name":"क्या भाव देरी से दिखते हैं?","acceptedAnswer":{"@type":"Answer","text":"हाँ। भाव कम से कम 15 मिनट की देरी से होते हैं और हर मिनट अपडेट होते हैं। भाव का समय और उसका स्रोत हमेशा उसके साथ दिखते हैं।"}},{"@type":"Question","name":"कौन से स्टॉक एक्सचेंज शामिल हैं?","acceptedAnswer":{"@type":"Answer","text":"Euronext Paris, जिसमें Euronext Growth और Euronext Access शामिल हैं, Euronext Amsterdam, ब्रसेल्स, लिस्बन और मिलान, साथ ही अमेरिका, ब्रिटेन और यूरोप के अन्य देशों के शेयर, जो Tradegate पर यूरो में सूचीबद्ध हैं।"}},{"@type":"Question","name":"क्या CAC 40 के सबसे बड़े उतार-चढ़ाव देखे जा सकते हैं?","acceptedAnswer":{"@type":"Answer","text":"हाँ। “Palmarès” टैब CAC 40, Dow Jones, Nasdaq 100, DAX, Euro Stoxx 50 और FTSE 100 के लिए पिछले सत्र के 5 सबसे ज़्यादा बढ़ने वाले और 5 सबसे ज़्यादा गिरने वाले शेयर दिखाता है।"}},{"@type":"Question","name":"क्या Stock Cockpit निवेश की सलाह देता है?","acceptedAnswer":{"@type":"Answer","text":"नहीं। डेटा केवल जानकारी के लिए दिया जाता है और यह निवेश सलाह नहीं है। ऑर्डर देने से पहले हमेशा अपने ब्रोकर से भाव की पुष्टि करें।"}},{"@type":"Question","name":"शेयरों की सूची कैसे साझा करें?","acceptedAnswer":{"@type":"Answer","text":"सूची का मेन्यू खोलें और उसे साझा करें: ऐप एक लिंक बनाता है जिसमें सूची का नाम और शेयरों के कोड होते हैं, बिना किसी भाव के और आपके बारे में कुछ भी नहीं। जो व्यक्ति इसे खोलता है वह एक टैप में सूची जोड़ लेता है। Windows PC पर, लिंक क्लिपबोर्ड पर कॉपी होता है; मिली हुई सूची जोड़ने के लिए उसका लिंक “Importer une liste” (सूची आयात करें) में चिपकाएँ।"}},{"@type":"Question","name":"Stock Cockpit किन डिवाइस पर चलता है?","acceptedAnswer":{"@type":"Answer","text":"Android 8 या नए पर, Google Play के ज़रिए, और Windows 10 (संस्करण 1809) या Windows 11 वाले PC पर, Microsoft Store के ज़रिए। ऐप का इंटरफ़ेस फ़्रेंच में है।"}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/hi/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/hi/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="स्क्रीनशॉट">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="Android पर Stock Cockpit की बाज़ार स्क्रीन: CAC 40, Dow Jones और S&amp;P 500 का दिन का रुझान, फिर पेरिस शेयर बाजार के शेयरों की सूची, यूरो में उनके भाव और दिन के बदलाव के साथ" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="Stock Cockpit में एक शेयर का पेज: Euronext Paris पर LVMH का भाव, दिन का बदलाव, भाव के समय के साथ “différé 15 min” (15 मिनट की देरी) का निशान, और सत्र का चार्ट उसके उच्चतम और न्यूनतम के साथ" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="Stock Cockpit में CAC 40 के सबसे बड़े उतार-चढ़ाव: सत्र के 5 सबसे ज़्यादा बढ़ने वाले और 5 सबसे ज़्यादा गिरने वाले शेयर, भाव और प्रतिशत बदलाव के साथ" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="Stock Cockpit में नाम से शेयर की खोज, उसके कारोबार के स्थान (Tradegate या Euronext) और उसे सूची में जोड़ने के बटन के साथ" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="Android पर Stock Cockpit की बाज़ार स्क्रीन: CAC 40, Dow Jones और S&amp;P 500 का दिन का रुझान, फिर पेरिस शेयर बाजार के शेयरों की सूची, यूरो में उनके भाव और दिन के बदलाव के साथ" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="Stock Cockpit में एक शेयर का पेज: Euronext Paris पर TotalEnergies का भाव, दिन का बदलाव और TradingView द्वारा उपलब्ध सत्र का इंटरैक्टिव चार्ट" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="Stock Cockpit में CAC 40 के सबसे बड़े उतार-चढ़ाव: सत्र के 5 सबसे ज़्यादा बढ़ने वाले और 5 सबसे ज़्यादा गिरने वाले शेयर, भाव और प्रतिशत बदलाव के साथ" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>पेरिस शेयर बाजार और प्रमुख बाज़ारों के भाव</h2>
 <p>किसी शेयर को उसके नाम या कोड से खोजें और अपनी सूची में जोड़ें: उसका पिछला भाव, दिन का बदलाव
-और सत्र का ग्राफ़ होम स्क्रीन पर दिखते हैं।</p>
+और सत्र का ग्राफ़ होम स्क्रीन पर दिखते हैं। होम स्क्रीन आपकी सूची में दिन की सबसे बड़ी बढ़त और सबसे बड़ी गिरावट को प्रमुखता से दिखाती है।</p>
 <ul>
 <li><b>Euronext</b>: पेरिस, जिसमें Euronext Growth और Euronext Access भी शामिल हैं, साथ ही एम्स्टर्डम, ब्रसेल्स, लिस्बन और मिलान,
 Euronext द्वारा प्रकाशित देरी वाले भावों के साथ।</li>
@@ -148,14 +159,13 @@ Euronext द्वारा प्रकाशित देरी वाले �
 <section>
 <h2>हर शेयर के लिए साफ़ चार्ट</h2>
 <p>किसी शेयर पर टैप करें: उसका भाव, यूरो और प्रतिशत में बदलाव, खुलने का भाव, दिन का उच्चतम और न्यूनतम
-और पिछले दिन का बंद भाव। चार्ट में भाव का पैमाना, समय की धुरी और उसका उच्चतम और न्यूनतम चिह्नित होते हैं।</p>
-<p>यह आज के सत्र और सप्ताह को दिखाता है, फिर एक महीना, छह महीने, एक साल, पाँच साल और दस साल, जैसे-जैसे शेयर का
-इतिहास बनता जाता है।</p>
+और पिछले दिन का बंद भाव। इंटरैक्टिव चार्ट TradingView द्वारा निःशुल्क उपलब्ध कराया जाता है: आप इसे दो उंगलियों से ज़ूम कर सकते हैं, और देर तक दबाने पर तारीख और मूल्य दिखता है।</p>
+<p>यह दिन, सप्ताह, एक महीना, तीन महीने, एक साल, पाँच साल या शेयर का पूरा इतिहास दिखाता है।</p>
 </section>
 <section>
 <h2>CAC 40 और मुख्य सूचकांकों का दिन का रुझान</h2>
 <p>स्क्रीन के ऊपर: CAC 40, Dow Jones, S&amp;P 500, Nasdaq 100, DAX, Euro Stoxx 50 और FTSE 100, उनके दिन के
-बदलाव और उनके एक्सचेंज की स्थिति (खुला है, या कब खुलेगा) के साथ।</p>
+बदलाव और उनके एक्सचेंज की स्थिति (खुला है, या कब खुलेगा) के साथ। किसी सूचकांक का कई वर्षों का चार्ट खोलने के लिए उस पर टैप करें।</p>
 <p class="note">किसी सूचकांक में सीधे कारोबार नहीं होता: उसका रुझान उसे ट्रैक करने वाले इंडेक्स फ़ंड (ETF) पर मापा जाता है, जो
 Tradegate पर यूरो में सूचीबद्ध है। इसलिए यह सूचकांक से थोड़ा अलग हो सकता है, उदाहरण के लिए अमेरिकी और ब्रिटिश
 सूचकांकों में यूरो की विनिमय दर के कारण।</p>
@@ -194,6 +204,7 @@ Nasdaq 100, DAX, Euro Stoxx 50 और FTSE 100 के 5 सबसे ज़्�
 <li>कोई खाता नहीं, कोई विज्ञापन नहीं, दर्शक-मापन का कोई टूल नहीं।</li>
 <li>आपकी सूचियाँ आपके फ़ोन या PC पर ही रहती हैं।</li>
 <li>जब आप कोई शेयर खोजते हैं, तो केवल लिखा गया टेक्स्ट ऐप की सेवा तक जाता है, आपकी पहचान बताने वाली किसी जानकारी के बिना।</li>
+<li>चार्ट दिखाने के लिए आपका डिवाइस किसी वेब पेज की तरह सीधे TradingView के सर्वरों से जुड़ता है: वे उसका IP पता और दिखाया जा रहा प्रतीक देखते हैं। ऐप उन्हें और कुछ नहीं भेजता।</li>
 </ul>
 <p>पूरा विवरण <a href="/stockcockpit/privacy/en/">गोपनीयता नीति (अंग्रेज़ी में)</a> में है।</p>
 </section>

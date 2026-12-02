@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/he/","description":"אפליקציה חינמית למעקב אחר שערי מניות: Euronext Paris ו-CAC 40, מניות אירופה וארה״ב בעיכוב של 15 דק׳, המניות הבולטות של היום. בלי פרסומות ובלי חשבון.","inLanguage":"he","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/he/","description":"אפליקציה חינמית למעקב אחר שערי מניות: Euronext Paris ו-CAC 40, מניות אירופה וארה״ב בעיכוב של 15 דק׳, המניות הבולטות של היום. בלי פרסומות ובלי חשבון.","inLanguage":"he","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"he","mainEntity":[{"@type":"Question","name":"האם Stock Cockpit חינמית?","acceptedAnswer":{"@type":"Answer","text":"כן. Stock Cockpit חינמית, בלי פרסומות ובלי חשבון. ב-Android אפשר לתרום ממסך “À propos” (אודות); התרומה אינה פותחת שום תכונה."}},{"@type":"Question","name":"האם השערים מעוכבים?","acceptedAnswer":{"@type":"Answer","text":"כן. השערים מעוכבים ב-15 דקות לפחות ומתעדכנים מדי דקה. שעת השער והמקור שלו מוצגים תמיד לצד המחיר."}},{"@type":"Question","name":"אילו בורסות נכללות?","acceptedAnswer":{"@type":"Answer","text":"Euronext Paris, כולל Euronext Growth ו-Euronext Access, ‏Euronext אמסטרדם, בריסל, ליסבון ומילאנו, וכן מניות אמריקאיות, בריטיות וממדינות אחרות באירופה הנסחרות באירו ב-Tradegate."}},{"@type":"Question","name":"אפשר לראות את המניות הבולטות של CAC 40?","acceptedAnswer":{"@type":"Answer","text":"כן. הלשונית “Palmarès” מציגה את 5 העליות החדות ביותר ואת 5 הירידות החדות ביותר במסחר האחרון של CAC 40, ‏Dow Jones, ‏Nasdaq 100, ‏DAX, ‏Euro Stoxx 50 ו-FTSE 100."}},{"@type":"Question","name":"האם Stock Cockpit נותנת ייעוץ השקעות?","acceptedAnswer":{"@type":"Answer","text":"לא. הנתונים מוצגים לצורכי מידע בלבד ואינם מהווים ייעוץ השקעות. בדקו תמיד את השער מול הברוקר שלכם לפני שאתם מגישים פקודה."}},{"@type":"Question","name":"איך משתפים רשימת מניות?","acceptedAnswer":{"@type":"Answer","text":"פתחו את התפריט של הרשימה ושתפו אותה: האפליקציה יוצרת קישור שמכיל את שם הרשימה ואת סימולי המניות, בלי שערים ובלי שום מידע עליכם. מי שפותח אותו מוסיף את הרשימה בהקשה אחת. במחשב Windows הקישור מועתק ללוח; כדי להוסיף רשימה שקיבלתם, הדביקו את הקישור שלה ב-“Importer une liste” (ייבוא רשימה)."}},{"@type":"Question","name":"באילו מכשירים Stock Cockpit פועלת?","acceptedAnswer":{"@type":"Answer","text":"ב-Android 8 ואילך, דרך Google Play, ובמחשבים עם Windows 10 (גרסה 1809) או Windows 11, דרך Microsoft Store. ממשק האפליקציה בצרפתית."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/he/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/he/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="צילומי מסך">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="מסך “Marchés” (שווקים) של Stock Cockpit ב-Android: מגמת היום של CAC 40, ‏Dow Jones ו-S&amp;P 500, ואחריה רשימת מניות מבורסת פריז עם שערן באירו והשינוי היומי" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="דף מניה ב-Stock Cockpit: שער LVMH ב-Euronext Paris, השינוי היומי, הכיתוב “différé 15 min” (בעיכוב של 15 דק׳) עם שעת השער, וגרף המסחר עם השער הגבוה והנמוך" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="המניות הבולטות של CAC 40 ב-Stock Cockpit: 5 העליות החדות ו-5 הירידות החדות ביותר במסחר, עם השער והשינוי באחוזים" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="חיפוש מניה לפי שם ב-Stock Cockpit, עם מקום המסחר שלה (Tradegate או Euronext) וכפתור להוספתה לרשימה" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="מסך “Marchés” (שווקים) של Stock Cockpit ב-Android: מגמת היום של CAC 40, ‏Dow Jones ו-S&amp;P 500, ואחריה רשימת מניות מבורסת פריז עם שערן באירו והשינוי היומי" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="דף מניה ב-Stock Cockpit: שער TotalEnergies ב-Euronext Paris, השינוי היומי וגרף אינטראקטיבי של יום המסחר מאת TradingView" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="המניות הבולטות של CAC 40 ב-Stock Cockpit: 5 העליות החדות ו-5 הירידות החדות ביותר במסחר, עם השער והשינוי באחוזים" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>שערי המניות של בורסת פריז ושל הבורסות הגדולות</h2>
 <p>חפשו מניה לפי שמה או לפי הסימול שלה והוסיפו אותה לרשימה: השער האחרון, השינוי היומי
-ועקומת המסחר יוצגו במסך הבית.</p>
+ועקומת המסחר יוצגו במסך הבית. מסך הבית מדגיש את העלייה הגדולה ביותר ואת הירידה הגדולה ביותר של היום ברשימה שלכם.</p>
 <ul>
 <li><b>Euronext</b>: פריז, כולל Euronext Growth ו-Euronext Access, וגם אמסטרדם, בריסל, ליסבון ומילאנו,
 עם השערים המעוכבים ש-Euronext מפרסמת.</li>
@@ -148,14 +159,13 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 <section>
 <h2>גרף ברור לכל מניה</h2>
 <p>הקישו על מניה: השער, השינוי באירו ובאחוזים, שער הפתיחה, השער הגבוה והנמוך של היום
-ושער הסגירה של אתמול. לגרף יש סולם מחירים, ציר זמן, והשער הגבוה והנמוך מסומנים בו.</p>
-<p>הוא מכסה את המסחר של היום ואת השבוע, ולאחר מכן חודש, חצי שנה, שנה, חמש שנים ועשר שנים, ככל שמצטברת
-ההיסטוריה של המניה.</p>
+ושער הסגירה של אתמול. הגרף האינטראקטיבי מסופק בחינם על ידי TradingView: ניתן להגדיל אותו בשתי אצבעות, ולחיצה ארוכה מציגה את התאריך ואת הערך.</p>
+<p>הוא מכסה את היום, השבוע, חודש, שלושה חודשים, שנה, חמש שנים או את כל ההיסטוריה של המניה.</p>
 </section>
 <section>
 <h2>מגמת היום של CAC 40 והמדדים המרכזיים</h2>
 <p>בראש המסך: CAC 40, ‏Dow Jones, ‏S&amp;P 500, ‏Nasdaq 100, ‏DAX, ‏Euro Stoxx 50 ו-FTSE 100, עם השינוי
-היומי שלהם ומצב הבורסה שלהם (פתוחה, או מתי תיפתח).</p>
+היומי שלהם ומצב הבורסה שלהם (פתוחה, או מתי תיפתח). הקישו על מדד כדי לפתוח את הגרף שלו לאורך כמה שנים.</p>
 <p class="note">במדד עצמו אי אפשר לסחור: המגמה שלו נמדדת לפי קרן מחקה (ETF) שעוקבת אחריו ונסחרת באירו
 ב-Tradegate. לכן היא עשויה להיות שונה מעט מהמדד עצמו, למשל בגלל שער האירו במדדים האמריקאיים
 והבריטיים.</p>
@@ -194,6 +204,7 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 <li>אין חשבון, אין פרסומות, אין כלים למדידת קהל.</li>
 <li>הרשימות נשארות בטלפון או במחשב שלכם.</li>
 <li>כשאתם מחפשים מניה, רק הטקסט שהקלדתם נשלח לשירות של האפליקציה, בלי שום פרט שמזהה אתכם.</li>
+<li>כדי להציג גרף, המכשיר שלכם מתחבר ישירות לשרתים של TradingView, כמו בדף אינטרנט: הם רואים את כתובת ה-IP שלו ואת הסימול המוצג. האפליקציה אינה שולחת להם דבר נוסף.</li>
 </ul>
 <p>הפרטים המלאים ב<a href="/stockcockpit/privacy/en/">מדיניות הפרטיות (באנגלית)</a>.</p>
 </section>

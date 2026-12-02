@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/zh/","description":"免费股票行情应用：Euronext Paris 与 CAC 40、欧洲和美国股票，延迟 15 分钟，当日涨跌幅榜。无广告，无需账户。","inLanguage":"zh-Hans","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/zh/","description":"免费股票行情应用：Euronext Paris 与 CAC 40、欧洲和美国股票，延迟 15 分钟，当日涨跌幅榜。无广告，无需账户。","inLanguage":"zh-Hans","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hans","mainEntity":[{"@type":"Question","name":"Stock Cockpit 免费吗？","acceptedAnswer":{"@type":"Answer","text":"是的。Stock Cockpit 免费、无广告、无需账户。在 Android 上，可以从 “À propos”（关于）页面捐赠；捐赠不会解锁任何功能。"}},{"@type":"Question","name":"行情是延迟的吗？","acceptedAnswer":{"@type":"Answer","text":"是的。行情至少延迟 15 分钟，每分钟更新一次。价格旁始终显示行情时间和来源。"}},{"@type":"Question","name":"支持哪些证券交易所？","acceptedAnswer":{"@type":"Answer","text":"Euronext Paris（包括 Euronext Growth 和 Euronext Access）、Euronext Amsterdam、布鲁塞尔、里斯本和米兰，以及在 Tradegate 以欧元报价的美国、英国和其他欧洲国家股票。"}},{"@type":"Question","name":"可以查看 CAC 40 涨跌幅榜吗？","acceptedAnswer":{"@type":"Answer","text":"可以。“Palmarès” 标签页显示 CAC 40、道琼斯指数、Nasdaq 100、DAX、Euro Stoxx 50 和 FTSE 100 最近一个交易日涨幅最大的 5 只和跌幅最大的 5 只股票。"}},{"@type":"Question","name":"Stock Cockpit 提供投资建议吗？","acceptedAnswer":{"@type":"Answer","text":"不提供。数据仅供参考，不构成投资建议。下单前请务必向您的券商核实价格。"}},{"@type":"Question","name":"如何分享股票列表？","acceptedAnswer":{"@type":"Answer","text":"打开列表菜单并分享：应用会生成一个只包含列表名称和股票代码的链接，不含任何价格，也不含任何关于您的信息。打开链接的人轻点一下即可添加该列表。在 Windows 电脑上，链接会复制到剪贴板；要添加收到的列表，请将其链接粘贴到 “Importer une liste”（导入列表）中。"}},{"@type":"Question","name":"Stock Cockpit 可以在哪些设备上使用？","acceptedAnswer":{"@type":"Answer","text":"Android 8 或更高版本可通过 Google Play 获取，装有 Windows 10（1809 版）或 Windows 11 的电脑可通过 Microsoft Store 获取。应用界面为法语。"}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/zh/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/zh/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="屏幕截图">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="Android 版 Stock Cockpit 的市场页面：CAC 40、道琼斯指数和 S&amp;P 500 的当日走势，以及巴黎证券交易所股票列表，含欧元价格和当日涨跌" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="Stock Cockpit 中的个股页面：LVMH 在 Euronext Paris 的价格、当日涨跌、带行情时间的 “différé 15 min”（延迟 15 分钟）标注，以及标出最高价和最低价的当日走势图" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="Stock Cockpit 中的 CAC 40 涨跌幅榜：当日涨幅最大的 5 只和跌幅最大的 5 只股票，含价格和涨跌百分比" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="在 Stock Cockpit 中按名称搜索股票，显示交易场所（Tradegate 或 Euronext）以及加入列表的按钮" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="Android 版 Stock Cockpit 的市场页面：CAC 40、道琼斯指数和 S&amp;P 500 的当日走势，以及巴黎证券交易所股票列表，含欧元价格和当日涨跌" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="Stock Cockpit 中的股票页面：TotalEnergies 在 Euronext Paris 的股价、当日涨跌，以及由 TradingView 提供的当日交互式图表" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="Stock Cockpit 中的 CAC 40 涨跌幅榜：当日涨幅最大的 5 只和跌幅最大的 5 只股票，含价格和涨跌百分比" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>巴黎证券交易所及各大市场的股票行情</h2>
 <p>按名称或代码搜索股票并加入您的列表：其最新价格、当日涨跌
-和当日走势曲线会显示在主屏幕上。</p>
+和当日走势曲线会显示在主屏幕上。首页会突出显示您列表中当日涨幅最大和跌幅最大的股票。</p>
 <ul>
 <li><b>Euronext</b>：巴黎（包括 Euronext Growth 和 Euronext Access），以及阿姆斯特丹、布鲁塞尔、里斯本和米兰，
 采用 Euronext 发布的延迟行情。</li>
@@ -148,14 +159,13 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 <section>
 <h2>每只股票都有清晰的走势图</h2>
 <p>点按一只股票：查看其价格、以欧元和百分比表示的涨跌、开盘价、当日最高价和最低价
-以及前一日收盘价。走势图带有价格刻度和时间轴，并标出最高价和最低价。</p>
-<p>图表涵盖当日和一周，随着该股票历史数据的积累，还会提供一个月、六个月、一年、五年和十年的
-走势。</p>
+以及前一日收盘价。交互式图表由 TradingView 免费提供：您可以用两根手指缩放，长按即可查看日期和数值。</p>
+<p>图表涵盖当日、一周、一个月、三个月、一年、五年或该股票的全部历史。</p>
 </section>
 <section>
 <h2>CAC 40 及主要指数的当日走势</h2>
 <p>屏幕顶部：CAC 40、道琼斯指数、S&amp;P 500、Nasdaq 100、DAX、Euro Stoxx 50 和 FTSE 100，显示其当日
-涨跌以及所在市场的状态（交易中，或何时开市）。</p>
+涨跌以及所在市场的状态（交易中，或何时开市）。轻触某个指数，即可打开其多年走势图。</p>
 <p class="note">指数本身无法交易：其走势通过跟踪该指数、在 Tradegate 以欧元报价的指数基金（ETF）来衡量。
 因此，它可能与指数本身略有差异，例如美国和英国指数会受到欧元汇率的影响。</p>
 </section>
@@ -193,6 +203,7 @@ Euro Stoxx 50 和 FTSE 100 涨幅最大的 5 只和跌幅最大的 5 只股票�
 <li>无账户、无广告、无流量统计工具。</li>
 <li>您的列表只保存在您的手机或电脑上。</li>
 <li>搜索股票时，只有您输入的文字会发送到应用的服务，不含任何可识别您身份的信息。</li>
+<li>显示图表时，您的设备会像打开网页一样直接连接 TradingView 的服务器：服务器会看到设备的 IP 地址和所显示的代码。应用不会向其发送任何其他信息。</li>
 </ul>
 <p>详情请参阅<a href="/stockcockpit/privacy/en/">隐私政策（英文）</a>。</p>
 </section>

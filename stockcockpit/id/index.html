@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/id/","description":"Aplikasi gratis untuk memantau harga saham: Euronext Paris dan CAC 40, saham Eropa dan AS, tertunda 15 menit, top gainer dan loser harian. Tanpa iklan.","inLanguage":"id","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/id/","description":"Aplikasi gratis untuk memantau harga saham: Euronext Paris dan CAC 40, saham Eropa dan AS, tertunda 15 menit, top gainer dan loser harian. Tanpa iklan.","inLanguage":"id","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"id","mainEntity":[{"@type":"Question","name":"Apakah Stock Cockpit gratis?","acceptedAnswer":{"@type":"Answer","text":"Ya. Stock Cockpit gratis, tanpa iklan, dan tanpa akun. Di Android, donasi dapat diberikan dari layar “À propos” (Tentang); donasi tidak membuka fitur apa pun."}},{"@type":"Question","name":"Apakah harganya tertunda?","acceptedAnswer":{"@type":"Answer","text":"Ya. Harga tertunda setidaknya 15 menit dan diperbarui setiap menit. Waktu harga dan sumbernya selalu ditampilkan di samping harga."}},{"@type":"Question","name":"Bursa mana saja yang tercakup?","acceptedAnswer":{"@type":"Answer","text":"Euronext Paris, termasuk Euronext Growth dan Euronext Access, Euronext Amsterdam, Brussel, Lisbon, dan Milan, serta saham Amerika Serikat, Inggris, dan negara Eropa lainnya yang diperdagangkan dalam euro di Tradegate."}},{"@type":"Question","name":"Apakah peringkat CAC 40 bisa dilihat?","acceptedAnswer":{"@type":"Answer","text":"Ya. Tab “Palmarès” menampilkan 5 kenaikan terbesar dan 5 penurunan terbesar pada sesi terakhir untuk CAC 40, Dow Jones, Nasdaq 100, DAX, Euro Stoxx 50, dan FTSE 100."}},{"@type":"Question","name":"Apakah Stock Cockpit memberikan saran investasi?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Data disediakan hanya sebagai informasi dan bukan merupakan saran investasi. Selalu periksa harga ke broker Anda sebelum mengirim order."}},{"@type":"Question","name":"Bagaimana cara membagikan daftar saham?","acceptedAnswer":{"@type":"Answer","text":"Buka menu daftar dan bagikan: aplikasi membuat tautan yang berisi nama daftar dan kode saham, tanpa harga dan tanpa apa pun tentang Anda. Orang yang membukanya menambahkan daftar dengan satu ketukan. Di PC Windows, tautan disalin ke papan klip; untuk menambahkan daftar yang diterima, tempel tautannya di “Importer une liste” (Impor daftar)."}},{"@type":"Question","name":"Di perangkat apa saja Stock Cockpit berjalan?","acceptedAnswer":{"@type":"Answer","text":"Di Android 8 atau lebih baru, melalui Google Play, dan di PC dengan Windows 10 (versi 1809) atau Windows 11, melalui Microsoft Store. Antarmuka aplikasi dalam bahasa Prancis."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/id/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/id/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="Tangkapan layar">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="Layar Pasar Stock Cockpit di Android: tren harian CAC 40, Dow Jones, dan S&amp;P 500, lalu daftar saham Bursa Paris dengan harga dalam euro dan perubahan hariannya" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="Halaman saham di Stock Cockpit: harga LVMH di Euronext Paris, perubahan harian, label “différé 15 min” (tertunda 15 menit) dengan waktu harga, dan grafik sesi dengan titik tertinggi dan terendahnya" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="Peringkat CAC 40 di Stock Cockpit: 5 kenaikan terbesar dan 5 penurunan terbesar dalam sesi, dengan harga dan perubahan dalam persen" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="Pencarian saham berdasarkan nama di Stock Cockpit, dengan tempat perdagangannya (Tradegate atau Euronext) dan tombol untuk menambahkannya ke daftar" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="Layar Pasar Stock Cockpit di Android: tren harian CAC 40, Dow Jones, dan S&amp;P 500, lalu daftar saham Bursa Paris dengan harga dalam euro dan perubahan hariannya" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="Halaman saham di Stock Cockpit: harga TotalEnergies di Euronext Paris, perubahan hari itu, dan grafik interaktif sesi perdagangan dari TradingView" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="Peringkat CAC 40 di Stock Cockpit: 5 kenaikan terbesar dan 5 penurunan terbesar dalam sesi, dengan harga dan perubahan dalam persen" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>Harga saham Bursa Paris dan bursa-bursa utama</h2>
 <p>Cari saham berdasarkan nama atau kodenya, lalu tambahkan ke daftar Anda: harga terakhir, perubahan harian,
-dan kurva sesi tampil di layar utama.</p>
+dan kurva sesi tampil di layar utama. Layar utama menonjolkan kenaikan terbesar dan penurunan terbesar hari itu dalam daftar Anda.</p>
 <ul>
 <li><b>Euronext</b>: Paris, termasuk Euronext Growth dan Euronext Access, serta Amsterdam, Brussel, Lisbon, dan Milan,
 dengan harga tertunda yang dipublikasikan oleh Euronext.</li>
@@ -148,14 +159,13 @@ dengan harga tertunda yang dipublikasikan oleh Euronext.</li>
 <section>
 <h2>Grafik yang jelas untuk setiap saham</h2>
 <p>Ketuk sebuah saham: harganya, perubahan dalam euro dan persen, harga pembukaan, harga tertinggi dan terendah hari ini,
-serta harga penutupan kemarin. Grafik memiliki skala harga, sumbu waktu, serta tanda titik tertinggi dan terendah.</p>
-<p>Grafik mencakup sesi hari ini dan minggu ini, lalu satu bulan, enam bulan, satu tahun, lima tahun, dan sepuluh tahun, seiring
-riwayat saham terbentuk.</p>
+serta harga penutupan kemarin. Grafik interaktif disediakan gratis oleh TradingView: Anda dapat memperbesarnya dengan dua jari, dan menekan lama akan menampilkan tanggal dan nilainya.</p>
+<p>Grafik mencakup hari, minggu, satu bulan, tiga bulan, satu tahun, lima tahun, atau seluruh riwayat saham.</p>
 </section>
 <section>
 <h2>Tren harian CAC 40 dan indeks-indeks utama</h2>
 <p>Di bagian atas layar: CAC 40, Dow Jones, S&amp;P 500, Nasdaq 100, DAX, Euro Stoxx 50, dan FTSE 100, dengan perubahan
-hariannya dan status bursanya (buka, atau kapan akan buka).</p>
+hariannya dan status bursanya (buka, atau kapan akan buka). Ketuk sebuah indeks untuk membuka grafiknya selama beberapa tahun.</p>
 <p class="note">Indeks tidak dapat diperdagangkan: trennya diukur pada reksa dana indeks (ETF) yang mengikutinya, diperdagangkan dalam euro
 di Tradegate. Karena itu, trennya bisa sedikit berbeda dari indeks itu sendiri, misalnya karena kurs euro untuk indeks
 Amerika Serikat dan Inggris.</p>
@@ -194,6 +204,7 @@ broker Anda sebelum mengirim order.</li>
 <li>Tanpa akun, tanpa iklan, tanpa alat pengukur pengunjung.</li>
 <li>Daftar Anda tetap berada di ponsel atau PC Anda.</li>
 <li>Saat Anda mencari saham, hanya teks yang diketik yang dikirim ke layanan aplikasi, tanpa apa pun yang mengidentifikasi Anda.</li>
+<li>Untuk menampilkan grafik, perangkat Anda terhubung langsung ke server TradingView, seperti saat membuka halaman web: server tersebut melihat alamat IP perangkat dan simbol yang ditampilkan. Aplikasi tidak mengirimkan apa pun lagi kepada mereka.</li>
 </ul>
 <p>Rinciannya ada di <a href="/stockcockpit/privacy/en/">kebijakan privasi (dalam bahasa Inggris)</a>.</p>
 </section>

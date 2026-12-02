@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/fa/","description":"برنامهٔ رایگان برای دنبال کردن قیمت سهام: Euronext Paris و CAC 40، سهام اروپا و آمریکا با 15 دقیقه تأخیر، پرنوسان‌ترین سهام روز. بدون تبلیغ و حساب کاربری.","inLanguage":"fa","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/fa/","description":"برنامهٔ رایگان برای دنبال کردن قیمت سهام: Euronext Paris و CAC 40، سهام اروپا و آمریکا با 15 دقیقه تأخیر، پرنوسان‌ترین سهام روز. بدون تبلیغ و حساب کاربری.","inLanguage":"fa","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fa","mainEntity":[{"@type":"Question","name":"آیا Stock Cockpit رایگان است؟","acceptedAnswer":{"@type":"Answer","text":"بله. Stock Cockpit رایگان است، بدون تبلیغ و بدون حساب کاربری. در Android می‌توانید از صفحهٔ « À propos » (دربارهٔ برنامه) کمک مالی کنید؛ این کمک هیچ قابلیتی را باز نمی‌کند."}},{"@type":"Question","name":"آیا قیمت‌ها با تأخیرند؟","acceptedAnswer":{"@type":"Answer","text":"بله. قیمت‌ها دست‌کم 15 دقیقه تأخیر دارند و هر دقیقه به‌روز می‌شوند. ساعت و منبع هر قیمت همیشه کنار آن نمایش داده می‌شود."}},{"@type":"Question","name":"کدام بورس‌ها پوشش داده می‌شوند؟","acceptedAnswer":{"@type":"Answer","text":"Euronext Paris، از جمله Euronext Growth و Euronext Access، Euronext آمستردام، بروکسل، لیسبون و میلان، و نیز سهام آمریکایی، بریتانیایی و دیگر کشورهای اروپایی که به یورو در Tradegate معامله می‌شوند."}},{"@type":"Question","name":"آیا می‌توان پرنوسان‌ترین سهام CAC 40 را دید؟","acceptedAnswer":{"@type":"Answer","text":"بله. زبانهٔ « Palmarès » 5 بیشترین افزایش و 5 بیشترین کاهش آخرین جلسه را برای CAC 40، Dow Jones، Nasdaq 100، DAX، Euro Stoxx 50 و FTSE 100 نشان می‌دهد."}},{"@type":"Question","name":"آیا Stock Cockpit توصیهٔ سرمایه‌گذاری می‌دهد؟","acceptedAnswer":{"@type":"Answer","text":"خیر. داده‌ها فقط برای اطلاع ارائه می‌شوند و توصیهٔ سرمایه‌گذاری به شمار نمی‌روند. پیش از ثبت سفارش، همیشه قیمت را نزد کارگزار خود بررسی کنید."}},{"@type":"Question","name":"چگونه یک فهرست سهام را به اشتراک بگذارم؟","acceptedAnswer":{"@type":"Answer","text":"منوی فهرست را باز کنید و آن را به اشتراک بگذارید: برنامه پیوندی می‌سازد که نام فهرست و نماد سهام را در بر دارد، بدون هیچ قیمتی و بدون هیچ اطلاعاتی دربارهٔ شما. کسی که آن را باز کند، فهرست را با یک لمس می‌افزاید. در رایانهٔ Windows پیوند در کلیپ‌بورد کپی می‌شود؛ برای افزودن فهرستی که دریافت کرده‌اید، پیوند آن را در « Importer une liste » (وارد کردن فهرست) بچسبانید."}},{"@type":"Question","name":"Stock Cockpit روی چه دستگاه‌هایی کار می‌کند؟","acceptedAnswer":{"@type":"Answer","text":"روی Android 8 یا جدیدتر از طریق Google Play، و روی رایانه‌های دارای Windows 10 (نسخهٔ 1809) یا Windows 11 از طریق Microsoft Store. رابط کاربری برنامه به زبان فرانسوی است."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/fa/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/fa/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="تصاویر صفحه">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="صفحهٔ « Marchés » (بازارها) در Stock Cockpit روی Android: روند روزانهٔ CAC 40، Dow Jones و S&amp;P 500، سپس فهرستی از سهام بورس پاریس با قیمت به یورو و تغییر روزانه" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="صفحهٔ یک سهم در Stock Cockpit: قیمت LVMH در Euronext Paris، تغییر روزانه، عبارت « différé 15 min » (با 15 دقیقه تأخیر) همراه با ساعت قیمت، و نمودار جلسهٔ معاملاتی با بالاترین و پایین‌ترین قیمت" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="پرنوسان‌ترین سهام CAC 40 در Stock Cockpit: 5 بیشترین افزایش و 5 بیشترین کاهش جلسه، با قیمت و درصد تغییر" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="جست‌وجوی یک سهم با نام آن در Stock Cockpit، همراه با محل معامله (Tradegate یا Euronext) و دکمه‌ای برای افزودن آن به فهرست" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="صفحهٔ « Marchés » (بازارها) در Stock Cockpit روی Android: روند روزانهٔ CAC 40، Dow Jones و S&amp;P 500، سپس فهرستی از سهام بورس پاریس با قیمت به یورو و تغییر روزانه" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="صفحهٔ یک سهم در Stock Cockpit: قیمت TotalEnergies در Euronext Paris، تغییر روز و نمودار تعاملی جلسهٔ معاملاتی از TradingView" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="پرنوسان‌ترین سهام CAC 40 در Stock Cockpit: 5 بیشترین افزایش و 5 بیشترین کاهش جلسه، با قیمت و درصد تغییر" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>قیمت سهام بورس پاریس و بازارهای بزرگ</h2>
 <p>سهمی را با نام یا نماد آن جست‌وجو کنید و به فهرست خود بیفزایید: آخرین قیمت، تغییر روزانه
-و منحنی جلسهٔ معاملاتی در صفحهٔ اصلی نمایش داده می‌شود.</p>
+و منحنی جلسهٔ معاملاتی در صفحهٔ اصلی نمایش داده می‌شود. صفحهٔ اصلی بیشترین افزایش و بیشترین کاهش روز را در فهرست شما برجسته می‌کند.</p>
 <ul>
 <li><b>Euronext</b>: پاریس، از جمله Euronext Growth و Euronext Access، و نیز آمستردام، بروکسل، لیسبون و میلان،
 با قیمت‌های با تأخیری که Euronext منتشر می‌کند.</li>
@@ -148,14 +159,13 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 <section>
 <h2>نموداری خوانا برای هر سهم</h2>
 <p>روی یک سهم بزنید: قیمت، تغییر به یورو و به درصد، قیمت گشایش، بالاترین و پایین‌ترین قیمت روز
-و قیمت پایانی روز قبل. نمودار مقیاس قیمت و محور زمان دارد و بالاترین و پایین‌ترین قیمت روی آن مشخص است.</p>
-<p>این نمودار جلسهٔ امروز و هفته را پوشش می‌دهد و سپس، هم‌زمان با شکل‌گیری سابقهٔ سهم،
-یک ماه، شش ماه، یک سال، پنج سال و ده سال را.</p>
+و قیمت پایانی روز قبل. نمودار تعاملی را TradingView به‌رایگان ارائه می‌کند: با دو انگشت بزرگ‌نمایی می‌شود و با لمس طولانی، تاریخ و مقدار نمایش داده می‌شود.</p>
+<p>این نمودار روز، هفته، یک ماه، سه ماه، یک سال، پنج سال یا کل تاریخچهٔ سهم را پوشش می‌دهد.</p>
 </section>
 <section>
 <h2>روند روزانهٔ CAC 40 و شاخص‌های اصلی</h2>
 <p>در بالای صفحه: CAC 40، Dow Jones، S&amp;P 500، Nasdaq 100، DAX، Euro Stoxx 50 و FTSE 100، با تغییر
-روزانه و وضعیت بورسشان (باز، یا زمان بازگشایی).</p>
+روزانه و وضعیت بورسشان (باز، یا زمان بازگشایی). برای باز کردن نمودار چندسالهٔ یک شاخص، روی آن ضربه بزنید.</p>
 <p class="note">خود شاخص قابل معامله نیست: روند آن بر اساس یک صندوق شاخصی (ETF) سنجیده می‌شود که آن را دنبال می‌کند و به یورو
 در Tradegate معامله می‌شود. بنابراین ممکن است کمی با خود شاخص تفاوت داشته باشد، برای نمونه به دلیل نرخ یورو در شاخص‌های آمریکایی
 و بریتانیایی.</p>
@@ -194,6 +204,7 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 <li>بدون حساب کاربری، بدون تبلیغ، بدون ابزار سنجش مخاطب.</li>
 <li>فهرست‌های شما روی گوشی یا رایانهٔ خودتان می‌مانند.</li>
 <li>هنگام جست‌وجوی یک سهم، فقط متن واردشده به سرویس برنامه فرستاده می‌شود، بی‌آنکه چیزی شما را شناسایی کند.</li>
+<li>برای نمایش نمودار، دستگاه شما مانند باز کردن یک صفحهٔ وب مستقیماً به سرورهای TradingView وصل می‌شود: آن‌ها نشانی IP دستگاه و نماد نمایش‌داده‌شده را می‌بینند. برنامه چیز دیگری برایشان نمی‌فرستد.</li>
 </ul>
 <p>جزئیات در <a href="/stockcockpit/privacy/en/">سیاست حفظ حریم خصوصی (به انگلیسی)</a> آمده است.</p>
 </section>

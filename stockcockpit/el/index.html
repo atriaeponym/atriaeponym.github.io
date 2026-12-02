@@ -110,8 +110,20 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
 :lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+.disclaimer{border-left:0;border-inline-start:3px solid var(--accent);border-radius:0;border-start-end-radius:12px;border-end-end-radius:12px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/el/","description":"Δωρεάν εφαρμογή για το χρηματιστήριο: Euronext Παρισιού και CAC 40, ευρωπαϊκές μετοχές και ΗΠΑ, με καθυστέρηση 15 λεπτών, κορυφαίες κινήσεις της ημέρας.","inLanguage":"el","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/016194d9df.jpg","https://atriaeponym.com/stockcockpit/img/45fbc2d9e5.jpg","https://atriaeponym.com/stockcockpit/img/7a83948caa.jpg","https://atriaeponym.com/stockcockpit/img/ccc4f36543.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Cockpit","url":"https://atriaeponym.com/stockcockpit/el/","description":"Δωρεάν εφαρμογή για το χρηματιστήριο: Euronext Παρισιού και CAC 40, ευρωπαϊκές μετοχές και ΗΠΑ, με καθυστέρηση 15 λεπτών, κορυφαίες κινήσεις της ημέρας.","inLanguage":"el","applicationCategory":"FinanceApplication","operatingSystem":"Android 8+, Windows 10+","image":"https://atriaeponym.com/icons/stockcockpit.png","screenshot":["https://atriaeponym.com/stockcockpit/img/02655563f0.jpg","https://atriaeponym.com/stockcockpit/img/916b69f8bf.jpg","https://atriaeponym.com/stockcockpit/img/f2f68a5bdb.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","@id":"https://atriaeponym.com/#publisher","name":"Atria.Eponym","url":"https://atriaeponym.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.atriaeponym.stockcockpit","https://apps.microsoft.com/detail/9MSVWVC0L4J5"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"el","mainEntity":[{"@type":"Question","name":"Είναι δωρεάν το Stock Cockpit;","acceptedAnswer":{"@type":"Answer","text":"Ναι. Το Stock Cockpit είναι δωρεάν, χωρίς διαφημίσεις και χωρίς λογαριασμό. Σε Android, μπορείτε να κάνετε δωρεά από την οθόνη Πληροφορίες· δεν ξεκλειδώνει καμία λειτουργία."}},{"@type":"Question","name":"Οι τιμές έχουν καθυστέρηση;","acceptedAnswer":{"@type":"Answer","text":"Ναι. Οι τιμές έχουν καθυστέρηση τουλάχιστον 15 λεπτών και ενημερώνονται κάθε λεπτό. Η ώρα της τιμής και η πηγή της εμφανίζονται πάντα δίπλα στην τιμή."}},{"@type":"Question","name":"Ποια χρηματιστήρια καλύπτονται;","acceptedAnswer":{"@type":"Answer","text":"Το Euronext Παρισιού, μαζί με τα Euronext Growth και Euronext Access, τα Euronext Άμστερνταμ, Βρυξελλών, Λισαβόνας και Μιλάνου, καθώς και αμερικανικές, βρετανικές μετοχές και μετοχές άλλων ευρωπαϊκών χωρών που διαπραγματεύονται σε ευρώ στο Tradegate."}},{"@type":"Question","name":"Μπορώ να δω την κατάταξη του CAC 40;","acceptedAnswer":{"@type":"Answer","text":"Ναι. Η καρτέλα « Palmarès » δείχνει τις 5 μεγαλύτερες ανόδους και τις 5 μεγαλύτερες πτώσεις της τελευταίας συνεδρίασης για τους CAC 40, Dow Jones, Nasdaq 100, DAX, Euro Stoxx 50 και FTSE 100."}},{"@type":"Question","name":"Δίνει το Stock Cockpit επενδυτικές συμβουλές;","acceptedAnswer":{"@type":"Answer","text":"Όχι. Τα δεδομένα παρέχονται μόνο για ενημέρωση και δεν αποτελούν επενδυτική συμβουλή. Επαληθεύετε πάντα μια τιμή με τον διαμεσολαβητή σας πριν δώσετε εντολή."}},{"@type":"Question","name":"Πώς κοινοποιώ μια λίστα μετοχών;","acceptedAnswer":{"@type":"Answer","text":"Ανοίξτε το μενού της λίστας και κοινοποιήστε τη: η εφαρμογή δημιουργεί έναν σύνδεσμο με το όνομα της λίστας και τους κωδικούς των μετοχών, χωρίς καμία τιμή και τίποτα για εσάς. Όποιος τον ανοίξει προσθέτει τη λίστα με ένα πάτημα. Σε υπολογιστή Windows, ο σύνδεσμος αντιγράφεται στο πρόχειρο· για να προσθέσετε μια λίστα που λάβατε, επικολλήστε τον σύνδεσμό της στο « Importer une liste » (Εισαγωγή λίστας)."}},{"@type":"Question","name":"Σε ποιες συσκευές λειτουργεί το Stock Cockpit;","acceptedAnswer":{"@type":"Answer","text":"Σε Android 8 ή νεότερο, μέσω του Google Play, και σε υπολογιστές με Windows 10 (έκδοση 1809) ή Windows 11, μέσω του Microsoft Store. Η διεπαφή της εφαρμογής είναι στα γαλλικά."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atria.Eponym","item":"https://atriaeponym.com/el/"},{"@type":"ListItem","position":2,"name":"Stock Cockpit","item":"https://atriaeponym.com/stockcockpit/el/"}]}</script>
 </head>
@@ -129,15 +141,14 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 </div>
 </div>
 <div class="shots" role="list" aria-label="Στιγμιότυπα οθόνης">
-<figure><img src="/stockcockpit/img/016194d9df.jpg" alt="Οθόνη Αγορές του Stock Cockpit σε Android: η τάση της ημέρας του CAC 40, του Dow Jones και του S&amp;P 500 και στη συνέχεια μια λίστα μετοχών του Χρηματιστηρίου του Παρισιού με την τιμή τους σε ευρώ και τη μεταβολή της ημέρας" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/45fbc2d9e5.jpg" alt="Καρτέλα μετοχής στο Stock Cockpit: τιμή της LVMH στο Euronext Παρισιού, μεταβολή της ημέρας, η ένδειξη « différé 15 min » (καθυστέρηση 15 λεπτών) με την ώρα της τιμής και το γράφημα της συνεδρίασης με το υψηλό και το χαμηλό της" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/7a83948caa.jpg" alt="Κατάταξη του CAC 40 στο Stock Cockpit: οι 5 μεγαλύτερες άνοδοι και οι 5 μεγαλύτερες πτώσεις της συνεδρίασης, με τιμή και ποσοστιαία μεταβολή" width="360" height="720" loading="lazy" decoding="async"></figure>
-<figure><img src="/stockcockpit/img/ccc4f36543.jpg" alt="Αναζήτηση μετοχής με το όνομά της στο Stock Cockpit, με τον τόπο διαπραγμάτευσης (Tradegate ή Euronext) και ένα κουμπί για προσθήκη σε λίστα" width="360" height="720" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/02655563f0.jpg" alt="Οθόνη Αγορές του Stock Cockpit σε Android: η τάση της ημέρας του CAC 40, του Dow Jones και του S&amp;P 500 και στη συνέχεια μια λίστα μετοχών του Χρηματιστηρίου του Παρισιού με την τιμή τους σε ευρώ και τη μεταβολή της ημέρας" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/916b69f8bf.jpg" alt="Σελίδα μετοχής στο Stock Cockpit: τιμή της TotalEnergies στο Euronext Paris, μεταβολή ημέρας και διαδραστικό γράφημα της συνεδρίασης από την TradingView" width="360" height="800" loading="lazy" decoding="async"></figure>
+<figure><img src="/stockcockpit/img/f2f68a5bdb.jpg" alt="Κατάταξη του CAC 40 στο Stock Cockpit: οι 5 μεγαλύτερες άνοδοι και οι 5 μεγαλύτερες πτώσεις της συνεδρίασης, με τιμή και ποσοστιαία μεταβολή" width="360" height="800" loading="lazy" decoding="async"></figure>
 </div>
 <section>
 <h2>Οι τιμές του Χρηματιστηρίου του Παρισιού και των μεγάλων αγορών</h2>
 <p>Αναζητήστε μια μετοχή με το όνομα ή τον κωδικό της και προσθέστε τη στη λίστα σας: η τελευταία τιμή, η μεταβολή της ημέρας
-και η καμπύλη της συνεδρίασης εμφανίζονται στην αρχική οθόνη.</p>
+και η καμπύλη της συνεδρίασης εμφανίζονται στην αρχική οθόνη. Η αρχική οθόνη αναδεικνύει τη μεγαλύτερη άνοδο και τη μεγαλύτερη πτώση της ημέρας στη λίστα σας.</p>
 <ul>
 <li><b>Euronext</b>: Παρίσι, μαζί με τα Euronext Growth και Euronext Access, καθώς και Άμστερνταμ, Βρυξέλλες, Λισαβόνα και Μιλάνο,
 με τις τιμές με καθυστέρηση που δημοσιεύει το Euronext.</li>
@@ -148,14 +159,13 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 <section>
 <h2>Ένα ευανάγνωστο γράφημα για κάθε μετοχή</h2>
 <p>Πατήστε μια μετοχή: η τιμή, η μεταβολή σε ευρώ και σε ποσοστό, το άνοιγμα, το υψηλό και το χαμηλό της ημέρας
-και το κλείσιμο της προηγούμενης. Το γράφημα έχει κλίμακα τιμών, άξονα χρόνου και σημειωμένο το υψηλό και το χαμηλό του.</p>
-<p>Καλύπτει τη συνεδρίαση της ημέρας και την εβδομάδα και στη συνέχεια έναν μήνα, έξι μήνες, ένα έτος, πέντε και δέκα έτη, καθώς χτίζεται
-το ιστορικό της μετοχής.</p>
+και το κλείσιμο της προηγούμενης. Το διαδραστικό γράφημα παρέχεται δωρεάν από την TradingView: κάνετε ζουμ με δύο δάχτυλα, και με παρατεταμένο πάτημα εμφανίζονται η ημερομηνία και η τιμή.</p>
+<p>Καλύπτει την ημέρα, την εβδομάδα, έναν μήνα, τρεις μήνες, ένα έτος, πέντε έτη ή ολόκληρο το ιστορικό της μετοχής.</p>
 </section>
 <section>
 <h2>Η τάση της ημέρας του CAC 40 και των κύριων δεικτών</h2>
 <p>Στο πάνω μέρος της οθόνης: CAC 40, Dow Jones, S&amp;P 500, Nasdaq 100, DAX, Euro Stoxx 50 και FTSE 100, με τη μεταβολή τους
-της ημέρας και την κατάσταση της αγοράς τους (ανοιχτή ή πότε ανοίγει).</p>
+της ημέρας και την κατάσταση της αγοράς τους (ανοιχτή ή πότε ανοίγει). Πατήστε έναν δείκτη για να ανοίξετε το γράφημά του για αρκετά έτη.</p>
 <p class="note">Ένας δείκτης δεν αποτελεί αντικείμενο διαπραγμάτευσης: η τάση του μετριέται σε ένα διαπραγματεύσιμο αμοιβαίο κεφάλαιο (ETF) που τον ακολουθεί, σε ευρώ
 στο Tradegate. Μπορεί λοιπόν να αποκλίνει ελαφρώς από τον ίδιο τον δείκτη, για παράδειγμα λόγω της ισοτιμίας του ευρώ στους αμερικανικούς
 και βρετανικούς δείκτες.</p>
@@ -194,6 +204,7 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 <li>Κανένας λογαριασμός, καμία διαφήμιση, κανένα εργαλείο μέτρησης επισκεψιμότητας.</li>
 <li>Οι λίστες σας μένουν στο τηλέφωνο ή στον υπολογιστή σας.</li>
 <li>Όταν αναζητάτε μια μετοχή, μόνο το κείμενο που πληκτρολογείτε αποστέλλεται στην υπηρεσία της εφαρμογής, χωρίς τίποτα που να σας ταυτοποιεί.</li>
+<li>Για να εμφανιστεί ένα γράφημα, η συσκευή σας συνδέεται απευθείας με τους διακομιστές της TradingView, όπως σε μια ιστοσελίδα: αυτοί βλέπουν τη διεύθυνση IP της και το σύμβολο που εμφανίζεται. Η εφαρμογή δεν τους στέλνει τίποτε άλλο.</li>
 </ul>
 <p>Λεπτομέρειες θα βρείτε στην <a href="/stockcockpit/privacy/en/">πολιτική απορρήτου (στα αγγλικά)</a>.</p>
 </section>
