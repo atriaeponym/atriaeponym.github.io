@@ -161,6 +161,15 @@
         "Dina data stannar hos dig"
       ],
       "tagline": "Öppna filer från Igor, Origin, Excel eller instrument, rita dem och anpassa en kurva med osäkerheten för varje parameter."
+    },
+    "yaplusdlait": {
+      "features": [
+        "Lista delad i realtid",
+        "Vem bad om vad",
+        "Ett svep i butiken",
+        "Fungerar offline",
+        "Inget konto, bara ett förnamn"
+      ]
     }
   }
 }

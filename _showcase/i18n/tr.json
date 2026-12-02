@@ -161,6 +161,15 @@
         "Verileriniz sizde kalır"
       ],
       "tagline": "Igor, Origin, Excel veya cihaz dosyalarınızı açın, grafiğini çizin ve her parametrenin belirsizliğiyle eğri uydurun."
+    },
+    "yaplusdlait": {
+      "features": [
+        "Canlı paylaşılan liste",
+        "Kim ne istedi",
+        "Mağazada tek hareket",
+        "Çevrimdışı çalışır",
+        "Hesap yok, bir ad yeterli"
+      ]
     }
   }
 }

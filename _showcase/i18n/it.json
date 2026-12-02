@@ -161,6 +161,15 @@
         "I suoi dati restano a lei"
       ],
       "tagline": "Apra file Igor, Origin, Excel o di strumenti, li tracci e adatti una curva con l'incertezza di ogni parametro."
+    },
+    "yaplusdlait": {
+      "features": [
+        "Lista condivisa in tempo reale",
+        "Chi ha chiesto cosa",
+        "Un gesto in negozio",
+        "Funziona offline",
+        "Nessun account, basta un nome"
+      ]
     }
   }
 }

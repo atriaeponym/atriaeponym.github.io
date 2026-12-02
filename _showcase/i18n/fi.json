@@ -161,6 +161,15 @@
         "Tietosi pysyvät sinulla"
       ],
       "tagline": "Avaa Igor-, Origin-, Excel- tai mittalaitetiedostoja, piirrä ne ja sovita käyrä jokaisen parametrin epävarmuuden kanssa."
+    },
+    "yaplusdlait": {
+      "features": [
+        "Reaaliajassa jaettu lista",
+        "Kuka pyysi mitäkin",
+        "Yksi pyyhkäisy kaupassa",
+        "Toimii ilman verkkoa",
+        "Ei tiliä, etunimi riittää"
+      ]
     }
   }
 }

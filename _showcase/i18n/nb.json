@@ -161,6 +161,15 @@
         "Dataene dine blir hos deg"
       ],
       "tagline": "Åpne filer fra Igor, Origin, Excel eller instrumenter, plott dem og tilpass en kurve med usikkerheten til hver parameter."
+    },
+    "yaplusdlait": {
+      "features": [
+        "Liste delt direkte",
+        "Hvem ba om hva",
+        "Ett sveip i butikken",
+        "Virker uten nett",
+        "Ingen konto, bare et fornavn"
+      ]
     }
   }
 }

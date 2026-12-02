@@ -161,6 +161,15 @@
         "Os seus dados ficam consigo"
       ],
       "tagline": "Abra ficheiros do Igor, Origin, Excel ou de instrumentos, represente-os e ajuste uma curva com a incerteza de cada parâmetro."
+    },
+    "yaplusdlait": {
+      "features": [
+        "Lista partilhada em direto",
+        "Quem pediu o quê",
+        "Um gesto na loja",
+        "Funciona sem rede",
+        "Sem conta, basta um nome"
+      ]
     }
   }
 }

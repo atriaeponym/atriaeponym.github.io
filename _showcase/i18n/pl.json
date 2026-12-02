@@ -161,6 +161,15 @@
         "Dane zostają u Państwa"
       ],
       "tagline": "Otwieraj pliki Igor, Origin, Excel lub z przyrządów, twórz wykresy i dopasowuj krzywe z niepewnością każdego parametru."
+    },
+    "yaplusdlait": {
+      "features": [
+        "Lista udostępniana na żywo",
+        "Kto o co prosił",
+        "Jeden gest w sklepie",
+        "Działa offline",
+        "Bez konta, wystarczy imię"
+      ]
     }
   }
 }

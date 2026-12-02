@@ -161,6 +161,15 @@
         "Uw gegevens blijven bij u"
       ],
       "tagline": "Open Igor-, Origin-, Excel- of instrumentbestanden, zet ze in een grafiek en fit een curve met de onzekerheid van elke parameter."
+    },
+    "yaplusdlait": {
+      "features": [
+        "Live gedeelde lijst",
+        "Wie vroeg wat",
+        "Eén veeg in de winkel",
+        "Werkt offline",
+        "Geen account, alleen een voornaam"
+      ]
     }
   }
 }

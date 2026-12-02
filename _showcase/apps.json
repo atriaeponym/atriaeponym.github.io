@@ -714,6 +714,51 @@
       ]
     },
     {
+      "id": "yaplusdlait",
+      "name": "Y'a plus d'lait !",
+      "icon": "icons/yaplusdlait.png",
+      "tagline": {
+        "fr": "La liste de courses de la famille, partagée en direct. Sans compte.",
+        "en": "Your family's shopping list, shared live between phones. No account."
+      },
+      "features": {
+        "fr": [
+          "Liste partagée en direct",
+          "Qui a demandé quoi",
+          "Un geste en magasin",
+          "Marche sans réseau",
+          "Sans compte, un prénom suffit"
+        ],
+        "en": [
+          "List shared live",
+          "Who asked for what",
+          "One swipe in the shop",
+          "Works offline",
+          "No account, just a first name"
+        ]
+      },
+      "more_features": true,
+      "platforms": [
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "live",
+          "url": "https://play.google.com/store/apps/details?id=com.atriaeponym.courses"
+        },
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "live",
+          "url": "https://apps.apple.com/app/id6836298329"
+        }
+      ],
+      "privacy": [
+        {
+          "url": "yaplusdlait/confidentialite/"
+        }
+      ]
+    },
+    {
       "id": "squashcall",
       "name": "Squash Call",
       "icon": "icons/squashcall.png",

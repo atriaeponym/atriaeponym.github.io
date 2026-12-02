@@ -161,6 +161,15 @@
         "Dữ liệu ở lại với bạn"
       ],
       "tagline": "Mở tệp Igor, Origin, Excel hoặc của thiết bị đo, vẽ đồ thị và khớp đường cong kèm độ bất định của từng tham số."
+    },
+    "yaplusdlait": {
+      "features": [
+        "Danh sách chia sẻ trực tiếp",
+        "Ai cần món gì",
+        "Một thao tác ở cửa hàng",
+        "Dùng được khi mất mạng",
+        "Không tài khoản, chỉ cần tên"
+      ]
     }
   }
 }

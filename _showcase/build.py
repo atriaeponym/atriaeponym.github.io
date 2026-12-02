@@ -43,7 +43,8 @@ CATEGORY = {"familypocket": "FinanceApplication", "speedgps": "TravelApplication
             "dicteednb": "EducationalApplication", "parfumpocket": "ShoppingApplication",
             "stockcockpit": "FinanceApplication", "soundcatch": "MultimediaApplication",
             "diapo": "MultimediaApplication", "phototheque": "MultimediaApplication", "impostorshield": "SecurityApplication",
-            "assistantretraite": "FinanceApplication", "squashcall": "SportsApplication", "carburant": "TravelApplication", "fxy": "EducationalApplication"}
+            "assistantretraite": "FinanceApplication", "squashcall": "SportsApplication", "carburant": "TravelApplication", "fxy": "EducationalApplication",
+            "yaplusdlait": "LifestyleApplication"}
 PLATFORMS = ("android", "iphone", "mac")
 
 TEXT = {

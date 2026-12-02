@@ -161,6 +161,15 @@
         "Ihre Daten bleiben bei Ihnen"
       ],
       "tagline": "Öffnen Sie Igor-, Origin-, Excel- oder Gerätedateien, plotten Sie sie und fitten Sie Kurven mit der Unsicherheit jedes Parameters."
+    },
+    "yaplusdlait": {
+      "features": [
+        "Live geteilte Liste",
+        "Wer was wollte",
+        "Ein Wisch im Laden",
+        "Funktioniert offline",
+        "Kein Konto, nur ein Vorname"
+      ]
     }
   }
 }
