@@ -100,6 +100,7 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - FR : La liste de courses de la famille, partagée en direct. Sans compte.
 - Google Play (Android): https://play.google.com/store/apps/details?id=com.atriaeponym.courses
 - App Store (iPhone): https://apps.apple.com/app/id6836298329
+- Page: https://atriaeponym.com/yaplusdlait/
 
 ### Squash Call
 - Professional squash live: point-by-point scores, draws, world ranking and predictions. Free, no ads.
