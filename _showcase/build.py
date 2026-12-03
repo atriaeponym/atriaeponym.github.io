@@ -620,7 +620,7 @@ def page(apps: list, lang: str, texts: dict, standalone: bool) -> str:
 <div class="w">
 <div class="bar"><div class="brand"><img src="{gecko}" alt=""><span class="nm">Atria<span>.</span>Eponym</span></div><div class="langbox"><span class="langhint" id="langhint"></span><details class="lang"><summary aria-label="{html.escape(T["language"])}">{ICON["globe"]}{html.escape(native)}</summary><ul>{menu}</ul></details></div></div>
 <div class="hero">
-<svg class="orbit" viewBox="0 0 520 520" aria-hidden="true"><defs><linearGradient id="og" x1="0" x2="1"><stop offset="0" stop-color="#F5A623" stop-opacity="0"/><stop offset=".5" stop-color="#F5A623" stop-opacity=".8"/><stop offset="1" stop-color="#F5A623" stop-opacity="0"/></linearGradient></defs><g transform="rotate(30 260 260)"><path id="o1" d="M-15,260 a275,138 0 1,1 550,0 a275,138 0 1,1 -550,0"/><path id="o2" d="M50,260 a210,96 0 1,1 420,0 a210,96 0 1,1 -420,0"/></g></svg>
+
 <div><p class="kicker">{html.escape(T["kicker"])}</p>
 <h1>Atria.Eponym</h1>
 <p class="lead">{html.escape(T["lead"])}</p><a class="custom-pill" href="mailto:atria.eponym@gmail.com?subject={quote(T["custom_subject"])}&amp;body={quote(T["custom_body"])}"><b>{html.escape(T["custom_title"])}</b> {html.escape(T["custom_btn"])} <span aria-hidden="true">&#8594;</span></a></div>
