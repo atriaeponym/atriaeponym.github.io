@@ -152,7 +152,7 @@ h1{font-weight:800;font-size:clamp(38px,7vw,64px);line-height:1;margin:0 0 16px;
 .stat:after{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(245,166,35,.7),transparent)}
 .stat b{display:block;font-weight:800;font-size:28px;line-height:1.1;letter-spacing:-.01em;color:var(--accent2)}
 .stat b small{font-size:15px;font-weight:600;color:var(--dim)}
-.stat span{color:var(--dim);font-size:13px}.custom-pill{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--tile);background:rgba(245,166,35,.08);color:var(--dim);font-size:14px;text-decoration:none;transition:border-color .2s,color .2s}.custom-pill b{color:var(--accent2);font-weight:700}.custom-pill:hover{border-color:var(--accent);color:var(--ink)}.stat.langs{display:flex;align-items:center;justify-content:space-between;gap:10px}.stat.langs b{white-space:nowrap}.flags{display:grid;grid-template-columns:repeat(7,15px);gap:2px;flex:none}.flags a{display:block;line-height:0}.flags img{width:15px;height:11.25px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.12);opacity:.85;transition:transform .15s,opacity .15s}.flags a:hover img,.flags a:focus-visible img{opacity:1;transform:scale(1.35)}@media (max-width:860px){.stat.langs{flex-direction:column;align-items:flex-start}}
+.stat span{color:var(--dim);font-size:13px}.custom-pill{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--tile);background:rgba(245,166,35,.08);color:var(--dim);font-size:14px;text-decoration:none;transition:border-color .2s,color .2s}.custom-pill b{color:var(--accent2);font-weight:700}.custom-pill:hover{border-color:var(--accent);color:var(--ink)}.stat.langs{display:flex;align-items:center;justify-content:space-between;gap:10px}.stat.langs b{white-space:nowrap}.flags{display:grid;grid-template-columns:repeat(7,15px);gap:2px;flex:none}.flags a{display:block;line-height:0;animation:flagdrift var(--fd) ease-in-out var(--fl) infinite alternate}@keyframes flagdrift{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(var(--fx),var(--fy)) rotate(var(--fr))}100%{transform:translate(calc(var(--fy) * -1),var(--fx)) rotate(calc(var(--fr) * -.6))}}.flags img{width:15px;height:11.25px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.12);opacity:.85;transition:transform .15s,opacity .15s}.flags a:hover img,.flags a:focus-visible img{opacity:1;transform:scale(1.35)}@media (max-width:860px){.stat.langs{flex-direction:column;align-items:flex-start}}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
 .filters button{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:14px;line-height:1;color:var(--dim);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:9px 14px;cursor:pointer;transition:all .15s}
 .filters button:hover{color:var(--ink);border-color:var(--tile)}
@@ -548,9 +548,16 @@ def page(apps: list, lang: str, texts: dict, standalone: bool) -> str:
     upto = f'<small>{html.escape(T["upto"])}</small>' if T["upto"].strip() else ""
     stats = [(str(len(apps)), "apps"), (str(len(used)), "platforms_n"), (upto + "28", "languages"), ("0", "ads")]
     # the languages tile carries a checkerboard of the 28 flags, each opening the page in that language
-    flags = "".join(f'<a href="{url(l)}" title="{html.escape(LANGS[l][0])}" hreflang="{LANGS[l][1]}">'
+    # each flag drifts a little on its own (Romain, 03/12/2026): duration, delay and amplitude fixed per flag
+    def drift(i):
+        r = lambda k, n: int(hashlib.md5(f"{i}{k}".encode()).hexdigest()[:6], 16) % n
+        sign = lambda k: 1 if r(k, 2) else -1
+        return (f'style="--fd:{3.5 + r("d", 30) / 10:.1f}s;--fl:-{r("l", 50) / 10:.1f}s;'
+                f'--fx:{sign("sx") * (.4 + r("x", 5) / 10):.1f}px;--fy:{sign("sy") * (.4 + r("y", 5) / 10):.1f}px;'
+                f'--fr:{sign("sr") * (1 + r("r", 3))}deg"')
+    flags = "".join(f'<a href="{url(l)}" title="{html.escape(LANGS[l][0])}" hreflang="{LANGS[l][1]}" {drift(i)}>'
                     f'<img src="{html.escape(asset("icons/flags/" + FLAG[l] + ".svg", standalone))}" alt="{html.escape(LANGS[l][0])}"></a>'
-                    for l in LANGS)
+                    for i, l in enumerate(LANGS))
     stats_html = "".join(f'<div class="stat{" langs" if k == "languages" else ""}"><div><b>{v}</b><span>{html.escape(T[k])}</span></div>'
                          + (f'<div class="flags">{flags}</div>' if k == "languages" else "") + '</div>' for v, k in stats)
     gecko = asset("icons/gecko.png", standalone)
