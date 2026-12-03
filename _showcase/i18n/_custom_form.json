@@ -1,0 +1,285 @@
+{
+ "_readme": "Custom app request form texts, copied from 41-atria-tools/custom-requests/texts.py (FORM).",
+ "form": {
+  "en": {
+   "name": "Name (optional)",
+   "email": "Your e-mail",
+   "project": "Describe your project: what the app should do, on which devices (Android, iPhone, Mac, PC), and when you need it.",
+   "send": "Send",
+   "sent": "Almost done: we have sent you an e-mail. Click the link in it to confirm your request.",
+   "error": "Sending failed. Please check your e-mail address and try again later.",
+   "note": "Your address is used only to reply to you.",
+   "close": "Close"
+  },
+  "fr": {
+   "name": "Nom (facultatif)",
+   "email": "Votre adresse e-mail",
+   "project": "Décrivez votre projet : ce que l’appli doit faire, sur quels appareils (Android, iPhone, Mac, PC) et pour quand.",
+   "send": "Envoyer",
+   "sent": "Presque fini : nous vous avons envoyé un e-mail. Cliquez sur le lien qu’il contient pour confirmer votre demande.",
+   "error": "L’envoi a échoué. Vérifiez votre adresse e-mail et réessayez plus tard.",
+   "note": "Votre adresse sert uniquement à vous répondre.",
+   "close": "Fermer"
+  },
+  "de": {
+   "name": "Name (optional)",
+   "email": "Ihre E-Mail-Adresse",
+   "project": "Beschreiben Sie Ihr Projekt: was die App tun soll, auf welchen Geräten (Android, iPhone, Mac, PC) und bis wann.",
+   "send": "Senden",
+   "sent": "Fast geschafft: Wir haben Ihnen eine E-Mail geschickt. Klicken Sie auf den Link darin, um Ihre Anfrage zu bestätigen.",
+   "error": "Senden fehlgeschlagen. Bitte prüfen Sie Ihre E-Mail-Adresse und versuchen Sie es später erneut.",
+   "note": "Ihre Adresse wird nur verwendet, um Ihnen zu antworten.",
+   "close": "Schließen"
+  },
+  "es": {
+   "name": "Nombre (opcional)",
+   "email": "Su correo electrónico",
+   "project": "Describa su proyecto: qué debe hacer la app, en qué dispositivos (Android, iPhone, Mac, PC) y para cuándo.",
+   "send": "Enviar",
+   "sent": "Casi listo: le hemos enviado un correo. Haga clic en el enlace para confirmar su solicitud.",
+   "error": "El envío ha fallado. Compruebe su dirección de correo e inténtelo más tarde.",
+   "note": "Su dirección solo se usa para responderle.",
+   "close": "Cerrar"
+  },
+  "it": {
+   "name": "Nome (facoltativo)",
+   "email": "La sua e-mail",
+   "project": "Descriva il suo progetto: cosa deve fare l'app, su quali dispositivi (Android, iPhone, Mac, PC) e per quando.",
+   "send": "Invia",
+   "sent": "Quasi fatto: le abbiamo inviato un'e-mail. Clicchi sul link per confermare la richiesta.",
+   "error": "Invio non riuscito. Controlli l'indirizzo e-mail e riprovi più tardi.",
+   "note": "Il suo indirizzo serve solo per risponderle.",
+   "close": "Chiudi"
+  },
+  "pt": {
+   "name": "Nome (opcional)",
+   "email": "O seu e-mail",
+   "project": "Descreva o seu projeto: o que a aplicação deve fazer, em que dispositivos (Android, iPhone, Mac, PC) e para quando.",
+   "send": "Enviar",
+   "sent": "Quase concluído: enviámos-lhe um e-mail. Clique na ligação para confirmar o seu pedido.",
+   "error": "O envio falhou. Verifique o seu e-mail e tente mais tarde.",
+   "note": "O seu endereço serve apenas para lhe responder.",
+   "close": "Fechar"
+  },
+  "pt-br": {
+   "name": "Nome (opcional)",
+   "email": "Seu e-mail",
+   "project": "Descreva seu projeto: o que o app deve fazer, em quais aparelhos (Android, iPhone, Mac, PC) e para quando.",
+   "send": "Enviar",
+   "sent": "Quase lá: enviamos um e-mail para você. Clique no link para confirmar seu pedido.",
+   "error": "O envio falhou. Verifique seu e-mail e tente mais tarde.",
+   "note": "Seu endereço serve apenas para responder a você.",
+   "close": "Fechar"
+  },
+  "nl": {
+   "name": "Naam (optioneel)",
+   "email": "Uw e-mailadres",
+   "project": "Beschrijf uw project: wat de app moet doen, op welke apparaten (Android, iPhone, Mac, pc) en wanneer.",
+   "send": "Verzenden",
+   "sent": "Bijna klaar: we hebben u een e-mail gestuurd. Klik op de link om uw aanvraag te bevestigen.",
+   "error": "Verzenden mislukt. Controleer uw e-mailadres en probeer het later opnieuw.",
+   "note": "Uw adres wordt alleen gebruikt om u te antwoorden.",
+   "close": "Sluiten"
+  },
+  "sv": {
+   "name": "Namn (valfritt)",
+   "email": "Er e-postadress",
+   "project": "Beskriv ert projekt: vad appen ska göra, på vilka enheter (Android, iPhone, Mac, PC) och när.",
+   "send": "Skicka",
+   "sent": "Nästan klart: vi har skickat ett e-postmeddelande. Klicka på länken för att bekräfta er förfrågan.",
+   "error": "Det gick inte att skicka. Kontrollera e-postadressen och försök igen senare.",
+   "note": "Er adress används bara för att svara er.",
+   "close": "Stäng"
+  },
+  "nb": {
+   "name": "Navn (valgfritt)",
+   "email": "Deres e-postadresse",
+   "project": "Beskriv prosjektet Deres: hva appen skal gjøre, på hvilke enheter (Android, iPhone, Mac, PC) og når.",
+   "send": "Send",
+   "sent": "Nesten ferdig: vi har sendt Dem en e-post. Klikk på lenken for å bekrefte forespørselen.",
+   "error": "Sendingen mislyktes. Sjekk e-postadressen og prøv igjen senere.",
+   "note": "Adressen brukes bare til å svare Dem.",
+   "close": "Lukk"
+  },
+  "fi": {
+   "name": "Nimi (valinnainen)",
+   "email": "Sähköpostiosoitteenne",
+   "project": "Kuvailkaa projektinne: mitä sovelluksen pitää tehdä, millä laitteilla (Android, iPhone, Mac, PC) ja milloin.",
+   "send": "Lähetä",
+   "sent": "Melkein valmista: lähetimme teille sähköpostin. Vahvistakaa pyyntö sen linkistä.",
+   "error": "Lähetys epäonnistui. Tarkistakaa sähköpostiosoite ja yrittäkää myöhemmin uudelleen.",
+   "note": "Osoitettanne käytetään vain vastaamiseen.",
+   "close": "Sulje"
+  },
+  "pl": {
+   "name": "Imię (opcjonalnie)",
+   "email": "Państwa e-mail",
+   "project": "Prosimy opisać projekt: co ma robić aplikacja, na jakich urządzeniach (Android, iPhone, Mac, PC) i na kiedy.",
+   "send": "Wyślij",
+   "sent": "Prawie gotowe: wysłaliśmy e-mail. Prosimy kliknąć link, aby potwierdzić zgłoszenie.",
+   "error": "Wysyłanie nie powiodło się. Prosimy sprawdzić adres e-mail i spróbować później.",
+   "note": "Adres służy wyłącznie do udzielenia odpowiedzi.",
+   "close": "Zamknij"
+  },
+  "ru": {
+   "name": "Имя (необязательно)",
+   "email": "Ваш e-mail",
+   "project": "Опишите проект: что должно делать приложение, на каких устройствах (Android, iPhone, Mac, ПК) и к какому сроку.",
+   "send": "Отправить",
+   "sent": "Почти готово: мы отправили вам письмо. Перейдите по ссылке в нём, чтобы подтвердить запрос.",
+   "error": "Не удалось отправить. Проверьте адрес и попробуйте позже.",
+   "note": "Ваш адрес используется только для ответа вам.",
+   "close": "Закрыть"
+  },
+  "uk": {
+   "name": "Ім’я (необов’язково)",
+   "email": "Ваш e-mail",
+   "project": "Опишіть проєкт: що має робити застосунок, на яких пристроях (Android, iPhone, Mac, ПК) і до якого терміну.",
+   "send": "Надіслати",
+   "sent": "Майже готово: ми надіслали вам листа. Перейдіть за посиланням, щоб підтвердити запит.",
+   "error": "Не вдалося надіслати. Перевірте адресу й спробуйте пізніше.",
+   "note": "Ваша адреса використовується лише для відповіді вам.",
+   "close": "Закрити"
+  },
+  "el": {
+   "name": "Όνομα (προαιρετικό)",
+   "email": "Το e-mail σας",
+   "project": "Περιγράψτε το έργο σας: τι πρέπει να κάνει η εφαρμογή, σε ποιες συσκευές (Android, iPhone, Mac, PC) και πότε.",
+   "send": "Αποστολή",
+   "sent": "Σχεδόν έτοιμο: σας στείλαμε ένα e-mail. Πατήστε τον σύνδεσμο για να επιβεβαιώσετε το αίτημα.",
+   "error": "Η αποστολή απέτυχε. Ελέγξτε τη διεύθυνση και δοκιμάστε αργότερα.",
+   "note": "Η διεύθυνσή σας χρησιμοποιείται μόνο για να σας απαντήσουμε.",
+   "close": "Κλείσιμο"
+  },
+  "tr": {
+   "name": "Ad (isteğe bağlı)",
+   "email": "E-posta adresiniz",
+   "project": "Projenizi anlatın: uygulama ne yapmalı, hangi cihazlarda (Android, iPhone, Mac, PC) ve ne zamana kadar.",
+   "send": "Gönder",
+   "sent": "Neredeyse bitti: size bir e-posta gönderdik. Talebinizi onaylamak için içindeki bağlantıya tıklayın.",
+   "error": "Gönderilemedi. E-posta adresinizi kontrol edip daha sonra tekrar deneyin.",
+   "note": "Adresiniz yalnızca size yanıt vermek için kullanılır.",
+   "close": "Kapat"
+  },
+  "ar": {
+   "name": "الاسم (اختياري)",
+   "email": "بريدكم الإلكتروني",
+   "project": "صِفوا مشروعكم: ما الذي يجب أن يفعله التطبيق، وعلى أي أجهزة (Android، iPhone، Mac، PC)، ومتى.",
+   "send": "إرسال",
+   "sent": "اقتربنا: أرسلنا إليكم رسالة. انقروا على الرابط فيها لتأكيد طلبكم.",
+   "error": "تعذّر الإرسال. تحققوا من البريد الإلكتروني وحاولوا لاحقًا.",
+   "note": "يُستخدم عنوانكم للرد عليكم فقط.",
+   "close": "إغلاق"
+  },
+  "fa": {
+   "name": "نام (اختیاری)",
+   "email": "ایمیل شما",
+   "project": "پروژه‌تان را شرح دهید: اپ چه کاری باید انجام دهد، روی چه دستگاه‌هایی (Android، iPhone، Mac، PC) و تا چه زمانی.",
+   "send": "ارسال",
+   "sent": "تقریباً تمام شد: یک ایمیل برایتان فرستادیم. برای تأیید درخواست روی پیوند آن بزنید.",
+   "error": "ارسال ناموفق بود. ایمیل را بررسی کنید و بعداً دوباره امتحان کنید.",
+   "note": "نشانی شما فقط برای پاسخ دادن به شما استفاده می‌شود.",
+   "close": "بستن"
+  },
+  "he": {
+   "name": "שם (רשות)",
+   "email": "הדוא״ל שלכם",
+   "project": "תארו את הפרויקט: מה האפליקציה צריכה לעשות, באילו מכשירים (Android, iPhone, Mac, PC) ועד מתי.",
+   "send": "שליחה",
+   "sent": "כמעט סיימנו: שלחנו לכם דוא״ל. לחצו על הקישור כדי לאשר את הבקשה.",
+   "error": "השליחה נכשלה. בדקו את כתובת הדוא״ל ונסו שוב מאוחר יותר.",
+   "note": "הכתובת שלכם משמשת רק כדי להשיב לכם.",
+   "close": "סגירה"
+  },
+  "ur": {
+   "name": "نام (اختیاری)",
+   "email": "آپ کا ای میل",
+   "project": "اپنے منصوبے کی وضاحت کیجیے: ایپ کیا کرے، کن آلات پر (Android، iPhone، Mac، PC) اور کب تک۔",
+   "send": "بھیجیں",
+   "sent": "تقریباً مکمل: ہم نے آپ کو ای میل بھیجی ہے۔ درخواست کی تصدیق کے لیے اس میں دیے گئے لنک پر کلک کیجیے۔",
+   "error": "بھیجنا ناکام رہا۔ ای میل پتہ چیک کر کے بعد میں دوبارہ کوشش کیجیے۔",
+   "note": "آپ کا پتہ صرف آپ کو جواب دینے کے لیے استعمال ہوتا ہے۔",
+   "close": "بند کریں"
+  },
+  "hi": {
+   "name": "नाम (वैकल्पिक)",
+   "email": "आपका ई-मेल",
+   "project": "अपने प्रोजेक्ट का वर्णन करें: ऐप क्या करे, किन डिवाइस पर (Android, iPhone, Mac, PC) और कब तक।",
+   "send": "भेजें",
+   "sent": "लगभग हो गया: हमने आपको एक ई-मेल भेजा है। अनुरोध की पुष्टि के लिए उसमें दिए लिंक पर क्लिक करें।",
+   "error": "भेजना विफल रहा। अपना ई-मेल पता जाँचें और बाद में फिर कोशिश करें।",
+   "note": "आपका पता केवल आपको उत्तर देने के लिए उपयोग होता है।",
+   "close": "बंद करें"
+  },
+  "bn": {
+   "name": "নাম (ঐচ্ছিক)",
+   "email": "আপনার ই-মেইল",
+   "project": "আপনার প্রকল্প বর্ণনা করুন: অ্যাপটি কী করবে, কোন ডিভাইসে (Android, iPhone, Mac, PC) এবং কবে নাগাদ।",
+   "send": "পাঠান",
+   "sent": "প্রায় শেষ: আমরা আপনাকে একটি ই-মেইল পাঠিয়েছি। অনুরোধ নিশ্চিত করতে এর লিংকে ক্লিক করুন।",
+   "error": "পাঠানো যায়নি। ই-মেইল ঠিকানা যাচাই করে পরে আবার চেষ্টা করুন।",
+   "note": "আপনার ঠিকানা শুধু আপনাকে উত্তর দিতে ব্যবহার হয়।",
+   "close": "বন্ধ করুন"
+  },
+  "th": {
+   "name": "ชื่อ (ไม่บังคับ)",
+   "email": "อีเมลของคุณ",
+   "project": "อธิบายโครงการของคุณ: แอปต้องทำอะไร บนอุปกรณ์ใด (Android, iPhone, Mac, PC) และต้องการเมื่อใด",
+   "send": "ส่ง",
+   "sent": "ใกล้เสร็จแล้ว: เราได้ส่งอีเมลถึงคุณ กรุณาคลิกลิงก์ในอีเมลเพื่อยืนยันคำขอ",
+   "error": "ส่งไม่สำเร็จ กรุณาตรวจสอบอีเมลแล้วลองใหม่ภายหลัง",
+   "note": "อีเมลของคุณใช้เพื่อตอบกลับคุณเท่านั้น",
+   "close": "ปิด"
+  },
+  "vi": {
+   "name": "Tên (không bắt buộc)",
+   "email": "E-mail của quý khách",
+   "project": "Hãy mô tả dự án: ứng dụng cần làm gì, trên thiết bị nào (Android, iPhone, Mac, PC) và khi nào cần.",
+   "send": "Gửi",
+   "sent": "Sắp xong: chúng tôi đã gửi cho quý khách một e-mail. Hãy nhấn vào liên kết để xác nhận yêu cầu.",
+   "error": "Gửi không thành công. Vui lòng kiểm tra e-mail và thử lại sau.",
+   "note": "Địa chỉ của quý khách chỉ dùng để trả lời.",
+   "close": "Đóng"
+  },
+  "id": {
+   "name": "Nama (opsional)",
+   "email": "E-mail Anda",
+   "project": "Jelaskan proyek Anda: apa yang harus dilakukan aplikasi, di perangkat apa (Android, iPhone, Mac, PC), dan kapan dibutuhkan.",
+   "send": "Kirim",
+   "sent": "Hampir selesai: kami telah mengirim e-mail. Klik tautan di dalamnya untuk mengonfirmasi permintaan Anda.",
+   "error": "Pengiriman gagal. Periksa alamat e-mail Anda dan coba lagi nanti.",
+   "note": "Alamat Anda hanya digunakan untuk membalas Anda.",
+   "close": "Tutup"
+  },
+  "ja": {
+   "name": "お名前（任意）",
+   "email": "メールアドレス",
+   "project": "プロジェクトの内容：アプリに必要な機能、対象デバイス（Android、iPhone、Mac、PC）、ご希望の時期をお書きください。",
+   "send": "送信",
+   "sent": "もう少しです。確認メールをお送りしました。メール内のリンクをクリックしてご依頼を確定してください。",
+   "error": "送信できませんでした。メールアドレスをご確認のうえ、後ほどもう一度お試しください。",
+   "note": "メールアドレスは返信のためにのみ使用します。",
+   "close": "閉じる"
+  },
+  "ko": {
+   "name": "이름 (선택)",
+   "email": "이메일 주소",
+   "project": "프로젝트를 설명해 주세요: 앱이 해야 할 일, 대상 기기(Android, iPhone, Mac, PC), 희망 시기.",
+   "send": "보내기",
+   "sent": "거의 끝났습니다. 이메일을 보내 드렸습니다. 메일의 링크를 눌러 요청을 확인해 주세요.",
+   "error": "전송에 실패했습니다. 이메일 주소를 확인하고 나중에 다시 시도해 주세요.",
+   "note": "주소는 답변을 드리는 데에만 사용됩니다.",
+   "close": "닫기"
+  },
+  "zh": {
+   "name": "姓名（选填）",
+   "email": "您的电子邮箱",
+   "project": "请描述您的项目：应用需要做什么、在哪些设备上（Android、iPhone、Mac、PC）以及何时需要。",
+   "send": "发送",
+   "sent": "即将完成：我们已向您发送一封邮件。请点击邮件中的链接确认您的请求。",
+   "error": "发送失败。请检查邮箱地址后稍后重试。",
+   "note": "您的邮箱仅用于回复您。",
+   "close": "关闭"
+  }
+ }
+}

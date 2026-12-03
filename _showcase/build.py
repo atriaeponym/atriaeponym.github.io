@@ -152,7 +152,7 @@ h1{font-weight:800;font-size:clamp(38px,7vw,64px);line-height:1;margin:0 0 16px;
 .stat:after{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(245,166,35,.7),transparent)}
 .stat b{display:block;font-weight:800;font-size:28px;line-height:1.1;letter-spacing:-.01em;color:var(--accent2)}
 .stat b small{font-size:15px;font-weight:600;color:var(--dim)}
-.stat span{color:var(--dim);font-size:13px}.custom-pill{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--tile);background:rgba(245,166,35,.08);color:var(--dim);font-size:14px;text-decoration:none;transition:border-color .2s,color .2s}.custom-pill b{color:var(--accent2);font-weight:700}.custom-pill:hover{border-color:var(--accent);color:var(--ink)}.stat.langs{display:flex;align-items:center;justify-content:space-between;gap:10px}.stat.langs b{white-space:nowrap}.flags{display:grid;grid-template-columns:repeat(7,15px);gap:2px;flex:none}.flags a{display:block;line-height:0;animation:flagdrift var(--fd) ease-in-out var(--fl) infinite alternate}.flags a.gust img{animation:flutter .9s ease-in-out var(--gd) both}@keyframes flutter{0%{transform:none}15%{transform:rotate(calc(var(--fr) * 4)) skewX(9deg) scaleY(.8) translateY(1px)}35%{transform:rotate(calc(var(--fr) * -3.5)) skewX(-8deg) scaleY(1.08) translateY(-2px)}55%{transform:rotate(calc(var(--fr) * 1.6)) skewX(3deg) scaleY(.94)}75%{transform:rotate(calc(var(--fr) * -.8)) skewX(-1deg)}100%{transform:none}}@keyframes flagdrift{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(var(--fx),var(--fy)) rotate(var(--fr))}100%{transform:translate(calc(var(--fy) * -1),var(--fx)) rotate(calc(var(--fr) * -.6))}}.flags img{width:15px;height:11.25px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.12);opacity:.85;transition:transform .15s,opacity .15s}.flags a:hover img,.flags a:focus-visible img{opacity:1;transform:scale(1.35)}@media (max-width:860px){.stat.langs{flex-direction:column;align-items:flex-start}}
+.stat span{color:var(--dim);font-size:13px}.custom-pill{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--tile);background:rgba(245,166,35,.08);color:var(--dim);font-size:14px;text-decoration:none;transition:border-color .2s,color .2s}.custom-pill{font:inherit;cursor:pointer}.custom-pill b{color:var(--accent2);font-weight:700}.custom-dlg{width:min(520px,calc(100vw - 32px));border:1px solid var(--tile);border-radius:20px;background:#111823;color:var(--ink);padding:22px}.custom-dlg::backdrop{background:rgba(3,6,10,.7);backdrop-filter:blur(3px)}.custom-dlg form{display:grid;gap:12px;position:relative}.custom-dlg label{display:grid;gap:5px;font-size:13px;color:var(--dim)}.custom-dlg input,.custom-dlg textarea{font:inherit;font-size:15px;color:var(--ink);background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:10px;padding:10px 12px}.custom-dlg textarea{resize:vertical}.custom-dlg .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.custom-dlg .x{position:absolute;top:-10px;inset-inline-end:-8px;background:none;border:0;color:var(--dim);font-size:24px;cursor:pointer}.custom-dlg .note{margin:0;font-size:12px;color:var(--dim)}.custom-send{justify-self:start;font:inherit;font-weight:700;cursor:pointer;padding:10px 20px;border:0;border-radius:999px;background:var(--accent);color:#1A1205}.custom-send[disabled]{opacity:.5}.custom-dlg .msg{margin:0;font-size:14px}.custom-dlg .ok{color:var(--ok)}.custom-dlg .ko{color:#FF8A80}.custom-pill:hover{border-color:var(--accent);color:var(--ink)}.stat.langs{display:flex;align-items:center;justify-content:space-between;gap:10px}.stat.langs b{white-space:nowrap}.flags{display:grid;grid-template-columns:repeat(7,15px);gap:2px;flex:none}.flags a{display:block;line-height:0;animation:flagdrift var(--fd) ease-in-out var(--fl) infinite alternate}.flags a.gust img{animation:flutter .9s ease-in-out var(--gd) both}@keyframes flutter{0%{transform:none}15%{transform:rotate(calc(var(--fr) * 4)) skewX(9deg) scaleY(.8) translateY(1px)}35%{transform:rotate(calc(var(--fr) * -3.5)) skewX(-8deg) scaleY(1.08) translateY(-2px)}55%{transform:rotate(calc(var(--fr) * 1.6)) skewX(3deg) scaleY(.94)}75%{transform:rotate(calc(var(--fr) * -.8)) skewX(-1deg)}100%{transform:none}}@keyframes flagdrift{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(var(--fx),var(--fy)) rotate(var(--fr))}100%{transform:translate(calc(var(--fy) * -1),var(--fx)) rotate(calc(var(--fr) * -.6))}}.flags img{width:15px;height:11.25px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.12);opacity:.85;transition:transform .15s,opacity .15s}.flags a:hover img,.flags a:focus-visible img{opacity:1;transform:scale(1.35)}@media (max-width:860px){.stat.langs{flex-direction:column;align-items:flex-start}}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
 .filters button{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:14px;line-height:1;color:var(--dim);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:9px 14px;cursor:pointer;transition:all .15s}
 .filters button:hover{color:var(--ink);border-color:var(--tile)}
@@ -236,6 +236,22 @@ SCRIPT = """<script>
   document.querySelectorAll('.lang a').forEach(function(a){ a.onclick = function(){
     try { localStorage.setItem('lang', a.dataset.lang); } catch (e) {}
   }; });
+  // Custom app request form: opened from the pill, sent to the live server, which mails a confirmation link.
+  var dlg = document.getElementById('custom-dlg'), cf = document.getElementById('custom-form'), opened = 0;
+  if (dlg && cf && dlg.showModal) {
+    document.getElementById('custom-open').onclick = function(){ opened = Date.now(); dlg.showModal(); };
+    document.getElementById('custom-close').onclick = function(){ dlg.close(); };
+    cf.onsubmit = function(ev){
+      ev.preventDefault();
+      var b = cf.querySelector('.custom-send'), ok = cf.querySelector('.ok'), ko = cf.querySelector('.ko');
+      b.disabled = true; ok.hidden = ko.hidden = true;
+      fetch('https://live.atriaeponym.com/req/new', {method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({lang: cf.dataset.lang, name: cf.elements['name'].value, email: cf.elements['email'].value, project: cf.elements['project'].value,
+                              website: cf.elements['website'].value, ms: Date.now() - opened})})
+        .then(function(r){ if (!r.ok) throw r; ok.hidden = false; cf.querySelectorAll('input,textarea').forEach(function(x){ x.disabled = true; }); })
+        .catch(function(){ ko.hidden = false; b.disabled = false; });
+    };
+  }
   // A breeze over the flag board: every 3 to 9 s a gust crosses it from a random side, each flag shivers in turn.
   var fl = Array.prototype.slice.call(document.querySelectorAll('.flags a'));
   if (fl.length && !still) {
@@ -550,6 +566,24 @@ def counter(T: dict, standalone: bool) -> str:
 
 
 
+
+CUSTOM_FORM = json.loads((Path(__file__).resolve().parent / "i18n" / "_custom_form.json").read_text(encoding="utf-8"))["form"]
+
+
+def custom_dialog(lang: str) -> str:
+    """Custom app request form (Romain, 03/12/2026): sent to the verified-e-mail service on the live server
+    (41-atria-tools/custom-requests); only requests confirmed from the visitor's mailbox reach Atria.Eponym."""
+    F = CUSTOM_FORM[lang]
+    e = html.escape
+    return (f'<dialog id="custom-dlg" class="custom-dlg"><form id="custom-form" data-lang="{lang}">'
+            f'<button type="button" class="x" id="custom-close" aria-label="{e(F["close"])}">&#215;</button>'
+            f'<label>{e(F["name"])}<input name="name" maxlength="120" autocomplete="name"></label>'
+            f'<label>{e(F["email"])}<input name="email" type="email" required maxlength="254" autocomplete="email"></label>'
+            f'<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>'
+            f'<textarea name="project" required minlength="20" maxlength="4000" rows="6" placeholder="{e(F["project"])}" aria-label="{e(F["project"])}"></textarea>'
+            f'<p class="note">{e(F["note"])}</p><button type="submit" class="custom-send">{e(F["send"])}</button>'
+            f'<p class="msg ok" hidden>{e(F["sent"])}</p><p class="msg ko" hidden>{e(F["error"])}</p></form></dialog>')
+
 def page(apps: list, lang: str, texts: dict, standalone: bool) -> str:
     T = texts[lang]
     native, tag, rtl = LANGS[lang]
@@ -638,7 +672,7 @@ def page(apps: list, lang: str, texts: dict, standalone: bool) -> str:
 
 <div><p class="kicker">{html.escape(T["kicker"])}</p>
 <h1>Atria.Eponym</h1>
-<p class="lead">{html.escape(T["lead"])}</p><a class="custom-pill" href="mailto:atria.eponym@gmail.com?subject={quote(T["custom_subject"])}&amp;body={quote(T["custom_body"])}"><b>{html.escape(T["custom_title"])}</b> {html.escape(T["custom_btn"])} <span aria-hidden="true">&#8594;</span></a></div>
+<p class="lead">{html.escape(T["lead"])}</p><button type="button" class="custom-pill" id="custom-open"><b>{html.escape(T["custom_title"])}</b> {html.escape(T["custom_btn"])} <span aria-hidden="true">&#8594;</span></button>{custom_dialog(lang)}</div>
 <div class="cloud">{cloud}</div>
 </div>
 <div class="stats">{stats_html}</div>
