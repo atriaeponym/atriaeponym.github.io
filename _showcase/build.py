@@ -125,8 +125,8 @@ svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke
 .orbit{position:absolute;right:-60px;top:-70px;width:520px;height:520px;pointer-events:none;overflow:visible}
 [dir="rtl"] .orbit{right:auto;left:-60px;transform:scaleX(-1)}
 .orbit path{fill:none;stroke:url(#og);stroke-width:1;opacity:.55}
-.orbit circle{fill:var(--accent2)}
-.orbit .glow{filter:drop-shadow(0 0 6px #F5A623) drop-shadow(0 0 14px rgba(245,166,35,.7))}
+
+.orbit .glow{filter:drop-shadow(0 0 4px #CFEFFF) drop-shadow(0 0 12px rgba(120,200,255,.8))}
 .sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
 .sky i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;box-shadow:0 0 6px #fff;animation:twinkle 4s ease-in-out infinite}
 @keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.95}}
@@ -527,6 +527,39 @@ def counter(T: dict, standalone: bool) -> str:
             "p.querySelector('b').textContent=d.count;p.hidden=false}).catch(function(){})</script>")
 
 
+
+def _orbit_svg() -> str:
+    """Two gold orbits on a steeply tilted plane, each run by a comet (Romain, 03/12/2026): a white-blue head
+    with an icy glow and a long tail of fading particles, the tail lagging behind the head on the path."""
+    paths = {"o1": (275, 82, 84.0, 3.6), "o2": (210, 56, 36.0, 17.6)}  # rx, ry, seconds per turn, phase
+    out = ['<svg class="orbit" viewBox="0 0 520 520" aria-hidden="true"><defs>'
+           '<linearGradient id="og" x1="0" x2="1"><stop offset="0" stop-color="#F5A623" stop-opacity="0"/>'
+           '<stop offset=".5" stop-color="#F5A623" stop-opacity=".8"/><stop offset="1" stop-color="#F5A623" stop-opacity="0"/></linearGradient>'
+           '<radialGradient id="ch"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#DDF3FF"/>'
+           '<stop offset="1" stop-color="#7FD4FF" stop-opacity="0"/></radialGradient></defs>'
+           '<g transform="rotate(-30 260 260)">']
+    for pid, (rx, ry, *_rest) in paths.items():
+        out.append(f'<path id="{pid}" d="M{260 - rx},260 a{rx},{ry} 0 1,1 {2 * rx},0 a{rx},{ry} 0 1,1 {-2 * rx},0"/>')
+    out.append('<g class="moving">')
+    for pid, (rx, ry, dur, phase) in paths.items():
+        big = 1 if pid == "o1" else .8
+        n = 26
+        for k in range(n, 0, -1):  # tail first, head drawn last (on top)
+            f = k / n
+            lag = phase + f * dur * .055  # tail spans about 5.5 % of the orbit
+            r = big * (2.6 - 1.9 * f)
+            hue = 200 - 10 * f
+            op = (1 - f) ** 1.6 * .85
+            out.append(f'<circle r="{r:.2f}" fill="hsl({hue:.0f},100%,{88 - 18 * f:.0f}%)" opacity="{op:.3f}">'
+                       f'<animateMotion dur="{dur}s" begin="-{lag:.2f}s" repeatCount="indefinite"><mpath href="#{pid}"/></animateMotion></circle>')
+        out.append(f'<circle r="{9 * big:.1f}" fill="url(#ch)" opacity=".9"><animateMotion dur="{dur}s" begin="-{phase:.2f}s" repeatCount="indefinite"><mpath href="#{pid}"/></animateMotion></circle>'
+                   f'<circle r="{2.4 * big:.1f}" fill="#FFFFFF" class="glow"><animateMotion dur="{dur}s" begin="-{phase:.2f}s" repeatCount="indefinite"><mpath href="#{pid}"/></animateMotion></circle>')
+    out.append('</g></g></svg>')
+    return "".join(out)
+
+
+ORBIT_SVG = _orbit_svg()
+
 def page(apps: list, lang: str, texts: dict, standalone: bool) -> str:
     T = texts[lang]
     native, tag, rtl = LANGS[lang]
@@ -599,7 +632,7 @@ def page(apps: list, lang: str, texts: dict, standalone: bool) -> str:
 <div class="w">
 <div class="bar"><div class="brand"><img src="{gecko}" alt=""><span class="nm">Atria<span>.</span>Eponym</span></div><div class="langbox"><span class="langhint" id="langhint"></span><details class="lang"><summary aria-label="{html.escape(T["language"])}">{ICON["globe"]}{html.escape(native)}</summary><ul>{menu}</ul></details></div></div>
 <div class="hero">
-<svg class="orbit" viewBox="0 0 520 520" aria-hidden="true"><defs><linearGradient id="og" x1="0" x2="1"><stop offset="0" stop-color="#F5A623" stop-opacity="0"/><stop offset=".5" stop-color="#F5A623" stop-opacity=".8"/><stop offset="1" stop-color="#F5A623" stop-opacity="0"/></linearGradient></defs><g transform="rotate(-18 260 260)"><path id="o1" d="M-15,260 a275,138 0 1,1 550,0 a275,138 0 1,1 -550,0"/><path id="o2" d="M50,260 a210,96 0 1,1 420,0 a210,96 0 1,1 -420,0"/><g class="moving"><circle r="4" opacity="1" class="glow"><animateMotion dur="84s" begin="-3.60s" repeatCount="indefinite" rotate="auto"><mpath href="#o1"/></animateMotion></circle><circle r="3.2" opacity="0.55"><animateMotion dur="84s" begin="-2.88s" repeatCount="indefinite" rotate="auto"><mpath href="#o1"/></animateMotion></circle><circle r="2.6" opacity="0.32"><animateMotion dur="84s" begin="-2.16s" repeatCount="indefinite" rotate="auto"><mpath href="#o1"/></animateMotion></circle><circle r="2" opacity="0.18"><animateMotion dur="84s" begin="-1.44s" repeatCount="indefinite" rotate="auto"><mpath href="#o1"/></animateMotion></circle><circle r="1.6" opacity="0.09"><animateMotion dur="84s" begin="-0.72s" repeatCount="indefinite" rotate="auto"><mpath href="#o1"/></animateMotion></circle><circle r="3" opacity="1" class="glow"><animateMotion dur="36s" begin="-17.60s" repeatCount="indefinite" rotate="auto"><mpath href="#o2"/></animateMotion></circle><circle r="2.4" opacity="0.55"><animateMotion dur="36s" begin="-17.28s" repeatCount="indefinite" rotate="auto"><mpath href="#o2"/></animateMotion></circle><circle r="1.95" opacity="0.32"><animateMotion dur="36s" begin="-16.96s" repeatCount="indefinite" rotate="auto"><mpath href="#o2"/></animateMotion></circle><circle r="1.5" opacity="0.18"><animateMotion dur="36s" begin="-16.64s" repeatCount="indefinite" rotate="auto"><mpath href="#o2"/></animateMotion></circle><circle r="1.2" opacity="0.09"><animateMotion dur="36s" begin="-16.32s" repeatCount="indefinite" rotate="auto"><mpath href="#o2"/></animateMotion></circle></g></g></svg>
+{ORBIT_SVG}
 <div><p class="kicker">{html.escape(T["kicker"])}</p>
 <h1>Atria.Eponym</h1>
 <p class="lead">{html.escape(T["lead"])}</p></div>
