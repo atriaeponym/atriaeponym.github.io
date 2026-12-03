@@ -68,7 +68,7 @@ TEXT = {
         "publisher": "Atria.Eponym, développeur individuel établi en France",
         "title": "Applications pour Android, iPhone, Mac et PC", "developed_by": "Développé par", "language": "Langue",
         "visits": "visites", "visits_note": "comptage anonyme, sans cookie",
-        "custom_title": "Une application sur mesure ?", "custom_text": "Vous avez un besoin précis ? Décrivez votre projet : chaque demande est étudiée et reçoit une réponse personnalisée.", "custom_btn": "Demander une prestation", "custom_subject": "Demande d'application sur mesure", "custom_body": "Votre projet :\n\nAppareils visés (Android, iPhone, Mac, PC) :\n\nDélai souhaité :\n",
+        "custom_title": "Besoin d’une appli sur mesure ?", "custom_text": "Vous avez un besoin précis ? Décrivez votre projet : chaque demande est étudiée et reçoit une réponse personnalisée.", "custom_btn": "Demander une prestation", "custom_subject": "Demande d'application sur mesure", "custom_body": "Votre projet :\n\nAppareils visés (Android, iPhone, Mac, PC) :\n\nDélai souhaité :\n",
     },
     "en": {
         "kicker": "App publisher",
@@ -84,7 +84,7 @@ TEXT = {
         "publisher": "Atria.Eponym, individual developer based in France",
         "title": "Apps for Android, iPhone, Mac and PC", "developed_by": "Developed by", "language": "Language",
         "visits": "visits", "visits_note": "anonymous count, no cookies",
-        "custom_title": "A custom-made app?", "custom_text": "Have a specific need? Describe your project: every request is studied and receives a personal reply.", "custom_btn": "Request a custom app", "custom_subject": "Custom app request", "custom_body": "Your project:\n\nTarget devices (Android, iPhone, Mac, PC):\n\nDesired timeframe:\n",
+        "custom_title": "Need a custom-made app?", "custom_text": "Have a specific need? Describe your project: every request is studied and receives a personal reply.", "custom_btn": "Request a custom app", "custom_subject": "Custom app request", "custom_body": "Your project:\n\nTarget devices (Android, iPhone, Mac, PC):\n\nDesired timeframe:\n",
     },
 }
 
