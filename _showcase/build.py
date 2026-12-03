@@ -581,7 +581,7 @@ def custom_dialog(lang: str) -> str:
             f'<label>{e(F["email"])}<input name="email" type="email" required maxlength="254" autocomplete="email"></label>'
             f'<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>'
             f'<textarea name="project" required minlength="20" maxlength="4000" rows="6" placeholder="{e(F["project"])}" aria-label="{e(F["project"])}"></textarea>'
-            f'<p class="note">{e(F["note"])}</p><button type="submit" class="custom-send">{e(F["send"])}</button>'
+            f'<p class="note">{e(F["note"])} (Hetzner, Resend · EU)</p><button type="submit" class="custom-send">{e(F["send"])}</button>'
             f'<p class="msg ok" hidden>{e(F["sent"])}</p><p class="msg ko" hidden>{e(F["error"])}</p></form></dialog>')
 
 def page(apps: list, lang: str, texts: dict, standalone: bool) -> str:
