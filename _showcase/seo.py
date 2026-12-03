@@ -17,6 +17,29 @@ LEGAL = {"privacy", "terms", "delete", "join"}
 # Listed in the sitemap but never edited here
 FROZEN = set()
 
+# Bar at the top of every app page (Romain, 03/12/2026): back to the showcase in the page's language, and the
+# publisher's name as a reminder. Self-contained (inline style), added once, after <body>.
+HOME = {'en': 'Home', 'fr': 'Accueil', 'de': 'Startseite', 'es': 'Inicio', 'it': 'Home', 'pt': 'Início', 'pt-br': 'Início', 'nl': 'Home', 'sv': 'Startsida', 'nb': 'Hjem', 'fi': 'Etusivu', 'pl': 'Strona główna', 'ru': 'Главная', 'uk': 'Головна', 'el': 'Αρχική', 'tr': 'Ana sayfa', 'ar': 'الرئيسية', 'fa': 'خانه', 'he': 'דף הבית', 'ur': 'ہوم', 'hi': 'होम', 'bn': 'হোম', 'th': 'หน้าแรก', 'vi': 'Trang chủ', 'id': 'Beranda', 'ja': 'ホーム', 'ko': '홈', 'zh': '首页'}
+BAR = ('<nav class="ae-bar" style="display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;box-sizing:border-box;max-width:1100px;'
+       'margin:0 auto;padding:12px 16px;font:600 14px/1.2 system-ui,-apple-system,Segoe UI,Roboto,sans-serif">'
+       '<a href="{home}" style="display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;'
+       'background:rgba(245,166,35,.14);border:1px solid rgba(245,166,35,.45);color:#F5A623;text-decoration:none">'
+       '<span aria-hidden="true">&#8592;</span>{label}</a>'
+       '<a href="{home}" style="display:inline-flex;align-items:center;gap:7px;color:inherit;opacity:.75;text-decoration:none;'
+       'font-size:13px;letter-spacing:.02em"><img src="/icons/gecko.png" alt="" width="20" height="20" '
+       'style="border-radius:50%">Atria.Eponym</a></nav>')
+
+
+def home_bar(page, lang):
+    """The page with its home bar (unchanged if it already has one)."""
+    page = re.sub(r'<nav class="ae-bar".*?</nav>\n?', '', page, count=1, flags=re.S)
+    m = re.search(r"<body[^>]*>", page)
+    if not m:
+        return page
+    home = "/" if lang == "en" else f"/{lang}/"
+    bar = BAR.format(home=home, label=html.escape(HOME.get(lang, HOME["en"])))
+    return page[:m.end()] + "\n" + bar + page[m.end():]
+
 
 def os_name(p: dict) -> str:
     """Operating system of one live platform: the "mac" row means Windows on the Microsoft Store, macOS otherwise."""
@@ -102,6 +125,12 @@ def run(root, site, langs, apps, texts, category, name):
             add.append('<script type="application/ld+json">'
                        + app_data(by_id[folder], page_lang, texts, site, category, name) + "</script>")
         new_page = head + "\n".join(add) + ("\n" if add else "") + "</head>" + rest
+        m = re.search(r'<html[^>]*\blang="([^"]+)"', page)
+        bar_lang = {"pt-pt": "pt", "zh-hans": "zh", "pt-br": "pt-br"}.get((lang or (m.group(1) if m else "fr")).lower(),
+                                                                         (lang or (m.group(1) if m else "fr")).lower())
+        if bar_lang not in langs:
+            bar_lang = bar_lang.split("-")[0] if bar_lang.split("-")[0] in langs else "en"
+        new_page = home_bar(new_page, bar_lang)
         if new_page != page:
             f.write_text(new_page, encoding="utf-8")
             changed += 1
