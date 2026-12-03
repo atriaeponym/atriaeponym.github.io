@@ -152,7 +152,7 @@ h1{font-weight:800;font-size:clamp(38px,7vw,64px);line-height:1;margin:0 0 16px;
 .stat:after{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(245,166,35,.7),transparent)}
 .stat b{display:block;font-weight:800;font-size:28px;line-height:1.1;letter-spacing:-.01em;color:var(--accent2)}
 .stat b small{font-size:15px;font-weight:600;color:var(--dim)}
-.stat span{color:var(--dim);font-size:13px}.custom-pill{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--tile);background:rgba(245,166,35,.08);color:var(--dim);font-size:14px;text-decoration:none;transition:border-color .2s,color .2s}.custom-pill b{color:var(--accent2);font-weight:700}.custom-pill:hover{border-color:var(--accent);color:var(--ink)}.stat.langs{display:flex;align-items:center;justify-content:space-between;gap:10px}.stat.langs b{white-space:nowrap}.flags{display:grid;grid-template-columns:repeat(7,15px);gap:2px;flex:none}.flags a{display:block;line-height:0;animation:flagdrift var(--fd) ease-in-out var(--fl) infinite alternate}@keyframes flagdrift{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(var(--fx),var(--fy)) rotate(var(--fr))}100%{transform:translate(calc(var(--fy) * -1),var(--fx)) rotate(calc(var(--fr) * -.6))}}.flags img{width:15px;height:11.25px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.12);opacity:.85;transition:transform .15s,opacity .15s}.flags a:hover img,.flags a:focus-visible img{opacity:1;transform:scale(1.35)}@media (max-width:860px){.stat.langs{flex-direction:column;align-items:flex-start}}
+.stat span{color:var(--dim);font-size:13px}.custom-pill{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--tile);background:rgba(245,166,35,.08);color:var(--dim);font-size:14px;text-decoration:none;transition:border-color .2s,color .2s}.custom-pill b{color:var(--accent2);font-weight:700}.custom-pill:hover{border-color:var(--accent);color:var(--ink)}.stat.langs{display:flex;align-items:center;justify-content:space-between;gap:10px}.stat.langs b{white-space:nowrap}.flags{display:grid;grid-template-columns:repeat(7,15px);gap:2px;flex:none}.flags a{display:block;line-height:0;animation:flagdrift var(--fd) ease-in-out var(--fl) infinite alternate}.flags a.gust img{animation:flutter .9s ease-in-out var(--gd) both}@keyframes flutter{0%{transform:none}15%{transform:rotate(calc(var(--fr) * 4)) skewX(9deg) scaleY(.8) translateY(1px)}35%{transform:rotate(calc(var(--fr) * -3.5)) skewX(-8deg) scaleY(1.08) translateY(-2px)}55%{transform:rotate(calc(var(--fr) * 1.6)) skewX(3deg) scaleY(.94)}75%{transform:rotate(calc(var(--fr) * -.8)) skewX(-1deg)}100%{transform:none}}@keyframes flagdrift{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(var(--fx),var(--fy)) rotate(var(--fr))}100%{transform:translate(calc(var(--fy) * -1),var(--fx)) rotate(calc(var(--fr) * -.6))}}.flags img{width:15px;height:11.25px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.12);opacity:.85;transition:transform .15s,opacity .15s}.flags a:hover img,.flags a:focus-visible img{opacity:1;transform:scale(1.35)}@media (max-width:860px){.stat.langs{flex-direction:column;align-items:flex-start}}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
 .filters button{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:14px;line-height:1;color:var(--dim);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:9px 14px;cursor:pointer;transition:all .15s}
 .filters button:hover{color:var(--ink);border-color:var(--tile)}
@@ -236,6 +236,20 @@ SCRIPT = """<script>
   document.querySelectorAll('.lang a').forEach(function(a){ a.onclick = function(){
     try { localStorage.setItem('lang', a.dataset.lang); } catch (e) {}
   }; });
+  // A breeze over the flag board: every 3 to 9 s a gust crosses it from a random side, each flag shivers in turn.
+  var fl = Array.prototype.slice.call(document.querySelectorAll('.flags a'));
+  if (fl.length && !still) {
+    (function gust(){
+      var dir = Math.random() * 2 * Math.PI, dx = Math.cos(dir), dy = Math.sin(dir), strong = Math.random() < .7;
+      fl.forEach(function(a, i){
+        if (!strong && Math.random() < .5) return;
+        var c = i % 7, r = Math.floor(i / 7), d = (c * dx + r * dy + 7) * 70 + Math.random() * 120;
+        a.style.setProperty('--gd', Math.round(d) + 'ms');
+        a.classList.remove('gust'); void a.offsetWidth; a.classList.add('gust');
+      });
+      setTimeout(gust, 3000 + Math.random() * 6000);
+    })();
+  }
   // Ring of app icons around the attractor: one slow turn every 150 s, icons in front larger and brighter.
   var ring = Array.prototype.slice.call(document.querySelectorAll('.cloud img'));
   if (ring.length && !still) {
@@ -565,12 +579,13 @@ def page(apps: list, lang: str, texts: dict, standalone: bool) -> str:
     # attractor, turning slowly (script below); a new app in apps.json joins the ring by itself. The
     # positions written here are the still picture (no script, reduced motion); the script uses the same maths.
     ring = [a for a in apps if a.get("icon")]
+    size = max(34, min(64, round(58 * 15 / max(1, len(ring)))))
     def spot(i):
         th = 2 * math.pi * i / len(ring) + math.pi / 2
         x, y = .60 * math.cos(th), .38 * math.sin(th)
         c, sn = math.cos(-.21), math.sin(-.21)
         z = (1 + math.sin(th)) / 2  # 1 = front (low on the ellipse), 0 = back
-        return (f'style="left:{(.5 + x * c - y * sn) * 100:.1f}%;top:{(.5 + x * sn + y * c) * 100:.1f}%;--s:58px;'
+        return (f'style="left:{(.5 + x * c - y * sn) * 100:.1f}%;top:{(.5 + x * sn + y * c) * 100:.1f}%;--s:{size}px;'
                 f'--r:0deg;--z:{.55 + .55 * z:.2f};--o:{.5 + .5 * z:.2f};z-index:{int(10 + 80 * z)}" data-i="{i}"')
     # each icon opens its app's card further down (Romain, 03/12/2026)
     cloud = "".join(f'<a href="#{a["id"]}" aria-label="{html.escape(name(a, lang))}">'
