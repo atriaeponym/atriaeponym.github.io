@@ -175,6 +175,16 @@
         "Toimii ilman verkkoa",
         "Ei tiliä, etunimi riittää"
       ]
+    },
+    "pronogoooal": {
+      "features": [
+        "Kaveriporukan ryhmät",
+        "Sijoitukset livenä",
+        "Jokainen maali yhdessä",
+        "Katsomo-seinä",
+        "12 kilpailua"
+      ],
+      "tagline": "Jalkapalloveikkaukset kavereiden kesken: luokaa ryhmä, jokainen veikkaa tulokset, sijoitukset lasketaan automaattisesti. Ei mainoksia, ei tiliä."
     }
   }
 }

@@ -175,6 +175,16 @@
         "Virker uten nett",
         "Ingen konto, bare et fornavn"
       ]
+    },
+    "pronogoooal": {
+      "features": [
+        "Grupper med venner",
+        "Direkte stilling",
+        "Hvert mål feires sammen",
+        "Tribunen",
+        "12 turneringer"
+      ],
+      "tagline": "Fotballtips blant venner: opprett en gruppe, alle leverer resultatene sine, og stillingen regnes ut av seg selv. Uten reklame, uten konto."
     }
   }
 }

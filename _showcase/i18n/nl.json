@@ -175,6 +175,16 @@
         "Werkt offline",
         "Geen account, alleen een voornaam"
       ]
+    },
+    "pronogoooal": {
+      "features": [
+        "Groepen met vrienden",
+        "Live ranglijst",
+        "Elk doelpunt samen vieren",
+        "De Tribune",
+        "12 competities"
+      ],
+      "tagline": "Voetbalvoorspellingen onder vrienden: maak een groep, iedereen voorspelt de uitslagen, de ranglijst rekent zichzelf uit. Geen reclame, geen account."
     }
   }
 }

@@ -847,6 +847,50 @@
           "url": "fxy/privacy/"
         }
       ]
+    },
+    {
+      "id": "pronogoooal",
+      "name": "Pronogoooal",
+      "icon": "icons/pronogoooal.png",
+      "tagline": {
+        "fr": "Pronostics de foot entre amis : créez un groupe, chacun donne ses scores, le classement se calcule tout seul. Sans publicité, sans compte.",
+        "en": "Football predictions among friends: create a group, everyone calls their scores, the ranking works itself out. No ads, no account."
+      },
+      "features": {
+        "fr": [
+          "Groupes entre amis",
+          "Classement en direct",
+          "Chaque but fêté ensemble",
+          "Le mur des Tribunes",
+          "12 compétitions"
+        ],
+        "en": [
+          "Groups of friends",
+          "Live ranking",
+          "Every goal celebrated together",
+          "The Stands wall",
+          "12 competitions"
+        ]
+      },
+      "more_features": true,
+      "platforms": [
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "soon"
+        },
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "soon"
+        }
+      ],
+      "more": "pronogoooal/",
+      "privacy": [
+        {
+          "url": "pronogoooal/privacy/"
+        }
+      ]
     }
   ]
 }

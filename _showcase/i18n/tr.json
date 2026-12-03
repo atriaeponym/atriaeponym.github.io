@@ -175,6 +175,16 @@
         "Çevrimdışı çalışır",
         "Hesap yok, bir ad yeterli"
       ]
+    },
+    "pronogoooal": {
+      "features": [
+        "Arkadaş grupları",
+        "Canlı sıralama",
+        "Her gol birlikte kutlanır",
+        "Tribünler duvarı",
+        "12 turnuva"
+      ],
+      "tagline": "Arkadaşlar arasında futbol tahminleri: grup kurun, herkes skorlarını girsin, sıralama kendiliğinden hesaplanır. Reklam yok, hesap yok."
     }
   }
 }

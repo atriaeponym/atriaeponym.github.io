@@ -175,6 +175,16 @@
         "Dùng được khi mất mạng",
         "Không tài khoản, chỉ cần tên"
       ]
+    },
+    "pronogoooal": {
+      "features": [
+        "Nhóm bạn bè",
+        "Xếp hạng trực tiếp",
+        "Cùng ăn mừng mỗi bàn thắng",
+        "Bức tường Khán đài",
+        "12 giải đấu"
+      ],
+      "tagline": "Dự đoán bóng đá cùng bạn bè: tạo nhóm, mỗi người đưa ra tỉ số, bảng xếp hạng được tính tự động. Không quảng cáo, không tài khoản."
     }
   }
 }

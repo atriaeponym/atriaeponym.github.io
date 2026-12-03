@@ -175,6 +175,16 @@
         "Funciona sem internet",
         "Sem conta, basta um nome"
       ]
+    },
+    "pronogoooal": {
+      "features": [
+        "Grupos de amigos",
+        "Ranking ao vivo",
+        "Cada gol comemorado junto",
+        "O mural das Arquibancadas",
+        "12 competições"
+      ],
+      "tagline": "Palpites de futebol entre amigos: crie um grupo, cada um dá seus placares e o ranking se calcula sozinho. Sem anúncios, sem conta."
     }
   }
 }

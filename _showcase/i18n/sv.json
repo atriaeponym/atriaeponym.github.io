@@ -175,6 +175,16 @@
         "Fungerar offline",
         "Inget konto, bara ett förnamn"
       ]
+    },
+    "pronogoooal": {
+      "features": [
+        "Grupper med vänner",
+        "Ställning i realtid",
+        "Varje mål firas ihop",
+        "Läktaren",
+        "12 turneringar"
+      ],
+      "tagline": "Fotbollstips bland vänner: skapa en grupp, alla lämnar sina resultat och ställningen räknas ut av sig själv. Utan reklam, utan konto."
     }
   }
 }

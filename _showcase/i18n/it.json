@@ -175,6 +175,16 @@
         "Funziona offline",
         "Nessun account, basta un nome"
       ]
+    },
+    "pronogoooal": {
+      "features": [
+        "Gruppi tra amici",
+        "Classifica in diretta",
+        "Ogni gol festeggiato insieme",
+        "Il muro delle Tribune",
+        "12 competizioni"
+      ],
+      "tagline": "Pronostici di calcio tra amici: crei un gruppo, ognuno indica i propri risultati, la classifica si calcola da sola. Senza pubblicità, senza account."
     }
   }
 }

@@ -175,6 +175,16 @@
         "Działa offline",
         "Bez konta, wystarczy imię"
       ]
+    },
+    "pronogoooal": {
+      "features": [
+        "Grupy znajomych",
+        "Ranking na żywo",
+        "Gole świętowane razem",
+        "Tablica Trybuny",
+        "12 rozgrywek"
+      ],
+      "tagline": "Typowanie wyników piłkarskich ze znajomymi: grupa, typy każdego, ranking obliczany automatycznie. Bez reklam, bez konta."
     }
   }
 }

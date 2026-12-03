@@ -175,6 +175,16 @@
         "Funciona sem rede",
         "Sem conta, basta um nome"
       ]
+    },
+    "pronogoooal": {
+      "features": [
+        "Grupos de amigos",
+        "Classificação em direto",
+        "Cada golo festejado em conjunto",
+        "O mural das Bancadas",
+        "12 competições"
+      ],
+      "tagline": "Prognósticos de futebol entre amigos: crie um grupo, cada um dá os seus resultados, a classificação calcula-se sozinha. Sem publicidade, sem conta."
     }
   }
 }

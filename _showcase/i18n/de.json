@@ -175,6 +175,16 @@
         "Funktioniert offline",
         "Kein Konto, nur ein Vorname"
       ]
+    },
+    "pronogoooal": {
+      "features": [
+        "Gruppen unter Freunden",
+        "Live-Rangliste",
+        "Jedes Tor gemeinsam feiern",
+        "Die Tribüne",
+        "12 Wettbewerbe"
+      ],
+      "tagline": "Fußballtipps unter Freunden: Gruppe gründen, jeder tippt seine Ergebnisse, die Rangliste berechnet sich von selbst. Ohne Werbung, ohne Konto."
     }
   }
 }

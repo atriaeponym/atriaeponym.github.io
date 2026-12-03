@@ -175,6 +175,16 @@
         "Funciona sin conexión",
         "Sin cuenta, basta un nombre"
       ]
+    },
+    "pronogoooal": {
+      "features": [
+        "Grupos de amigos",
+        "Clasificación en directo",
+        "Cada gol, celebrado juntos",
+        "El muro de Las Gradas",
+        "12 competiciones"
+      ],
+      "tagline": "Pronósticos de fútbol entre amigos: cree un grupo, cada uno da sus resultados y la clasificación se calcula sola. Sin publicidad, sin cuenta."
     }
   }
 }

@@ -112,3 +112,8 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - FR : Ouvrez vos fichiers Igor, Origin, Excel ou d'instrument, tracez-les et ajustez une courbe avec l'incertitude de chaque paramètre.
 - Microsoft Store (Windows): https://apps.microsoft.com/detail/9MWW0K6GB4RM
 - Page: https://atriaeponym.com/fxy/
+
+### Pronogoooal
+- Football predictions among friends: create a group, everyone calls their scores, the ranking works itself out. No ads, no account.
+- FR : Pronostics de foot entre amis : créez un groupe, chacun donne ses scores, le classement se calcule tout seul. Sans publicité, sans compte.
+- Page: https://atriaeponym.com/pronogoooal/
