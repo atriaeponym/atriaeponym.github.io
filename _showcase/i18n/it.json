@@ -26,7 +26,12 @@
     "developed_by": "Sviluppato da",
     "language": "Lingua",
     "visits": "visite",
-    "visits_note": "conteggio anonimo, senza cookie"
+    "visits_note": "conteggio anonimo, senza cookie",
+    "custom_title": "Un'app su misura?",
+    "custom_text": "Ha un'esigenza precisa? Descriva il suo progetto: ogni richiesta viene esaminata e riceve una risposta personalizzata.",
+    "custom_btn": "Richiedi un'app su misura",
+    "custom_subject": "Richiesta di app su misura",
+    "custom_body": "Il suo progetto:\n\nDispositivi (Android, iPhone, Mac, PC):\n\nTempi desiderati:\n"
   },
   "apps": {
     "familypocket": {

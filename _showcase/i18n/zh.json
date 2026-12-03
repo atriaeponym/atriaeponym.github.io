@@ -26,7 +26,12 @@
     "developed_by": "开发者",
     "language": "语言",
     "visits": "次访问",
-    "visits_note": "匿名统计，不使用 Cookie"
+    "visits_note": "匿名统计，不使用 Cookie",
+    "custom_title": "需要定制应用吗？",
+    "custom_text": "您有具体需求吗？请描述您的项目：每个请求都会被认真研究，并获得专门的答复。",
+    "custom_btn": "申请定制应用",
+    "custom_subject": "定制应用申请",
+    "custom_body": "您的项目：\n\n目标设备（Android、iPhone、Mac、PC）：\n\n期望时间：\n"
   },
   "apps": {
     "familypocket": {

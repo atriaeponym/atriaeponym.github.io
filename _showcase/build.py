@@ -20,6 +20,7 @@ import base64
 import hashlib
 import html
 import math
+from urllib.parse import quote
 import json
 import sys
 from pathlib import Path
@@ -67,6 +68,7 @@ TEXT = {
         "publisher": "Atria.Eponym, développeur individuel établi en France",
         "title": "Applications pour Android, iPhone, Mac et PC", "developed_by": "Développé par", "language": "Langue",
         "visits": "visites", "visits_note": "comptage anonyme, sans cookie",
+        "custom_title": "Une application sur mesure ?", "custom_text": "Vous avez un besoin précis ? Décrivez votre projet : chaque demande est étudiée et reçoit une réponse personnalisée.", "custom_btn": "Demander une prestation", "custom_subject": "Demande d'application sur mesure", "custom_body": "Votre projet :\n\nAppareils visés (Android, iPhone, Mac, PC) :\n\nDélai souhaité :\n",
     },
     "en": {
         "kicker": "App publisher",
@@ -82,6 +84,7 @@ TEXT = {
         "publisher": "Atria.Eponym, individual developer based in France",
         "title": "Apps for Android, iPhone, Mac and PC", "developed_by": "Developed by", "language": "Language",
         "visits": "visits", "visits_note": "anonymous count, no cookies",
+        "custom_title": "A custom-made app?", "custom_text": "Have a specific need? Describe your project: every request is studied and receives a personal reply.", "custom_btn": "Request a custom app", "custom_subject": "Custom app request", "custom_body": "Your project:\n\nTarget devices (Android, iPhone, Mac, PC):\n\nDesired timeframe:\n",
     },
 }
 
@@ -149,7 +152,7 @@ h1{font-weight:800;font-size:clamp(38px,7vw,64px);line-height:1;margin:0 0 16px;
 .stat:after{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(245,166,35,.7),transparent)}
 .stat b{display:block;font-weight:800;font-size:28px;line-height:1.1;letter-spacing:-.01em;color:var(--accent2)}
 .stat b small{font-size:15px;font-weight:600;color:var(--dim)}
-.stat span{color:var(--dim);font-size:13px}.stat.langs{display:flex;align-items:center;justify-content:space-between;gap:10px}.stat.langs b{white-space:nowrap}.flags{display:grid;grid-template-columns:repeat(7,15px);gap:2px;flex:none}.flags a{display:block;line-height:0}.flags img{width:15px;height:11.25px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.12);opacity:.85;transition:transform .15s,opacity .15s}.flags a:hover img,.flags a:focus-visible img{opacity:1;transform:scale(1.35)}@media (max-width:860px){.stat.langs{flex-direction:column;align-items:flex-start}}
+.stat span{color:var(--dim);font-size:13px}.custom{margin:34px 0 10px;padding:26px 24px;text-align:center;background:linear-gradient(160deg,rgba(26,34,48,.85),rgba(12,17,26,.85));border:1px solid var(--tile);border-radius:22px}.custom h2{margin:0 0 8px;font-size:22px;color:var(--accent2)}.custom p{margin:0 auto 18px;max-width:560px;color:var(--dim)}.custom-btn{display:inline-block;padding:12px 22px;border-radius:999px;background:var(--accent);color:#1A1205;font-weight:700;text-decoration:none;box-shadow:0 0 24px rgba(245,166,35,.35)}.custom-btn:hover{background:var(--accent2)}.stat.langs{display:flex;align-items:center;justify-content:space-between;gap:10px}.stat.langs b{white-space:nowrap}.flags{display:grid;grid-template-columns:repeat(7,15px);gap:2px;flex:none}.flags a{display:block;line-height:0}.flags img{width:15px;height:11.25px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.12);opacity:.85;transition:transform .15s,opacity .15s}.flags a:hover img,.flags a:focus-visible img{opacity:1;transform:scale(1.35)}@media (max-width:860px){.stat.langs{flex-direction:column;align-items:flex-start}}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
 .filters button{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:14px;line-height:1;color:var(--dim);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:9px 14px;cursor:pointer;transition:all .15s}
 .filters button:hover{color:var(--ink);border-color:var(--tile)}
@@ -652,6 +655,7 @@ def page(apps: list, lang: str, texts: dict, standalone: bool) -> str:
 <div class="grid">
 {chr(10).join(card(a, lang, T, standalone) for a in apps)}
 </div>
+<section class="custom"><h2>{html.escape(T["custom_title"])}</h2><p>{html.escape(T["custom_text"])}</p><a class="custom-btn" href="mailto:atria.eponym@gmail.com?subject={quote(T["custom_subject"])}&amp;body={quote(T["custom_body"])}">{html.escape(T["custom_btn"])}</a></section>
 <footer><p class="by">{html.escape(T["developed_by"])}</p><img class="gecko" src="{gecko}" alt="" width="84" height="84"><p class="sig">Atria<span>.</span>Eponym</p><p>{html.escape(T["publisher"])} · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a><br>© 2026 Atria.Eponym</p>{counter(T, standalone)}</footer>
 </div>
 {SCRIPT}

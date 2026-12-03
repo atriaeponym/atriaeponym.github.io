@@ -26,7 +26,12 @@
     "developed_by": "Desenvolvido por",
     "language": "Idioma",
     "visits": "visitas",
-    "visits_note": "contagem anônima, sem cookies"
+    "visits_note": "contagem anônima, sem cookies",
+    "custom_title": "Um aplicativo sob medida?",
+    "custom_text": "Tem uma necessidade específica? Descreva seu projeto: cada pedido é analisado e recebe uma resposta personalizada.",
+    "custom_btn": "Solicitar um app sob medida",
+    "custom_subject": "Pedido de aplicativo sob medida",
+    "custom_body": "Seu projeto:\n\nAparelhos (Android, iPhone, Mac, PC):\n\nPrazo desejado:\n"
   },
   "apps": {
     "familypocket": {

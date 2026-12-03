@@ -26,7 +26,12 @@
     "developed_by": "Dikembangkan oleh",
     "language": "Bahasa",
     "visits": "kunjungan",
-    "visits_note": "penghitungan anonim, tanpa cookie"
+    "visits_note": "penghitungan anonim, tanpa cookie",
+    "custom_title": "Aplikasi khusus untuk Anda?",
+    "custom_text": "Punya kebutuhan tertentu? Jelaskan proyek Anda: setiap permintaan dipelajari dan mendapat balasan pribadi.",
+    "custom_btn": "Minta aplikasi khusus",
+    "custom_subject": "Permintaan aplikasi khusus",
+    "custom_body": "Proyek Anda:\n\nPerangkat (Android, iPhone, Mac, PC):\n\nTenggat yang diinginkan:\n"
   },
   "apps": {
     "familypocket": {

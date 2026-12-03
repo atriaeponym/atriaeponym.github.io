@@ -26,7 +26,12 @@
     "developed_by": "Phát triển bởi",
     "language": "Ngôn ngữ",
     "visits": "lượt truy cập",
-    "visits_note": "đếm ẩn danh, không dùng cookie"
+    "visits_note": "đếm ẩn danh, không dùng cookie",
+    "custom_title": "Một ứng dụng theo yêu cầu?",
+    "custom_text": "Quý khách có nhu cầu cụ thể? Hãy mô tả dự án của quý khách: mọi yêu cầu đều được xem xét và nhận phản hồi riêng.",
+    "custom_btn": "Yêu cầu ứng dụng riêng",
+    "custom_subject": "Yêu cầu ứng dụng theo đơn đặt hàng",
+    "custom_body": "Dự án của quý khách:\n\nThiết bị (Android, iPhone, Mac, PC):\n\nThời hạn mong muốn:\n"
   },
   "apps": {
     "familypocket": {

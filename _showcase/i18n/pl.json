@@ -26,7 +26,12 @@
     "developed_by": "Stworzone przez",
     "language": "Język",
     "visits": "odwiedzin",
-    "visits_note": "anonimowe liczenie, bez plików cookie"
+    "visits_note": "anonimowe liczenie, bez plików cookie",
+    "custom_title": "Aplikacja na zamówienie?",
+    "custom_text": "Mają Państwo konkretną potrzebę? Prosimy opisać projekt: każde zgłoszenie jest analizowane i otrzymuje indywidualną odpowiedź.",
+    "custom_btn": "Zamów aplikację",
+    "custom_subject": "Zapytanie o aplikację na zamówienie",
+    "custom_body": "Państwa projekt:\n\nUrządzenia (Android, iPhone, Mac, PC):\n\nOczekiwany termin:\n"
   },
   "apps": {
     "familypocket": {

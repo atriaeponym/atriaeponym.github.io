@@ -26,7 +26,12 @@
     "developed_by": "Ontwikkeld door",
     "language": "Taal",
     "visits": "bezoeken",
-    "visits_note": "anonieme telling, zonder cookies"
+    "visits_note": "anonieme telling, zonder cookies",
+    "custom_title": "Een app op maat?",
+    "custom_text": "Heeft u een specifieke behoefte? Beschrijf uw project: elke aanvraag wordt bestudeerd en krijgt een persoonlijk antwoord.",
+    "custom_btn": "App op maat aanvragen",
+    "custom_subject": "Aanvraag voor een app op maat",
+    "custom_body": "Uw project:\n\nApparaten (Android, iPhone, Mac, pc):\n\nGewenste termijn:\n"
   },
   "apps": {
     "familypocket": {

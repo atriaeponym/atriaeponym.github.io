@@ -26,7 +26,12 @@
     "developed_by": "Utviklet av",
     "language": "Språk",
     "visits": "besøk",
-    "visits_note": "anonym telling, uten informasjonskapsler"
+    "visits_note": "anonym telling, uten informasjonskapsler",
+    "custom_title": "En skreddersydd app?",
+    "custom_text": "Har De et konkret behov? Beskriv prosjektet Deres: hver forespørsel vurderes og får et personlig svar.",
+    "custom_btn": "Be om en skreddersydd app",
+    "custom_subject": "Forespørsel om skreddersydd app",
+    "custom_body": "Prosjektet Deres:\n\nEnheter (Android, iPhone, Mac, PC):\n\nØnsket tidsramme:\n"
   },
   "apps": {
     "familypocket": {

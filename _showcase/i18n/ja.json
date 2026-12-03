@@ -26,7 +26,12 @@
     "developed_by": "開発",
     "language": "言語",
     "visits": "回の訪問",
-    "visits_note": "匿名カウント・Cookie不使用"
+    "visits_note": "匿名カウント・Cookie不使用",
+    "custom_title": "オーダーメイドのアプリをお探しですか？",
+    "custom_text": "具体的なご要望はありますか？プロジェクトの内容をお知らせください。すべてのご依頼を検討し、個別にご返信いたします。",
+    "custom_btn": "オーダーメイドを依頼する",
+    "custom_subject": "オーダーメイドアプリのご依頼",
+    "custom_body": "プロジェクトの内容：\n\n対象デバイス（Android、iPhone、Mac、PC）：\n\nご希望の時期：\n"
   },
   "apps": {
     "familypocket": {

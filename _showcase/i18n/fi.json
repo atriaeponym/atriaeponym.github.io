@@ -26,7 +26,12 @@
     "developed_by": "Kehittäjä",
     "language": "Kieli",
     "visits": "käyntiä",
-    "visits_note": "nimetön laskenta, ilman evästeitä"
+    "visits_note": "nimetön laskenta, ilman evästeitä",
+    "custom_title": "Räätälöity sovellus?",
+    "custom_text": "Onko teillä tietty tarve? Kuvailkaa projektinne: jokainen pyyntö käsitellään ja siihen vastataan henkilökohtaisesti.",
+    "custom_btn": "Pyydä räätälöityä sovellusta",
+    "custom_subject": "Pyyntö räätälöidystä sovelluksesta",
+    "custom_body": "Projektinne:\n\nLaitteet (Android, iPhone, Mac, PC):\n\nToivottu aikataulu:\n"
   },
   "apps": {
     "familypocket": {

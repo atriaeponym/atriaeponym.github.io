@@ -26,7 +26,12 @@
     "developed_by": "Geliştiren",
     "language": "Dil",
     "visits": "ziyaret",
-    "visits_note": "anonim sayım, çerezsiz"
+    "visits_note": "anonim sayım, çerezsiz",
+    "custom_title": "Size özel bir uygulama mı?",
+    "custom_text": "Belirli bir ihtiyacınız mı var? Projenizi anlatın: her talep incelenir ve kişisel bir yanıt alır.",
+    "custom_btn": "Özel uygulama talep edin",
+    "custom_subject": "Özel uygulama talebi",
+    "custom_body": "Projeniz:\n\nCihazlar (Android, iPhone, Mac, PC):\n\nİstenen süre:\n"
   },
   "apps": {
     "familypocket": {

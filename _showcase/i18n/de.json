@@ -26,7 +26,12 @@
     "developed_by": "Entwickelt von",
     "language": "Sprache",
     "visits": "Besuche",
-    "visits_note": "anonyme Zählung, ohne Cookies"
+    "visits_note": "anonyme Zählung, ohne Cookies",
+    "custom_title": "Eine maßgeschneiderte App?",
+    "custom_text": "Sie haben einen konkreten Bedarf? Beschreiben Sie Ihr Projekt: Jede Anfrage wird geprüft und erhält eine persönliche Antwort.",
+    "custom_btn": "Individuelle App anfragen",
+    "custom_subject": "Anfrage für eine maßgeschneiderte App",
+    "custom_body": "Ihr Projekt:\n\nZielgeräte (Android, iPhone, Mac, PC):\n\nGewünschter Zeitrahmen:\n"
   },
   "apps": {
     "familypocket": {

@@ -26,7 +26,12 @@
     "developed_by": "개발",
     "language": "언어",
     "visits": "회 방문",
-    "visits_note": "익명 집계, 쿠키 없음"
+    "visits_note": "익명 집계, 쿠키 없음",
+    "custom_title": "맞춤형 앱이 필요하신가요?",
+    "custom_text": "특별히 필요한 기능이 있으신가요? 프로젝트를 설명해 주세요. 모든 요청을 검토하여 개별적으로 답변드립니다.",
+    "custom_btn": "맞춤형 앱 요청하기",
+    "custom_subject": "맞춤형 앱 요청",
+    "custom_body": "프로젝트 내용:\n\n대상 기기 (Android, iPhone, Mac, PC):\n\n희망 일정:\n"
   },
   "apps": {
     "familypocket": {
