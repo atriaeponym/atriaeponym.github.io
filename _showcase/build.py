@@ -138,7 +138,7 @@ h1{font-weight:800;font-size:clamp(38px,7vw,64px);line-height:1;margin:0 0 16px;
 .lead{color:var(--dim);margin:0;max-width:560px;font-size:17.5px}
 .cloud{position:relative;height:300px}
 .cloud .tile{position:absolute;left:50%;top:50%;z-index:50;width:calc(var(--s) * var(--k, 1));height:calc(var(--s) * var(--k, 1));transform:translate(-50%,-50%);filter:drop-shadow(0 0 6px rgba(245,166,35,.45))}
-.cloud .tile canvas{display:block;width:100%;height:100%}
+.cloud .tile canvas{display:block;width:100%;height:100%}.cloud .tile{pointer-events:none}.cloud a img{cursor:pointer;transition:box-shadow .2s}.cloud a:hover img,.cloud a:focus-visible img{box-shadow:0 12px 34px rgba(0,0,0,.55),0 0 0 2px var(--accent),0 0 34px rgba(245,166,35,.55)}html{scroll-behavior:smooth}.app:target{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent),0 0 40px rgba(245,166,35,.25)}
 .cloud img{position:absolute;width:calc(var(--s) * var(--k, 1));height:calc(var(--s) * var(--k, 1));border-radius:22%;box-shadow:0 12px 34px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08),0 0 30px rgba(245,166,35,.18);transform:translate(-50%,-50%) scale(var(--z,1)) rotate(var(--r));opacity:var(--o,1);will-change:left,top,transform}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 30px}
 .stat{background:var(--card);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:16px 18px;position:relative;overflow:hidden}
@@ -232,10 +232,14 @@ SCRIPT = """<script>
   // Ring of app icons around the attractor: one slow turn every 150 s, icons in front larger and brighter.
   var ring = Array.prototype.slice.call(document.querySelectorAll('.cloud img'));
   if (ring.length && !still) {
+    var cl = document.querySelector('.cloud'), held = false, t0 = 0, tp = null;
+    cl.addEventListener('pointerenter', function(){ held = true; }); cl.addEventListener('pointerleave', function(){ held = false; });
     var rx = matchMedia('(max-width:860px)').matches ? .42 : .60, n = ring.length, tc = Math.cos(-.21), ts = Math.sin(-.21), ringOn = true;
     function turn(ms) {
+      var dt = tp === null ? 0 : Math.min(.1, (ms - tp) / 1000); tp = ms;
+      if (!held) t0 += dt;
       if (ringOn && !document.hidden) {
-        var off = ms / 1000 * 2 * Math.PI / 150;
+        var off = t0 * 2 * Math.PI / 150;
         ring.forEach(function(im, i){
           var th = 2 * Math.PI * i / n + Math.PI / 2 + off, x = rx * Math.cos(th), y = .38 * Math.sin(th), z = (1 + Math.sin(th)) / 2;
           im.style.left = ((.5 + x * tc - y * ts) * 100) + '%'; im.style.top = ((.5 + x * ts + y * tc) * 100) + '%';
@@ -547,7 +551,9 @@ def page(apps: list, lang: str, texts: dict, standalone: bool) -> str:
         z = (1 + math.sin(th)) / 2  # 1 = front (low on the ellipse), 0 = back
         return (f'style="left:{(.5 + x * c - y * sn) * 100:.1f}%;top:{(.5 + x * sn + y * c) * 100:.1f}%;--s:58px;'
                 f'--r:0deg;--z:{.55 + .55 * z:.2f};--o:{.5 + .5 * z:.2f};z-index:{int(10 + 80 * z)}" data-i="{i}"')
-    cloud = "".join(f'<img src="{html.escape(asset(a["icon"], standalone))}" alt="" {spot(i)}>' for i, a in enumerate(ring))
+    # each icon opens its app's card further down (Romain, 03/12/2026)
+    cloud = "".join(f'<a href="#{a["id"]}" aria-label="{html.escape(name(a, lang))}">'
+                    f'<img src="{html.escape(asset(a["icon"], standalone))}" alt="" {spot(i)}></a>' for i, a in enumerate(ring))
     cloud += '<div class="tile" style="--s:110px"><canvas class="aizawa"></canvas></div>'
     names = ", ".join(name(a, lang) for a in apps)
     title = f"Atria.Eponym – {T['title']}"
@@ -597,7 +603,7 @@ def page(apps: list, lang: str, texts: dict, standalone: bool) -> str:
 <div><p class="kicker">{html.escape(T["kicker"])}</p>
 <h1>Atria.Eponym</h1>
 <p class="lead">{html.escape(T["lead"])}</p></div>
-<div class="cloud" aria-hidden="true">{cloud}</div>
+<div class="cloud">{cloud}</div>
 </div>
 <div class="stats">{stats_html}</div>
 <div class="filters">{"".join(filters)}</div>
