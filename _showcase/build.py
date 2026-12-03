@@ -19,6 +19,7 @@ writes sitemap.xml, robots.txt and llms.txt, and completes the app pages for sea
 import base64
 import hashlib
 import html
+import math
 import json
 import sys
 from pathlib import Path
@@ -136,9 +137,9 @@ svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke
 h1{font-weight:800;font-size:clamp(38px,7vw,64px);line-height:1;margin:0 0 16px;letter-spacing:-.03em;background:linear-gradient(100deg,#FFE3A8 0%,#F5A623 45%,#E2721B 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 24px rgba(245,166,35,.25))}
 .lead{color:var(--dim);margin:0;max-width:560px;font-size:17.5px}
 .cloud{position:relative;height:300px}
-.cloud .tile{position:absolute;width:calc(var(--s) * var(--k, 1));height:calc(var(--s) * var(--k, 1));transform:rotate(var(--r));filter:drop-shadow(0 0 6px rgba(245,166,35,.45))}
+.cloud .tile{position:absolute;left:50%;top:50%;z-index:50;width:calc(var(--s) * var(--k, 1));height:calc(var(--s) * var(--k, 1));transform:translate(-50%,-50%);filter:drop-shadow(0 0 6px rgba(245,166,35,.45))}
 .cloud .tile canvas{display:block;width:100%;height:100%}
-.cloud img{position:absolute;width:calc(var(--s) * var(--k, 1));height:calc(var(--s) * var(--k, 1));border-radius:22%;box-shadow:0 12px 34px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08),0 0 30px rgba(245,166,35,.18);transform:rotate(var(--r))}
+.cloud img{position:absolute;width:calc(var(--s) * var(--k, 1));height:calc(var(--s) * var(--k, 1));border-radius:22%;box-shadow:0 12px 34px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08),0 0 30px rgba(245,166,35,.18);transform:translate(-50%,-50%) scale(var(--z,1)) rotate(var(--r));opacity:var(--o,1);will-change:left,top,transform}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 30px}
 .stat{background:var(--card);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:16px 18px;position:relative;overflow:hidden}
 .stat:after{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(245,166,35,.7),transparent)}
@@ -200,7 +201,7 @@ footer a{color:var(--accent)}
 footer .visits{font-size:12.5px;margin:14px 0 0;color:var(--dim);opacity:.75}
 footer .visits b{font-weight:650}
 @keyframes fadein{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
-@media (max-width:860px){.hero{grid-template-columns:1fr}.cloud{height:280px;max-width:300px;width:calc(100% - 40px);margin:0 auto;--k:.86}.cloud .tile{inset-inline-start:-11%!important}.orbit{width:380px;height:380px;right:-120px;top:-40px}[dir="rtl"] .orbit{right:auto;left:-120px}}
+@media (max-width:860px){html,body{overflow-x:clip}.hero{grid-template-columns:1fr}.cloud{height:280px;max-width:300px;width:calc(100% - 40px);margin:0 auto;--k:.86}.orbit{width:380px;height:380px;right:-120px;top:-40px}[dir="rtl"] .orbit{right:auto;left:-120px}}
 @media (max-width:760px){.app.has-media{grid-template-columns:1fr;gap:20px}.media{width:min(230px,70vw);order:-1}}
 @media (max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.orbit .moving,.sky{display:none}}
@@ -228,6 +229,25 @@ SCRIPT = """<script>
   document.querySelectorAll('.lang a').forEach(function(a){ a.onclick = function(){
     try { localStorage.setItem('lang', a.dataset.lang); } catch (e) {}
   }; });
+  // Ring of app icons around the attractor: one slow turn every 150 s, icons in front larger and brighter.
+  var ring = Array.prototype.slice.call(document.querySelectorAll('.cloud img'));
+  if (ring.length && !still) {
+    var rx = matchMedia('(max-width:860px)').matches ? .42 : .60, n = ring.length, tc = Math.cos(-.21), ts = Math.sin(-.21), ringOn = true;
+    function turn(ms) {
+      if (ringOn && !document.hidden) {
+        var off = ms / 1000 * 2 * Math.PI / 150;
+        ring.forEach(function(im, i){
+          var th = 2 * Math.PI * i / n + Math.PI / 2 + off, x = rx * Math.cos(th), y = .38 * Math.sin(th), z = (1 + Math.sin(th)) / 2;
+          im.style.left = ((.5 + x * tc - y * ts) * 100) + '%'; im.style.top = ((.5 + x * ts + y * tc) * 100) + '%';
+          im.style.setProperty('--z', (.55 + .55 * z).toFixed(3)); im.style.setProperty('--o', (.5 + .5 * z).toFixed(3));
+          im.style.zIndex = Math.round(10 + 80 * z);
+        });
+      }
+      requestAnimationFrame(turn);
+    }
+    if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ ringOn = es[0].isIntersecting; }).observe(document.querySelector('.cloud'));
+    requestAnimationFrame(turn);
+  }
   // Aizawa attractor in its tile among the icons: one trajectory drawn as a fading trail, turning slowly
   // (equation-03 animation, in gold).
   var cv = document.querySelector('.aizawa');
@@ -516,19 +536,19 @@ def page(apps: list, lang: str, texts: dict, standalone: bool) -> str:
     stats = [(str(len(apps)), "apps"), (str(len(used)), "platforms_n"), (upto + "28", "languages"), ("0", "ads")]
     stats_html = "".join(f'<div class="stat"><b>{v}</b><span>{html.escape(T[k])}</span></div>' for v, k in stats)
     gecko = asset("icons/gecko.png", standalone)
-    # Icons beside the title, in three staggered columns of a 340 x 300 box: (x, y, size, tilt), in px.
-    # The Aizawa attractor has its own place between the piggy bank and the perfume bottle, out on the
-    # outer orbit, drawn alone (no tile).
-    spots = {"familypocket": (6, 0, 88, -6), "aizawa": (-96, 96, 110, -4), "parfumpocket": (10, 212, 80, 5),
-             "speedgps": (124, 6, 82, 4), "dicteednb": (114, 100, 104, 2), "stockcockpit": (124, 214, 82, -5),
-             "soundcatch": (244, 48, 82, 7), "maclive": (236, 148, 96, -3)}
-    def place(key):
-        x, y, sz, r = spots[key]
-        # inline-start: the layout mirrors itself on right-to-left pages, the icons stay upright
-        return f'style="inset-inline-start:{x / 3.4:.1f}%;top:{y / 3:.1f}%;--s:{sz}px;--r:{r}deg"'
-    cloud = "".join(f'<img src="{html.escape(asset(a["icon"], standalone))}" alt="" {place(a["id"])}>'
-                    for a in apps if a["id"] in spots)
-    cloud += f'<div class="tile" {place("aizawa")}><canvas class="aizawa"></canvas></div>'
+    # Icons beside the title (Romain, 03/12/2026): every app's icon on one tilted ellipse around the Aizawa
+    # attractor, turning slowly (script below); a new app in apps.json joins the ring by itself. The
+    # positions written here are the still picture (no script, reduced motion); the script uses the same maths.
+    ring = [a for a in apps if a.get("icon")]
+    def spot(i):
+        th = 2 * math.pi * i / len(ring) + math.pi / 2
+        x, y = .60 * math.cos(th), .38 * math.sin(th)
+        c, sn = math.cos(-.21), math.sin(-.21)
+        z = (1 + math.sin(th)) / 2  # 1 = front (low on the ellipse), 0 = back
+        return (f'style="left:{(.5 + x * c - y * sn) * 100:.1f}%;top:{(.5 + x * sn + y * c) * 100:.1f}%;--s:58px;'
+                f'--r:0deg;--z:{.55 + .55 * z:.2f};--o:{.5 + .5 * z:.2f};z-index:{int(10 + 80 * z)}" data-i="{i}"')
+    cloud = "".join(f'<img src="{html.escape(asset(a["icon"], standalone))}" alt="" {spot(i)}>' for i, a in enumerate(ring))
+    cloud += '<div class="tile" style="--s:110px"><canvas class="aizawa"></canvas></div>'
     names = ", ".join(name(a, lang) for a in apps)
     title = f"Atria.Eponym – {T['title']}"
     desc = f"{T['lead']} {names}."

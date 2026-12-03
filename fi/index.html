@@ -64,9 +64,9 @@ svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke
 h1{font-weight:800;font-size:clamp(38px,7vw,64px);line-height:1;margin:0 0 16px;letter-spacing:-.03em;background:linear-gradient(100deg,#FFE3A8 0%,#F5A623 45%,#E2721B 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 24px rgba(245,166,35,.25))}
 .lead{color:var(--dim);margin:0;max-width:560px;font-size:17.5px}
 .cloud{position:relative;height:300px}
-.cloud .tile{position:absolute;width:calc(var(--s) * var(--k, 1));height:calc(var(--s) * var(--k, 1));transform:rotate(var(--r));filter:drop-shadow(0 0 6px rgba(245,166,35,.45))}
+.cloud .tile{position:absolute;left:50%;top:50%;z-index:50;width:calc(var(--s) * var(--k, 1));height:calc(var(--s) * var(--k, 1));transform:translate(-50%,-50%);filter:drop-shadow(0 0 6px rgba(245,166,35,.45))}
 .cloud .tile canvas{display:block;width:100%;height:100%}
-.cloud img{position:absolute;width:calc(var(--s) * var(--k, 1));height:calc(var(--s) * var(--k, 1));border-radius:22%;box-shadow:0 12px 34px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08),0 0 30px rgba(245,166,35,.18);transform:rotate(var(--r))}
+.cloud img{position:absolute;width:calc(var(--s) * var(--k, 1));height:calc(var(--s) * var(--k, 1));border-radius:22%;box-shadow:0 12px 34px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08),0 0 30px rgba(245,166,35,.18);transform:translate(-50%,-50%) scale(var(--z,1)) rotate(var(--r));opacity:var(--o,1);will-change:left,top,transform}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 30px}
 .stat{background:var(--card);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:16px 18px;position:relative;overflow:hidden}
 .stat:after{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(245,166,35,.7),transparent)}
@@ -128,7 +128,7 @@ footer a{color:var(--accent)}
 footer .visits{font-size:12.5px;margin:14px 0 0;color:var(--dim);opacity:.75}
 footer .visits b{font-weight:650}
 @keyframes fadein{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
-@media (max-width:860px){.hero{grid-template-columns:1fr}.cloud{height:280px;max-width:300px;width:calc(100% - 40px);margin:0 auto;--k:.86}.cloud .tile{inset-inline-start:-11%!important}.orbit{width:380px;height:380px;right:-120px;top:-40px}[dir="rtl"] .orbit{right:auto;left:-120px}}
+@media (max-width:860px){html,body{overflow-x:clip}.hero{grid-template-columns:1fr}.cloud{height:280px;max-width:300px;width:calc(100% - 40px);margin:0 auto;--k:.86}.orbit{width:380px;height:380px;right:-120px;top:-40px}[dir="rtl"] .orbit{right:auto;left:-120px}}
 @media (max-width:760px){.app.has-media{grid-template-columns:1fr;gap:20px}.media{width:min(230px,70vw);order:-1}}
 @media (max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.orbit .moving,.sky{display:none}}
@@ -143,7 +143,7 @@ footer .visits b{font-weight:650}
 <div><p class="kicker">Sovellusjulkaisija</p>
 <h1>Atria.Eponym</h1>
 <p class="lead">Yksinkertaisia, huolella tehtyjä sovelluksia Androidille, iPhonelle, Macille ja PC:lle. Ei mainoksia, ei pakollista tiliä.</p></div>
-<div class="cloud" aria-hidden="true"><img src="/icons/familypocket.png?v=0bb92962f2" alt="" style="inset-inline-start:1.8%;top:0.0%;--s:88px;--r:-6deg"><img src="/icons/speedgps.png?v=edbaa885c9" alt="" style="inset-inline-start:36.5%;top:2.0%;--s:82px;--r:4deg"><img src="/icons/maclive.png?v=69cc8b3fdc" alt="" style="inset-inline-start:69.4%;top:49.3%;--s:96px;--r:-3deg"><img src="/icons/dicteednb.png?v=0692a46e89" alt="" style="inset-inline-start:33.5%;top:33.3%;--s:104px;--r:2deg"><img src="/icons/parfumpocket.png?v=3f90378985" alt="" style="inset-inline-start:2.9%;top:70.7%;--s:80px;--r:5deg"><img src="/icons/stockcockpit.png?v=9750ac038c" alt="" style="inset-inline-start:36.5%;top:71.3%;--s:82px;--r:-5deg"><img src="/icons/soundcatch.png?v=dc18552186" alt="" style="inset-inline-start:71.8%;top:16.0%;--s:82px;--r:7deg"><div class="tile" style="inset-inline-start:-28.2%;top:32.0%;--s:110px;--r:-4deg"><canvas class="aizawa"></canvas></div></div>
+<div class="cloud" aria-hidden="true"><img src="/icons/familypocket.png?v=0bb92962f2" alt="" style="left:57.9%;top:87.2%;--s:58px;--r:0deg;--z:1.10;--o:1.00;z-index:90" data-i="0"><img src="/icons/speedgps.png?v=edbaa885c9" alt="" style="left:33.4%;top:89.0%;--s:58px;--r:0deg;--z:1.08;--o:0.98;z-index:86" data-i="1"><img src="/icons/maclive.png?v=69cc8b3fdc" alt="" style="left:11.7%;top:84.2%;--s:58px;--r:0deg;--z:1.01;--o:0.92;z-index:76" data-i="2"><img src="/icons/dicteednb.png?v=0692a46e89" alt="" style="left:-3.4%;top:73.4%;--s:58px;--r:0deg;--z:0.91;--o:0.83;z-index:62" data-i="3"><img src="/icons/parfumpocket.png?v=3f90378985" alt="" style="left:-9.2%;top:58.6%;--s:58px;--r:0deg;--z:0.80;--o:0.72;z-index:45" data-i="4"><img src="/icons/stockcockpit.png?v=9750ac038c" alt="" style="left:-4.8%;top:42.2%;--s:58px;--r:0deg;--z:0.69;--o:0.62;z-index:30" data-i="5"><img src="/icons/soundcatch.png?v=dc18552186" alt="" style="left:9.1%;top:27.3%;--s:58px;--r:0deg;--z:0.60;--o:0.55;z-index:17" data-i="6"><img src="/icons/diapo.png?v=dd1be2244b" alt="" style="left:30.1%;top:16.2%;--s:58px;--r:0deg;--z:0.56;--o:0.51;z-index:10" data-i="7"><img src="/icons/phototheque.png?v=7851d4b578" alt="" style="left:54.5%;top:11.0%;--s:58px;--r:0deg;--z:0.56;--o:0.51;z-index:10" data-i="8"><img src="/icons/impostorshield.png?v=895216e0d9" alt="" style="left:78.1%;top:12.6%;--s:58px;--r:0deg;--z:0.60;--o:0.55;z-index:17" data-i="9"><img src="/icons/assistantretraite.png?v=c1840dde15" alt="" style="left:96.9%;top:20.6%;--s:58px;--r:0deg;--z:0.69;--o:0.62;z-index:29" data-i="10"><img src="/icons/carburant.png?v=82551e59ef" alt="" style="left:107.5%;top:33.7%;--s:58px;--r:0deg;--z:0.80;--o:0.72;z-index:45" data-i="11"><img src="/icons/yaplusdlait.png?v=94fe5f0fb7" alt="" style="left:108.3%;top:49.6%;--s:58px;--r:0deg;--z:0.91;--o:0.83;z-index:62" data-i="12"><img src="/icons/squashcall.png?v=dc4ebb0203" alt="" style="left:98.9%;top:65.6%;--s:58px;--r:0deg;--z:1.01;--o:0.92;z-index:76" data-i="13"><img src="/icons/fxy.png?v=c5b4c726fc" alt="" style="left:81.1%;top:78.9%;--s:58px;--r:0deg;--z:1.08;--o:0.98;z-index:86" data-i="14"><div class="tile" style="--s:110px"><canvas class="aizawa"></canvas></div></div>
 </div>
 <div class="stats"><div class="stat"><b>15</b><span>sovellusta</span></div><div class="stat"><b>3</b><span>alustaa</span></div><div class="stat"><b><small>jopa </small>28</b><span>kieltä</span></div><div class="stat"><b>0</b><span>mainosta</span></div></div>
 <div class="filters"><button data-f="all" aria-pressed="true">Kaikki <em>15</em></button><button data-f="android" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>Android <em>13</em></button><button data-f="iphone" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M10.5 4.8h3"/></svg>iPhone <em>14</em></button><button data-f="mac" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="4" y="4.5" width="16" height="11" rx="1.6"/><path d="M2 19.5h20"/></svg>Mac/PC <em>9</em></button></div>
@@ -188,6 +188,25 @@ footer .visits b{font-weight:650}
   document.querySelectorAll('.lang a').forEach(function(a){ a.onclick = function(){
     try { localStorage.setItem('lang', a.dataset.lang); } catch (e) {}
   }; });
+  // Ring of app icons around the attractor: one slow turn every 150 s, icons in front larger and brighter.
+  var ring = Array.prototype.slice.call(document.querySelectorAll('.cloud img'));
+  if (ring.length && !still) {
+    var rx = matchMedia('(max-width:860px)').matches ? .42 : .60, n = ring.length, tc = Math.cos(-.21), ts = Math.sin(-.21), ringOn = true;
+    function turn(ms) {
+      if (ringOn && !document.hidden) {
+        var off = ms / 1000 * 2 * Math.PI / 150;
+        ring.forEach(function(im, i){
+          var th = 2 * Math.PI * i / n + Math.PI / 2 + off, x = rx * Math.cos(th), y = .38 * Math.sin(th), z = (1 + Math.sin(th)) / 2;
+          im.style.left = ((.5 + x * tc - y * ts) * 100) + '%'; im.style.top = ((.5 + x * ts + y * tc) * 100) + '%';
+          im.style.setProperty('--z', (.55 + .55 * z).toFixed(3)); im.style.setProperty('--o', (.5 + .5 * z).toFixed(3));
+          im.style.zIndex = Math.round(10 + 80 * z);
+        });
+      }
+      requestAnimationFrame(turn);
+    }
+    if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ ringOn = es[0].isIntersecting; }).observe(document.querySelector('.cloud'));
+    requestAnimationFrame(turn);
+  }
   // Aizawa attractor in its tile among the icons: one trajectory drawn as a fading trail, turning slowly
   // (equation-03 animation, in gold).
   var cv = document.querySelector('.aizawa');
