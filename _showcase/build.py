@@ -159,7 +159,7 @@ h1{font-weight:800;font-size:clamp(34px,6vw,52px);line-height:1;margin:0 0 10px;
 .filters button:hover{color:var(--ink);border-color:var(--tile)}
 .filters button[aria-pressed="true"]{color:#1A1206;background:linear-gradient(135deg,#FFCF6E,#F5A623);border-color:transparent;box-shadow:0 4px 18px rgba(245,166,35,.35)}
 .filters em{font-style:normal;opacity:.7;font-size:12px}
-.grid{display:grid;gap:18px}
+.grid{display:grid;gap:18px}@media (min-width:861px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .app{padding:18px}.grid .app.has-media{grid-template-columns:minmax(0,1fr) 170px;gap:16px;align-items:start}.grid .media{width:170px}.grid .row{gap:8px;padding:8px 10px}.grid .row .pf b{font-size:14px}.grid .row .pf small{font-size:12px}.grid .sb{height:32px}}
 .app.has-media{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:28px;align-items:center}
 .body{display:flex;flex-direction:column;min-width:0}
 .media{justify-self:center;width:230px}
