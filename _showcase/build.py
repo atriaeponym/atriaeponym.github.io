@@ -112,7 +112,7 @@ background:radial-gradient(900px 520px at 78% -6%,rgba(245,166,35,.22),transpare
 body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(1px 1px at 12% 22%,#fff8,transparent),radial-gradient(1px 1px at 32% 8%,#fff6,transparent),radial-gradient(1.5px 1.5px at 66% 30%,#ffd59a99,transparent),radial-gradient(1px 1px at 84% 62%,#fff6,transparent),radial-gradient(1px 1px at 22% 78%,#fff5,transparent),radial-gradient(1.5px 1.5px at 48% 52%,#fff4,transparent),radial-gradient(1px 1px at 92% 14%,#fff7,transparent),radial-gradient(1px 1px at 6% 52%,#fff5,transparent),radial-gradient(1px 1px at 58% 88%,#ffd59a88,transparent)}
 svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .w{position:relative;max-width:1080px;margin:0 auto;padding:24px 16px 40px}
-.top{position:relative;z-index:20}@media (min-width:861px){.top{position:sticky;top:0;margin:-24px -16px 30px;padding:12px 16px 10px;background:#070B12;box-shadow:0 0 0 100vmax #070B12,0 10px 24px -12px rgba(0,0,0,.8);clip-path:inset(0 -100vmax -30px);border-bottom:1px solid var(--line)}.app,[id]{scroll-margin-top:300px}}
+.top{position:relative;z-index:20}.sky-top{display:none}.top>.bar{position:relative;z-index:1}@media (min-width:861px){.sky-top{display:block}}@media (min-width:861px){.top{position:sticky;top:0;margin:-24px -16px 30px;padding:12px 16px 10px;background:#070B12;box-shadow:0 0 0 100vmax #070B12,0 10px 24px -12px rgba(0,0,0,.8);clip-path:inset(0 -100vmax -30px);border-bottom:1px solid var(--line)}.app,[id]{scroll-margin-top:300px}}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;line-height:1;letter-spacing:.02em}
 .brand img{width:30px;height:30px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.5px var(--accent),0 0 14px rgba(245,166,35,.5)}
@@ -549,6 +549,11 @@ def structured(apps: list, lang: str, T: dict) -> str:
     return json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 
+SKY = '<div class="sky" aria-hidden="true"><i style="left:14%;top:18%;animation-delay:-0s;animation-duration:4s"></i><i style="left:38%;top:9%;animation-delay:-1.3s;animation-duration:5s"></i><i style="left:63%;top:26%;animation-delay:-2.1s;animation-duration:3.6s"></i><i style="left:82%;top:58%;animation-delay:-0.7s;animation-duration:4.4s"></i><i style="left:24%;top:72%;animation-delay:-2.8s;animation-duration:5.2s"></i><i style="left:51%;top:44%;animation-delay:-1.9s;animation-duration:3.8s"></i><i style="left:91%;top:12%;animation-delay:-3.1s;animation-duration:4.6s"></i><i style="left:7%;top:47%;animation-delay:-0.4s;animation-duration:4.1s"></i><i style="left:72%;top:84%;animation-delay:-2.4s;animation-duration:5s"></i><b style="--x:78%;--y:6%;--t:11s;--d:2s"></b><b style="--x:96%;--y:30%;--t:17s;--d:9s"></b></div>'
+# Same stars inside the sticky top bar (desktop), which would otherwise hide them.
+SKY_TOP = SKY.replace('class="sky"', 'class="sky sky-top"', 1)
+
+
 GOATCOUNTER = "atriaeponym"   # https://atriaeponym.goatcounter.com: cookieless, anonymous visit count
 
 
@@ -666,9 +671,10 @@ def page(apps: list, lang: str, texts: dict, standalone: bool) -> str:
 <style>{CSS}</style>
 </head>
 <body>
-<div class="sky" aria-hidden="true"><i style="left:14%;top:18%;animation-delay:-0s;animation-duration:4s"></i><i style="left:38%;top:9%;animation-delay:-1.3s;animation-duration:5s"></i><i style="left:63%;top:26%;animation-delay:-2.1s;animation-duration:3.6s"></i><i style="left:82%;top:58%;animation-delay:-0.7s;animation-duration:4.4s"></i><i style="left:24%;top:72%;animation-delay:-2.8s;animation-duration:5.2s"></i><i style="left:51%;top:44%;animation-delay:-1.9s;animation-duration:3.8s"></i><i style="left:91%;top:12%;animation-delay:-3.1s;animation-duration:4.6s"></i><i style="left:7%;top:47%;animation-delay:-0.4s;animation-duration:4.1s"></i><i style="left:72%;top:84%;animation-delay:-2.4s;animation-duration:5s"></i><b style="--x:78%;--y:6%;--t:11s;--d:2s"></b><b style="--x:96%;--y:30%;--t:17s;--d:9s"></b></div>
+{SKY}
 <div class="w">
 <div class="top">
+{SKY_TOP}
 <div class="bar"><div class="brand"><img src="{gecko}" alt=""><span class="nm">Atria<span>.</span>Eponym</span></div><div class="langbox"><span class="langhint" id="langhint"></span><details class="lang"><summary aria-label="{html.escape(T["language"])}">{ICON["globe"]}{html.escape(native)}</summary><ul>{menu}</ul></details></div></div>
 <div class="hero">
 
