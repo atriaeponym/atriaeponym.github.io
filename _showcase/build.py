@@ -558,16 +558,13 @@ GOATCOUNTER = "atriaeponym"   # https://atriaeponym.goatcounter.com: cookieless,
 
 
 def counter(T: dict, standalone: bool) -> str:
-    """Total visits of the site under the footer, counted by GoatCounter (no cookie, no personal data).
+    """Visits of the site, counted by GoatCounter (no cookie, no personal data).
     Hidden until the number arrives; mockups (standalone) neither count nor show it."""
     if standalone or not GOATCOUNTER:
         return ""
     base = f"https://{GOATCOUNTER}.goatcounter.com"
-    return (f'<p class="visits" hidden><b></b> {html.escape(T["visits"])} · {html.escape(T["visits_note"])}</p>'
-            f'<script data-goatcounter="{base}/count" async src="//gc.zgo.at/count.js"></script>'
-            "<script>fetch('" + base + "/counter/TOTAL.json').then(function(r){return r.ok?r.json():null})"
-            ".then(function(d){if(!d)return;var p=document.querySelector('.visits');"
-            "p.querySelector('b').textContent=d.count;p.hidden=false}).catch(function(){})</script>")
+    # Counted, no longer shown on the page (Romain, 04/12/2026): the total is read in Mac Live.
+    return f'<script data-goatcounter="{base}/count" async src="//gc.zgo.at/count.js"></script>'
 
 
 
