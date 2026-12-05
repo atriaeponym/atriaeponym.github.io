@@ -80,5 +80,17 @@
         "8D:F2:B3:FC:DE:9F:8B:38:26:CA:72:B0:35:32:EF:1F:28:C5:FD:7A:71:C5:D7:E2:CE:77:EC:8B:65:E3:0B:3F"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.atriaeponym.gardealternee",
+      "sha256_cert_fingerprints": [
+        "85:6A:2A:19:AE:6E:94:C7:F7:72:1A:B2:4C:1D:19:6F:D5:FC:74:47:C7:CC:0D:34:02:6C:68:1B:C4:55:D5:E9"
+      ]
+    }
   }
 ]

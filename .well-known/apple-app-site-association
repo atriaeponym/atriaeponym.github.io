@@ -71,6 +71,21 @@
             "comment": "Sign-in link from the e-mail; the session stays in the fragment"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "U3W9377B5Y.com.atriaeponym.gardealternee"
+        ],
+        "components": [
+          {
+            "/": "/garde-alternee/rejoindre",
+            "comment": "Pairing link of the other parent; the family key stays in the fragment"
+          },
+          {
+            "/": "/garde-alternee/rejoindre/*",
+            "comment": "Pairing link of the other parent; the family key stays in the fragment"
+          }
+        ]
       }
     ]
   }
