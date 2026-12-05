@@ -550,6 +550,12 @@
           "channel": "msstore",
           "status": "live",
           "url": "https://apps.microsoft.com/detail/9P4J9X4X183Z"
+        },
+        {
+          "platform": "mac",
+          "channel": "appstore",
+          "status": "live",
+          "url": "https://apps.apple.com/app/id6828105901"
         }
       ],
       "more": "phototheque/",
