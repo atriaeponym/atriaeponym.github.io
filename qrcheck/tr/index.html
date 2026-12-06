@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101114">
+<title>QR kod okuyucu, dolandırıcılığa karşı – QRcode check</title>
+<meta name="description" content="Bağlantıyı açmadan önce nereye gittiğini gösteren ve dolandırıcılık işaretlerini açıklayan QR kod okuyucu: sahte adresler, kısa bağlantılar, ödemeler.">
+<link rel="canonical" href="https://atriaeponym.com/qrcheck/tr/">
+<link rel="alternate" hreflang="fr" href="https://atriaeponym.com/qrcheck/">
+<link rel="alternate" hreflang="en" href="https://atriaeponym.com/qrcheck/en/">
+<link rel="alternate" hreflang="de" href="https://atriaeponym.com/qrcheck/de/">
+<link rel="alternate" hreflang="es" href="https://atriaeponym.com/qrcheck/es/">
+<link rel="alternate" hreflang="it" href="https://atriaeponym.com/qrcheck/it/">
+<link rel="alternate" hreflang="pt-PT" href="https://atriaeponym.com/qrcheck/pt/">
+<link rel="alternate" hreflang="pt-BR" href="https://atriaeponym.com/qrcheck/pt-br/">
+<link rel="alternate" hreflang="nl" href="https://atriaeponym.com/qrcheck/nl/">
+<link rel="alternate" hreflang="sv" href="https://atriaeponym.com/qrcheck/sv/">
+<link rel="alternate" hreflang="nb" href="https://atriaeponym.com/qrcheck/nb/">
+<link rel="alternate" hreflang="fi" href="https://atriaeponym.com/qrcheck/fi/">
+<link rel="alternate" hreflang="pl" href="https://atriaeponym.com/qrcheck/pl/">
+<link rel="alternate" hreflang="el" href="https://atriaeponym.com/qrcheck/el/">
+<link rel="alternate" hreflang="tr" href="https://atriaeponym.com/qrcheck/tr/">
+<link rel="alternate" hreflang="ru" href="https://atriaeponym.com/qrcheck/ru/">
+<link rel="alternate" hreflang="uk" href="https://atriaeponym.com/qrcheck/uk/">
+<link rel="alternate" hreflang="ar" href="https://atriaeponym.com/qrcheck/ar/">
+<link rel="alternate" hreflang="he" href="https://atriaeponym.com/qrcheck/he/">
+<link rel="alternate" hreflang="fa" href="https://atriaeponym.com/qrcheck/fa/">
+<link rel="alternate" hreflang="ur" href="https://atriaeponym.com/qrcheck/ur/">
+<link rel="alternate" hreflang="hi" href="https://atriaeponym.com/qrcheck/hi/">
+<link rel="alternate" hreflang="bn" href="https://atriaeponym.com/qrcheck/bn/">
+<link rel="alternate" hreflang="th" href="https://atriaeponym.com/qrcheck/th/">
+<link rel="alternate" hreflang="vi" href="https://atriaeponym.com/qrcheck/vi/">
+<link rel="alternate" hreflang="id" href="https://atriaeponym.com/qrcheck/id/">
+<link rel="alternate" hreflang="ja" href="https://atriaeponym.com/qrcheck/ja/">
+<link rel="alternate" hreflang="ko" href="https://atriaeponym.com/qrcheck/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://atriaeponym.com/qrcheck/zh/">
+<link rel="alternate" hreflang="x-default" href="https://atriaeponym.com/qrcheck/en/">
+<link rel="icon" href="/icons/qrcheck.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atria.Eponym">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://atriaeponym.com/qrcheck/tr/">
+<meta property="og:title" content="QR kod okuyucu, dolandırıcılığa karşı – QRcode check">
+<meta property="og:description" content="Bağlantıyı açmadan önce nereye gittiğini gösteren ve dolandırıcılık işaretlerini açıklayan QR kod okuyucu: sahte adresler, kısa bağlantılar, ödemeler.">
+<meta property="og:image" content="https://atriaeponym.com/icons/qrcheck.png">
+<meta name="twitter:card" content="summary">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#141416;--ink:#f2efe8;--muted:#a7a29a;--accent:#e9c46a;--accent2:#d4a64a;--on:#1a1306;
+      --line:rgba(255,255,255,.07);--card:rgba(255,255,255,.035)}
+html{background:var(--bg)}
+body{min-height:100vh;color:var(--ink);line-height:1.6;font-size:16px;
+     background:radial-gradient(circle at 92% 0,rgba(233,196,106,.16) 0,rgba(233,196,106,.04) 32%,transparent 60%),var(--bg) fixed;
+     font-family:-apple-system,'Segoe UI',Roboto,'Noto Sans',Helvetica,sans-serif;
+     display:flex;flex-direction:column;align-items:center;padding:48px 16px 32px;overflow-x:hidden}
+main{width:100%;max-width:640px;min-width:0;flex:1}
+.hero{text-align:center;max-width:520px;margin:0 auto}
+.icon{width:128px;height:128px;border-radius:29px;box-shadow:0 16px 40px rgba(0,0,0,.6);display:block;margin:0 auto 22px}
+h1{font-size:34px;font-weight:800;letter-spacing:-.5px;line-height:1.15}
+h1 .sub{display:block;margin-top:8px;font-size:19px;font-weight:600;letter-spacing:0;color:var(--muted)}
+.kicker{margin-top:14px;font-family:Menlo,'SF Mono',Consolas,monospace;font-size:12.5px;font-weight:700;letter-spacing:4px;color:var(--accent)}
+.lead{margin:22px auto 0;font-size:17.5px;max-width:520px}
+.promise{margin-top:10px;color:var(--muted);font-size:15px}
+.stores{display:grid;gap:12px;margin:30px auto 0;max-width:340px}
+.store{display:flex;align-items:center;gap:14px;padding:12px 18px;border-radius:14px;text-align:start;text-decoration:none;
+       color:var(--ink);background:#1d1d20;border:1px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .15s,box-shadow .15s}
+.store:hover,.store:focus-visible{transform:translateY(-1px);box-shadow:0 10px 26px rgba(0,0,0,.45)}
+.store.mine{background:linear-gradient(180deg,var(--accent),var(--accent2));border-color:var(--accent);color:var(--on)}
+.store.mine small{color:rgba(0,0,0,.6)}
+.store svg{flex:none;width:28px;height:28px;fill:currentColor}
+.store small{display:block;font-size:12px;color:var(--muted);line-height:1.3}
+.store b{display:block;font-size:17px;line-height:1.3}
+.store i{display:block;font-style:normal;font-size:12px;opacity:.75}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:40px -16px 0;padding:6px 16px 14px;
+       -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 16px),transparent 100%)}
+.shots figure{flex:none;width:200px;scroll-snap-align:center}
+.shots img{width:200px;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 12px 30px rgba(0,0,0,.5);display:block}
+section{margin-top:44px}
+h2{font-size:22px;line-height:1.3;font-weight:750;margin-bottom:12px}
+h2::before{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--accent);margin-bottom:12px}
+h3{font-size:13px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--accent);margin:20px 0 8px}
+section p+p{margin-top:10px}
+ul,ol{padding-left:22px;margin:10px 0}
+li{margin:6px 0}
+li::marker{color:var(--accent)}
+a{color:var(--accent)}
+.note{color:var(--muted);font-size:14.5px;margin-top:12px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:10px 0;padding:0 18px}
+.faq summary{cursor:pointer;font-weight:650;padding:14px 0;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 0 14px;color:#d9d5cd}
+.disclaimer{margin-top:36px;padding:14px 18px;border-left:3px solid var(--accent);background:var(--card);border-radius:0 12px 12px 0;font-size:14px;color:var(--muted)}
+footer{width:100%;max-width:640px;margin-top:48px;padding-top:18px;border-top:1px solid var(--line);text-align:center;font-size:13.5px;color:var(--muted)}
+footer a{color:var(--ink)}
+footer p+p{margin-top:6px}
+@media (max-width:380px){h1{font-size:29px}.kicker{font-size:11px;letter-spacing:2px}body{padding-top:36px}}
+
+.store.soon{opacity:.55;box-shadow:none;cursor:default}
+.store.soon:hover{transform:none}
+.shots figure.wide{width:340px}
+.shots figure.wide img{width:340px;border-radius:12px}
+.lang{position:absolute;top:16px;right:16px;font-size:13.5px}
+.lang a{color:var(--muted);text-decoration:none;border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+body{position:relative}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+html[dir=rtl] .lang{right:auto;left:16px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+.store.soon{opacity:.62;box-shadow:none}
+.langs{margin-top:28px;font-size:13px;line-height:2;text-align:center}
+.langs a{margin:0 6px;text-decoration:none;color:var(--muted)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "QRcode check", "url": "https://atriaeponym.com/qrcheck/tr/", "description": "Bağlantıyı açmadan önce nereye gittiğini gösteren ve dolandırıcılık işaretlerini açıklayan QR kod okuyucu: sahte adresler, kısa bağlantılar, ödemeler.", "inLanguage": "tr", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android 8+, iOS 17+", "image": "https://atriaeponym.com/icons/qrcheck.png", "publisher": {"@type": "Organization", "name": "Atria.Eponym", "url": "https://atriaeponym.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "tr", "mainEntity": [{"@type": "Question", "name": "Bir QR kodun nereye gittiğini açmadan önce nasıl görebilirim?", "acceptedAnswer": {"@type": "Answer", "text": "QRcode check ile tarayın: adresin tamamı açıkça, gerçek sitenin adı vurgulanmış olarak görünür ve siz karar verene kadar hiçbir şey açılmaz."}}, {"@type": "Question", "name": "Sahte bir QR kodu nasıl fark ederim?", "acceptedAnswer": {"@type": "Answer", "text": "Uygulama yaygın işaretleri bildirir: bir markayı taklit eden adres, hedefini gizleyen kısa bağlantı, IP adresi, uygulama yükleyen bağlantı, değiştirilmiş ödeme kodu. Her işaret tek bir cümleyle açıklanır. Bir bağlantının güvenilir olduğunu asla söylemez: işaret bulunmaması risk olmadığı anlamına gelmez."}}, {"@type": "Question", "name": "Bir fotoğraftan QR kod okunabilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet: «Görüntüden», telefonunuzdaki bir fotoğrafta veya ekran görüntüsünde bir kodu okur. Görüntü telefonda okunur, ne kaydedilir ne gönderilir."}}, {"@type": "Question", "name": "Telefonumdan ne çıkar?", "acceptedAnswer": {"@type": "Answer", "text": "Tarama ve analiz için hiçbir şey. Yalnızca Google denetimi (Premium, varsayılan olarak kapalı), onayınızdan sonra bağlantının tam adresini aktarma sunucumuz üzerinden Google Web Risk'e gönderir. Bu durumda barındırma sağlayıcımız Cloudflare telefonunuzun IP adresini görür; bu adres asla kaydedilmez."}}, {"@type": "Question", "name": "QRcode check ne kadar?", "acceptedAnswer": {"@type": "Answer", "text": "Premium dahil her şeyin ücretsiz denemesi mağaza tarafından yönetilir: Google Play'de 14 gün, App Store'da 2 hafta. Ardından mağazanın sizin para biriminizde gösterdiği fiyattan iki aylık veya yıllık abonelik: Temel ve Premium. Taahhüt yok, istediğiniz an iptal edilebilir."}}, {"@type": "Question", "name": "Uygulama ne zaman kullanılabilir olacak?", "acceptedAnswer": {"@type": "Answer", "text": "QRcode check, Android ve iPhone için hazırlanıyor. Google Play ve App Store bağlantıları, uygulama oralarda yayınlanır yayınlanmaz bu sayfada görünecek."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atria.Eponym", "item": "https://atriaeponym.com/tr/"}, {"@type": "ListItem", "position": 2, "name": "QRcode check", "item": "https://atriaeponym.com/qrcheck/tr/"}]}</script>
+</head>
+<body>
+<nav class="ae-bar" style="display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;box-sizing:border-box;max-width:1100px;margin:0 auto;padding:12px 16px;font:600 14px/1.2 system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><a href="/tr/" style="display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(245,166,35,.14);border:1px solid rgba(245,166,35,.45);color:#F5A623;text-decoration:none"><span aria-hidden="true">&#8592;</span>Ana sayfa</a><a href="/tr/" style="display:inline-flex;align-items:center;gap:7px;color:inherit;opacity:.75;text-decoration:none;font-size:13px;letter-spacing:.02em"><img src="/icons/gecko.png" alt="" width="20" height="20" style="border-radius:50%">Atria.Eponym</a></nav>
+<main>
+<div class="hero">
+<img class="icon" src="/icons/qrcheck.png" width="128" height="128" alt="QRcode check simgesi: sarı bir vizör içinde büyüteçle incelenen beyaz bir QR kod, siyah zemin üzerinde">
+<h1>QRcode check<span class="sub">dolandırıcılığa karşı QR kod okuyucu</span></h1>
+<div class="kicker">ADRES AÇIKÇA · İŞARETLER AÇIKLANMIŞ · REKLAMSIZ</div>
+<p class="lead">QRcode check, bir kodun nereye gittiğini açmadan önce size gösteren bir QR kod okuyucu uygulamasıdır. Bir QR kodu kamerayla ya da bir fotoğraftan tarayın: adres açıkça görünür ve dolandırıcılık işaretleri açıklanır, sahte marka adreslerinden otopark makinesine yapıştırılmış sahte kodlara kadar. QR kodu kontrol edersiniz, sonra karar verirsiniz. Reklamsız, hesapsız.</p>
+<p class="promise">Reklamsız · hesapsız · Premium dahil her şeyin ücretsiz denemesi</p>
+<div class="stores">
+<div class="store soon" data-os="android" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 2.6c-.3.3-.4.7-.4 1.2v16.4c0 .5.1.9.4 1.2l9.2-9.4-9.2-9.4zm10.4 8.2 2.7-2.8L6.1 1.6c-.4-.2-.8-.3-1.1-.2l9.6 9.4zm0 2.4L5 22.6c.3.1.7 0 1.1-.2l11.2-6.4-2.7-2.8zm3.9-4.5-3.1 3.3 3.1 3.2 3.4-1.9c1-.6 1-1.5 0-2.1l-3.4-2.5z"/></svg><span><small>Yakında</small><b>Google Play</b><i>Android 8 veya üstü</i></span></div>
+<div class="store soon" data-os="ios" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.3-.1 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.5-1-2.5-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span><small>Yakında</small><b>App Store</b><i>iPhone, iOS 17 veya üstü</i></span></div>
+</div>
+</div>
+<section>
+<h2>AÇMADAN ÖNCE</h2>
+<ul>
+<li>Adresin tamamı açıkça, gerçek sitenin adı vurgulanmış olarak.</li>
+<li>Hiçbir şey kendiliğinden açılmaz: açmayı, kopyalamayı ya da tarayıcıya dönmeyi siz seçersiniz.</li>
+<li>Her işaretin bir düzeyi (Dikkat, Kontrol edin, Bilgi) ve sade bir cümlesi vardır.</li>
+<li>Kamerayla, gerekirse fenerle ya da bir görüntüden tarama.</li>
+</ul>
+</section>
+<section>
+<h2>TESPİT EDİLEN İŞARETLER</h2>
+<ul>
+<li>Bir markayı taklit eden adresler: değiştirilmiş harfler, başka bir alfabeden karakterler, gerçek sitenin önüne yerleştirilmiş marka.</li>
+<li>Hedefini gizleyen kısa bağlantılar, IP adresleri, aşırı uzun veya kodlanmış adresler.</li>
+<li>Bir işlem başlatan, bir uygulama açan ya da uygulama indiren bağlantılar.</li>
+<li>Şifrelemesiz http sayfaları, alışılmadık bağlantı noktaları, görünmez karakterler.</li>
+<li>Otopark, ceza, otoyol geçiş ücreti, kargo veya devlet sitesi çağrıştıran ama bunların bilinen bir adresi olmayan adresler.</li>
+</ul>
+</section>
+<section>
+<h2>ÖDEME, WI-FI, SMS…</h2>
+<ul>
+<li>Ödeme (EMV, UPI, Pix): beyan edilen alıcı, tutar, sağlama toplamı ve adı bankanızda kontrol etme hatırlatması.</li>
+<li>Wi-Fi: ağ, koruma, kopyalanacak parola; açık, WEP veya gizli ağlar işaretlenir.</li>
+<li>SMS ve aramalar: ücretli veya kısa numaralar işaretlenir, hazır mesaj eksiksiz gösterilir.</li>
+<li>Kişi, e-posta, konum, uygulama bağlantısı, metin: her işlemden önce tüm içerik.</li>
+</ul>
+</section>
+<section>
+<h2>GOOGLE DENETİMİ (PREMIUM)</h2>
+<ul>
+<li>İsteğe bağlı, varsayılan olarak kapalı: adres, Google Web Risk&#x27;in tehlikeli site listeleriyle karşılaştırılır.</li>
+<li>İlk denetimden önce bir ekran, telefonunuzdan neyin çıktığını size söyler. İstediğiniz an kapatılabilir.</li>
+<li>Google&#x27;ın işaretlemediği bir adres bu yüzden güvenilir değildir.</li>
+</ul>
+</section>
+<section>
+<h2>TELEFONUNUZDAN NE ÇIKAR</h2>
+<ul>
+<li>Tarama ve analiz telefonda: görüntüler ne kaydedilir ne gönderilir. Hesap, reklam, kullanım ölçümü veya geçmiş yok.</li>
+<li>Yalnızca Google denetimi, açarsanız, bağlantının adresini hiçbir şey saklamayan aktarma sunucumuz üzerinden gönderir.</li>
+</ul>
+<p><a href="/qrcheck/privacy/tr/">Gizlilik politikası</a></p>
+</section>
+<section>
+<h2>DENEME VE ABONELİKLER</h2>
+<ul>
+<li>Premium dahil her şeyin ücretsiz denemesi: 14 gün, Google Play tarafından yönetilir, yeni aboneler için.</li>
+<li>Premium dahil her şeyin ücretsiz denemesi: 2 hafta, App Store tarafından yönetilir, yeni aboneler için.</li>
+<li>Ardından Temel (telefonda yapılan tüm denetimler) veya Premium (Temel ve Google denetimi), aylık ya da yıllık.</li>
+<li>Abonelik olmadan uygulama, tarama dahil kilitlenir.</li>
+<li>Kabul ederseniz, deneme bitmeden 2 gün önce bir bildirim sizi uyarır.</li>
+<li>Abonelik, ödenen dönemi kapsar. Google denetimi, değişebilen veya durabilen üçüncü taraf bir hizmete (Google Web Risk) bağlıdır.</li>
+</ul>
+<p class="note">Gösterge niteliğinde analiz: uygulama şüpheli görüneni işaretler; bir bağlantının güvenilir olduğunu söyleyemez. QR Code, DENSO WAVE INCORPORATED&#x27;in tescilli markasıdır. <a href="/qrcheck/terms/tr/">Satış koşulları</a></p>
+</section>
+<section class="faq">
+<h2>SIK SORULAN SORULAR</h2>
+<details><summary>Bir QR kodun nereye gittiğini açmadan önce nasıl görebilirim?</summary><p>QRcode check ile tarayın: adresin tamamı açıkça, gerçek sitenin adı vurgulanmış olarak görünür ve siz karar verene kadar hiçbir şey açılmaz.</p></details>
+<details><summary>Sahte bir QR kodu nasıl fark ederim?</summary><p>Uygulama yaygın işaretleri bildirir: bir markayı taklit eden adres, hedefini gizleyen kısa bağlantı, IP adresi, uygulama yükleyen bağlantı, değiştirilmiş ödeme kodu. Her işaret tek bir cümleyle açıklanır. Bir bağlantının güvenilir olduğunu asla söylemez: işaret bulunmaması risk olmadığı anlamına gelmez.</p></details>
+<details><summary>Bir fotoğraftan QR kod okunabilir mi?</summary><p>Evet: «Görüntüden», telefonunuzdaki bir fotoğrafta veya ekran görüntüsünde bir kodu okur. Görüntü telefonda okunur, ne kaydedilir ne gönderilir.</p></details>
+<details><summary>Telefonumdan ne çıkar?</summary><p>Tarama ve analiz için hiçbir şey. Yalnızca Google denetimi (Premium, varsayılan olarak kapalı), onayınızdan sonra bağlantının tam adresini aktarma sunucumuz üzerinden Google Web Risk&#x27;e gönderir. Bu durumda barındırma sağlayıcımız Cloudflare telefonunuzun IP adresini görür; bu adres asla kaydedilmez.</p></details>
+<details><summary>QRcode check ne kadar?</summary><p>Premium dahil her şeyin ücretsiz denemesi mağaza tarafından yönetilir: Google Play&#x27;de 14 gün, App Store&#x27;da 2 hafta. Ardından mağazanın sizin para biriminizde gösterdiği fiyattan iki aylık veya yıllık abonelik: Temel ve Premium. Taahhüt yok, istediğiniz an iptal edilebilir.</p></details>
+<details><summary>Uygulama ne zaman kullanılabilir olacak?</summary><p>QRcode check, Android ve iPhone için hazırlanıyor. Google Play ve App Store bağlantıları, uygulama oralarda yayınlanır yayınlanmaz bu sayfada görünecek.</p></details>
+</section>
+<div class="langs"><nav aria-label="Diğer diller"><a href="/qrcheck/" hreflang="fr" lang="fr">Français</a> <a href="/qrcheck/en/" hreflang="en" lang="en">English</a> <a href="/qrcheck/de/" hreflang="de" lang="de">Deutsch</a> <a href="/qrcheck/es/" hreflang="es" lang="es">Español</a> <a href="/qrcheck/it/" hreflang="it" lang="it">Italiano</a> <a href="/qrcheck/pt/" hreflang="pt-PT" lang="pt-PT">Português</a> <a href="/qrcheck/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> <a href="/qrcheck/nl/" hreflang="nl" lang="nl">Nederlands</a> <a href="/qrcheck/sv/" hreflang="sv" lang="sv">Svenska</a> <a href="/qrcheck/nb/" hreflang="nb" lang="nb">Norsk bokmål</a> <a href="/qrcheck/fi/" hreflang="fi" lang="fi">Suomi</a> <a href="/qrcheck/pl/" hreflang="pl" lang="pl">Polski</a> <a href="/qrcheck/el/" hreflang="el" lang="el">Ελληνικά</a> <a href="/qrcheck/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/qrcheck/uk/" hreflang="uk" lang="uk">Українська</a> <a href="/qrcheck/ar/" hreflang="ar" lang="ar">العربية</a> <a href="/qrcheck/he/" hreflang="he" lang="he">עברית</a> <a href="/qrcheck/fa/" hreflang="fa" lang="fa">فارسی</a> <a href="/qrcheck/ur/" hreflang="ur" lang="ur">اردو</a> <a href="/qrcheck/hi/" hreflang="hi" lang="hi">हिन्दी</a> <a href="/qrcheck/bn/" hreflang="bn" lang="bn">বাংলা</a> <a href="/qrcheck/th/" hreflang="th" lang="th">ไทย</a> <a href="/qrcheck/vi/" hreflang="vi" lang="vi">Tiếng Việt</a> <a href="/qrcheck/id/" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="/qrcheck/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/qrcheck/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/qrcheck/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav></div>
+</main>
+<footer>
+<p><a href="/tr/">Tüm uygulamalar</a> · <a href="/qrcheck/privacy/tr/">Gizlilik politikası</a> · <a href="/qrcheck/terms/tr/">Satış koşulları</a></p>
+<p>Atria.Eponym, Fransa&#x27;da yerleşik bağımsız geliştirici · <a href="mailto:atria.eponym@gmail.com"><bdi>atria.eponym@gmail.com</bdi></a></p>
+</footer>
+</body>
+</html>

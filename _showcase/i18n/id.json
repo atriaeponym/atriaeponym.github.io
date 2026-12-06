@@ -185,6 +185,16 @@
         "12 kompetisi"
       ],
       "tagline": "Prediksi sepak bola bersama teman: buat grup, setiap orang mengisi skornya, peringkat dihitung otomatis. Tanpa iklan, tanpa akun."
+    },
+    "qrcheck": {
+      "tagline": "Lihat ke mana kode QR mengarah sebelum membukanya, dengan tanda-tanda penipuan yang dijelaskan dengan jelas. Tanpa iklan, tanpa akun.",
+      "features": [
+        "Alamat jelas lebih dulu",
+        "Tanda penipuan dijelaskan",
+        "Pembayaran, Wi-Fi, SMS",
+        "Analisis di ponsel",
+        "28 bahasa"
+      ]
     }
   }
 }

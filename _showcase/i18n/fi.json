@@ -185,6 +185,16 @@
         "12 kilpailua"
       ],
       "tagline": "Jalkapalloveikkaukset kavereiden kesken: luokaa ryhmä, jokainen veikkaa tulokset, sijoitukset lasketaan automaattisesti. Ei mainoksia, ei tiliä."
+    },
+    "qrcheck": {
+      "tagline": "Näe, mihin QR-koodi johtaa ennen avaamista, ja huijauksen merkit selkeästi selitettyinä. Ei mainoksia, ei tiliä.",
+      "features": [
+        "Osoite selkeästi ensin",
+        "Huijauksen merkit selitetty",
+        "Maksu, wifi, tekstiviesti",
+        "Analyysi puhelimessa",
+        "28 kieltä"
+      ]
     }
   }
 }

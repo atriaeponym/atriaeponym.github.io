@@ -120,3 +120,8 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - Football predictions among friends: create a group, everyone calls their scores, the ranking works itself out. No ads, no account.
 - FR : Pronostics de foot entre amis : créez un groupe, chacun donne ses scores, le classement se calcule tout seul. Sans publicité, sans compte.
 - Page: https://atriaeponym.com/pronogoooal/
+
+### QRcode check
+- See where a QR code leads before you open it, with the signs of a scam explained in plain words. No ads, no account.
+- FR : Voyez où mène un QR code avant de l'ouvrir, avec les signes d'arnaque expliqués en clair. Sans publicité, sans compte.
+- Page: https://atriaeponym.com/qrcheck/

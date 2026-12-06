@@ -185,6 +185,16 @@
         "12 competições"
       ],
       "tagline": "Palpites de futebol entre amigos: crie um grupo, cada um dá seus placares e o ranking se calcula sozinho. Sem anúncios, sem conta."
+    },
+    "qrcheck": {
+      "tagline": "Veja aonde leva um QR code antes de abri-lo, com os sinais de golpe explicados com clareza. Sem anúncios, sem conta.",
+      "features": [
+        "Endereço por extenso antes de abrir",
+        "Sinais de golpe explicados",
+        "Pagamento, Wi-Fi, SMS",
+        "Análise no celular",
+        "28 idiomas"
+      ]
     }
   }
 }

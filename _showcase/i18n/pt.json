@@ -185,6 +185,16 @@
         "12 competições"
       ],
       "tagline": "Prognósticos de futebol entre amigos: crie um grupo, cada um dá os seus resultados, a classificação calcula-se sozinha. Sem publicidade, sem conta."
+    },
+    "qrcheck": {
+      "tagline": "Veja para onde leva um código QR antes de o abrir, com os sinais de burla explicados com clareza. Sem publicidade, sem conta.",
+      "features": [
+        "Endereço por extenso antes de abrir",
+        "Sinais de burla explicados",
+        "Pagamento, Wi-Fi, SMS",
+        "Análise no telemóvel",
+        "28 línguas"
+      ]
     }
   }
 }

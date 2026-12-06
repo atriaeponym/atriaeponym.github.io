@@ -185,6 +185,16 @@
         "12 competiciones"
       ],
       "tagline": "Pronósticos de fútbol entre amigos: cree un grupo, cada uno da sus resultados y la clasificación se calcula sola. Sin publicidad, sin cuenta."
+    },
+    "qrcheck": {
+      "tagline": "Vea adónde lleva un código QR antes de abrirlo, con las señales de estafa explicadas con claridad. Sin publicidad, sin cuenta.",
+      "features": [
+        "La dirección antes de abrir",
+        "Señales de estafa explicadas",
+        "Pago, Wi-Fi, SMS",
+        "Análisis en el teléfono",
+        "28 idiomas"
+      ]
     }
   }
 }

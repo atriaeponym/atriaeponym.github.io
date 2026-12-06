@@ -46,7 +46,8 @@ CATEGORY = {"familypocket": "FinanceApplication", "speedgps": "TravelApplication
             "stockcockpit": "FinanceApplication", "soundcatch": "MultimediaApplication",
             "diapo": "MultimediaApplication", "phototheque": "MultimediaApplication", "impostorshield": "SecurityApplication",
             "assistantretraite": "FinanceApplication", "squashcall": "SportsApplication", "carburant": "TravelApplication", "fxy": "EducationalApplication",
-            "yaplusdlait": "LifestyleApplication", "pronogoooal": "SportsApplication"}
+            "yaplusdlait": "LifestyleApplication", "pronogoooal": "SportsApplication",
+            "qrcheck": "UtilitiesApplication"}
 PLATFORMS = ("android", "iphone", "mac")
 # Flag shown for each site language in the languages tile (official flag-icons 7.2.3 SVGs, MIT, in icons/flags/)
 FLAG = {"en": "gb", "fr": "fr", "de": "de", "es": "es", "it": "it", "pt": "pt", "pt-br": "br", "nl": "nl", "sv": "se",

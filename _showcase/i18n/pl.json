@@ -185,6 +185,16 @@
         "12 rozgrywek"
       ],
       "tagline": "Typowanie wyników piłkarskich ze znajomymi: grupa, typy każdego, ranking obliczany automatycznie. Bez reklam, bez konta."
+    },
+    "qrcheck": {
+      "tagline": "Proszę zobaczyć, dokąd prowadzi kod QR, zanim się go otworzy, z jasno wyjaśnionymi oznakami oszustwa. Bez reklam, bez konta.",
+      "features": [
+        "Adres jawnie przed otwarciem",
+        "Wyjaśnione oznaki oszustwa",
+        "Płatność, Wi-Fi, SMS",
+        "Analiza w telefonie",
+        "28 języków"
+      ]
     }
   }
 }

@@ -185,6 +185,16 @@
         "12 competities"
       ],
       "tagline": "Voetbalvoorspellingen onder vrienden: maak een groep, iedereen voorspelt de uitslagen, de ranglijst rekent zichzelf uit. Geen reclame, geen account."
+    },
+    "qrcheck": {
+      "tagline": "Zie waar een QR-code heengaat voordat u hem opent, met tekenen van oplichting helder uitgelegd. Zonder reclame, zonder account.",
+      "features": [
+        "Adres leesbaar vooraf",
+        "Tekenen van oplichting uitgelegd",
+        "Betaling, wifi, sms",
+        "Analyse op de telefoon",
+        "28 talen"
+      ]
     }
   }
 }

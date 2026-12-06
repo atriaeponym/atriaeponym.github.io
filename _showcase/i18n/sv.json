@@ -185,6 +185,16 @@
         "12 turneringar"
       ],
       "tagline": "Fotbollstips bland vänner: skapa en grupp, alla lämnar sina resultat och ställningen räknas ut av sig själv. Utan reklam, utan konto."
+    },
+    "qrcheck": {
+      "tagline": "Se vart en QR-kod leder innan du öppnar den, med tecken på bedrägeri förklarade i klartext. Ingen reklam, inget konto.",
+      "features": [
+        "Adressen i klartext först",
+        "Bedrägeritecken förklarade",
+        "Betalning, wifi, SMS",
+        "Analys i telefonen",
+        "28 språk"
+      ]
     }
   }
 }

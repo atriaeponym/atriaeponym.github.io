@@ -185,6 +185,16 @@
         "12 turneringer"
       ],
       "tagline": "Fotballtips blant venner: opprett en gruppe, alle leverer resultatene sine, og stillingen regnes ut av seg selv. Uten reklame, uten konto."
+    },
+    "qrcheck": {
+      "tagline": "Se hvor en QR-kode leder før du åpner den, med tegn på svindel forklart i klartekst. Ingen reklame, ingen konto.",
+      "features": [
+        "Adressen i klartekst først",
+        "Svindeltegn forklart",
+        "Betaling, wifi, SMS",
+        "Analyse på telefonen",
+        "28 språk"
+      ]
     }
   }
 }

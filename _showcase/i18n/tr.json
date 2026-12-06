@@ -185,6 +185,16 @@
         "12 turnuva"
       ],
       "tagline": "Arkadaşlar arasında futbol tahminleri: grup kurun, herkes skorlarını girsin, sıralama kendiliğinden hesaplanır. Reklam yok, hesap yok."
+    },
+    "qrcheck": {
+      "tagline": "Bir QR kodun nereye gittiğini açmadan önce görün, dolandırıcılık işaretleri açıkça açıklanmış olarak. Reklamsız, hesapsız.",
+      "features": [
+        "Önce açıkça adres",
+        "Dolandırıcılık işaretleri açıklanır",
+        "Ödeme, Wi-Fi, SMS",
+        "Telefonda analiz",
+        "28 dil"
+      ]
     }
   }
 }

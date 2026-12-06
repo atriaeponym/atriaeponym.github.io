@@ -899,6 +899,51 @@
           "url": "pronogoooal/privacy/"
         }
       ]
+    },
+    {
+      "id": "qrcheck",
+      "name": "QRcode check",
+      "icon": "icons/qrcheck.png",
+      "tagline": {
+        "fr": "Voyez où mène un QR code avant de l'ouvrir, avec les signes d'arnaque expliqués en clair. Sans publicité, sans compte.",
+        "en": "See where a QR code leads before you open it, with the signs of a scam explained in plain words. No ads, no account."
+      },
+      "features": {
+        "fr": [
+          "Adresse en clair avant d'ouvrir",
+          "Signes d'arnaque expliqués",
+          "Paiement, Wi-Fi, SMS",
+          "Analyse sur le téléphone",
+          "28 langues"
+        ],
+        "en": [
+          "Address in plain words first",
+          "Scam signs explained",
+          "Payment, Wi-Fi, SMS",
+          "Analysis on the phone",
+          "28 languages"
+        ]
+      },
+      "more_features": false,
+      "paid": true,
+      "platforms": [
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "soon"
+        },
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "soon"
+        }
+      ],
+      "more": "qrcheck/",
+      "privacy": [
+        {
+          "url": "qrcheck/privacy/"
+        }
+      ]
     }
   ]
 }
