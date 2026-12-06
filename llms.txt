@@ -94,6 +94,7 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - The cheapest fuel around you or along your route, with the date of every price. No ads, no account.
 - FR : Le carburant le moins cher autour de vous ou sur votre trajet, avec la date de chaque prix. Sans publicité, sans compte.
 - App Store (iPhone): https://apps.apple.com/fr/app/id6836313271
+- Google Play (Android): https://play.google.com/store/apps/details?id=com.atriaeponym.carburant
 - Page: https://atriaeponym.com/carburant/
 
 ### Y'a plus d'lait !
