@@ -387,7 +387,8 @@
         {
           "platform": "iphone",
           "channel": "appstore",
-          "status": "soon"
+          "status": "live",
+          "url": "https://apps.apple.com/app/id6825065004"
         }
       ],
       "privacy": [
