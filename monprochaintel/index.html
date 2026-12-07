@@ -90,7 +90,7 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 :lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Mon prochain tél", "url": "https://atriaeponym.com/monprochaintel/", "description": "Application en préparation : le prix total d'un smartphone neuf ou reconditionné chez les vendeurs lus, livraison comprise, avec l'heure de chaque prix.", "applicationCategory": "ShoppingApplication", "operatingSystem": "Android, iOS, macOS, Windows", "inLanguage": "fr", "author": {"@type": "Organization", "name": "Atria.Eponym", "url": "https://atriaeponym.com/"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "Quand l'application sera-t-elle disponible ?", "acceptedAnswer": {"@type": "Answer", "text": "Elle est en préparation. La date de sortie et les liens vers les boutiques seront publiés sur cette page."}}, {"@type": "Question", "name": "Quels vendeurs l'application lira-t-elle ?", "acceptedAnswer": {"@type": "Answer", "text": "Ceux qui fournissent leurs prix par un programme d'affiliation ou une interface autorisée. La liste sera publiée dans l'application et sur cette page ; elle ne couvre pas tous les vendeurs."}}, {"@type": "Question", "name": "Les prix seront-ils à jour ?", "acceptedAnswer": {"@type": "Answer", "text": "Ils seront aussi récents que les flux des vendeurs, mis à jour plusieurs fois par jour pour la plupart. Chaque prix affichera son heure de mise à jour."}}, {"@type": "Question", "name": "Les vendeurs paient-ils pour être mieux classés ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Le classement se fera par prix total, livraison comprise. Les liens partenaires peuvent rapporter une commission à Atria.Eponym, sans aucun effet sur le classement."}}, {"@type": "Question", "name": "Faudra-t-il créer un compte ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Aucun compte n'est prévu. Les alertes passeront par un identifiant de notification anonyme."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "Quand l'application sera-t-elle disponible ?", "acceptedAnswer": {"@type": "Answer", "text": "Elle est en préparation. La date de sortie et les liens vers les boutiques seront publiés sur cette page."}}, {"@type": "Question", "name": "Quels vendeurs l'application lira-t-elle ?", "acceptedAnswer": {"@type": "Answer", "text": "Ceux dont les pages produits publiques peuvent être lues dans le respect de leurs règles. La liste sera publiée dans l'application et sur cette page ; elle ne couvre pas tous les vendeurs."}}, {"@type": "Question", "name": "Les prix seront-ils à jour ?", "acceptedAnswer": {"@type": "Answer", "text": "Chaque page est relue une fois par jour, et chaque prix affichera son heure de lecture. Un prix de plus de trois jours n'est jamais présenté comme le meilleur."}}, {"@type": "Question", "name": "Les vendeurs paient-ils pour être mieux classés ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Le classement se fera par prix total, livraison comprise. Aucun vendeur ne paie Atria.Eponym, ni pour son rang, ni pour les clics."}}, {"@type": "Question", "name": "Faudra-t-il créer un compte ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Aucun compte n'est prévu. Les alertes passeront par un identifiant de notification anonyme."}}]}</script>
 </head>
 <body>
 <nav class="ae-bar" style="display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;box-sizing:border-box;max-width:1100px;margin:0 auto;padding:12px 16px;font:600 14px/1.2 system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><a href="/fr/" style="display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(245,166,35,.14);border:1px solid rgba(245,166,35,.45);color:#F5A623;text-decoration:none"><span aria-hidden="true">&#8592;</span>Accueil</a><a href="/fr/" style="display:inline-flex;align-items:center;gap:7px;color:inherit;opacity:.75;text-decoration:none;font-size:13px;letter-spacing:.02em"><img src="/icons/gecko.png" alt="" width="20" height="20" style="border-radius:50%">Atria.Eponym</a></nav>
@@ -116,17 +116,17 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 <section>
 <h2>D&#x27;OÙ VIENDRONT LES PRIX</h2>
 <ul>
-<li>Des flux de prix fournis par les vendeurs eux-mêmes, via leurs programmes d&#x27;affiliation (réseaux comme Awin ou Kelkoo).</li>
-<li>Aucune lecture automatique des sites des vendeurs depuis nos serveurs.</li>
+<li>Les pages produits publiques des vendeurs, lues une fois par jour par notre serveur, lentement et dans le respect des règles que chaque site publie pour les robots (robots.txt).</li>
+<li>Un vendeur dont le site refuse cette lecture n&#x27;est pas lu : ses prix ne sont jamais inventés.</li>
 <li>Chaque prix affichera son vendeur, sa source et son heure de mise à jour.</li>
 <li>La liste des vendeurs lus sera publiée : elle ne couvre pas tous les vendeurs.</li>
 </ul>
 </section>
 <section>
-<h2>CLASSEMENT ET LIENS PARTENAIRES</h2>
+<h2>CLASSEMENT ET LIENS</h2>
 <ul>
 <li>Les offres seront classées par prix total, livraison comprise, et par rien d&#x27;autre.</li>
-<li>Les liens vers les vendeurs seront des liens partenaires : quand un achat suit un clic, Atria.Eponym peut toucher une commission du vendeur. Elle ne change jamais le classement.</li>
+<li>Chaque lien ouvre directement la page du produit chez le vendeur, sans intermédiaire ni commission.</li>
 <li>Aucune place payée, aucune publicité.</li>
 </ul>
 </section>
@@ -149,9 +149,9 @@ html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic
 <section class="faq">
 <h2>QUESTIONS FRÉQUENTES</h2>
 <details><summary>Quand l&#x27;application sera-t-elle disponible ?</summary><p>Elle est en préparation. La date de sortie et les liens vers les boutiques seront publiés sur cette page.</p></details>
-<details><summary>Quels vendeurs l&#x27;application lira-t-elle ?</summary><p>Ceux qui fournissent leurs prix par un programme d&#x27;affiliation ou une interface autorisée. La liste sera publiée dans l&#x27;application et sur cette page ; elle ne couvre pas tous les vendeurs.</p></details>
-<details><summary>Les prix seront-ils à jour ?</summary><p>Ils seront aussi récents que les flux des vendeurs, mis à jour plusieurs fois par jour pour la plupart. Chaque prix affichera son heure de mise à jour.</p></details>
-<details><summary>Les vendeurs paient-ils pour être mieux classés ?</summary><p>Non. Le classement se fera par prix total, livraison comprise. Les liens partenaires peuvent rapporter une commission à Atria.Eponym, sans aucun effet sur le classement.</p></details>
+<details><summary>Quels vendeurs l&#x27;application lira-t-elle ?</summary><p>Ceux dont les pages produits publiques peuvent être lues dans le respect de leurs règles. La liste sera publiée dans l&#x27;application et sur cette page ; elle ne couvre pas tous les vendeurs.</p></details>
+<details><summary>Les prix seront-ils à jour ?</summary><p>Chaque page est relue une fois par jour, et chaque prix affichera son heure de lecture. Un prix de plus de trois jours n&#x27;est jamais présenté comme le meilleur.</p></details>
+<details><summary>Les vendeurs paient-ils pour être mieux classés ?</summary><p>Non. Le classement se fera par prix total, livraison comprise. Aucun vendeur ne paie Atria.Eponym, ni pour son rang, ni pour les clics.</p></details>
 <details><summary>Faudra-t-il créer un compte ?</summary><p>Non. Aucun compte n&#x27;est prévu. Les alertes passeront par un identifiant de notification anonyme.</p></details>
 </section>
 </main>
