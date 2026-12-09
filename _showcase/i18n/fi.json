@@ -195,6 +195,15 @@
         "Analyysi puhelimessa",
         "28 kieltä"
       ]
+    },
+    "monprochaintel": {
+      "tagline": "Älypuhelimen kokonaishinta toimituksineen.",
+      "features": [
+        "Kokonaishinta toimituksineen",
+        "Uusi ja kunnostettu",
+        "Päivätyt hinnat lähteineen",
+        "Omat kauppanne"
+      ]
     }
   }
 }

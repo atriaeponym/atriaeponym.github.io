@@ -195,6 +195,15 @@
         "Analyse auf dem Telefon",
         "28 Sprachen"
       ]
+    },
+    "monprochaintel": {
+      "tagline": "Der Gesamtpreis eines Smartphones, inklusive Versand.",
+      "features": [
+        "Gesamtpreis inkl. Versand",
+        "Neu und generalüberholt",
+        "Preise mit Datum und Quelle",
+        "Ihre Händler"
+      ]
     }
   }
 }

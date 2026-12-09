@@ -195,6 +195,15 @@
         "Analys i telefonen",
         "28 språk"
       ]
+    },
+    "monprochaintel": {
+      "tagline": "Totalpriset för en smartphone, frakt inräknad.",
+      "features": [
+        "Totalpris, frakt inräknad",
+        "Ny och renoverad",
+        "Daterade priser med källa",
+        "Dina butiker"
+      ]
     }
   }
 }

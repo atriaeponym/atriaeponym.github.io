@@ -195,6 +195,15 @@
         "Análisis en el teléfono",
         "28 idiomas"
       ]
+    },
+    "monprochaintel": {
+      "tagline": "El precio total de un smartphone, con envío incluido.",
+      "features": [
+        "Precio total, envío incluido",
+        "Nuevo y reacondicionado",
+        "Precios con fecha y fuente",
+        "Sus tiendas"
+      ]
     }
   }
 }

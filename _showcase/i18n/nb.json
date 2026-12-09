@@ -195,6 +195,15 @@
         "Analyse på telefonen",
         "28 språk"
       ]
+    },
+    "monprochaintel": {
+      "tagline": "Totalprisen for en smarttelefon, frakt inkludert.",
+      "features": [
+        "Totalpris, frakt inkludert",
+        "Ny og fornyet",
+        "Daterte priser med kilde",
+        "Dine butikker"
+      ]
     }
   }
 }

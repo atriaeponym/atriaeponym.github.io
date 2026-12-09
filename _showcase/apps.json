@@ -945,6 +945,49 @@
           "url": "qrcheck/privacy/"
         }
       ]
+    },
+    {
+      "id": "monprochaintel",
+      "name": "Mon prochain tél",
+      "icon": "icons/monprochaintel.png",
+      "tagline": {
+        "fr": "Le prix total d'un smartphone, livraison comprise. Sans compte, sans publicité.",
+        "en": "The total price of a smartphone, delivery included. No account, no ads."
+      },
+      "features": {
+        "fr": [
+          "Prix total, livraison comprise",
+          "Neuf et reconditionné",
+          "Prix datés et sourcés",
+          "Vos enseignes"
+        ],
+        "en": [
+          "Total price, delivery included",
+          "New and refurbished",
+          "Dated, sourced prices",
+          "Your retailers"
+        ]
+      },
+      "more_features": false,
+      "paid": true,
+      "platforms": [
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "soon"
+        },
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "soon"
+        }
+      ],
+      "more": "monprochaintel/",
+      "privacy": [
+        {
+          "url": "monprochaintel/privacy/"
+        }
+      ]
     }
   ]
 }

@@ -195,6 +195,15 @@
         "Analyse op de telefoon",
         "28 talen"
       ]
+    },
+    "monprochaintel": {
+      "tagline": "De totaalprijs van een smartphone, inclusief verzending.",
+      "features": [
+        "Totaalprijs, incl. verzending",
+        "Nieuw en refurbished",
+        "Gedateerde prijzen met bron",
+        "Uw winkels"
+      ]
     }
   }
 }

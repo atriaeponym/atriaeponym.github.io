@@ -195,6 +195,15 @@
         "Análise no celular",
         "28 idiomas"
       ]
+    },
+    "monprochaintel": {
+      "tagline": "O preço total de um smartphone, com frete incluído.",
+      "features": [
+        "Preço total, frete incluído",
+        "Novo e recondicionado",
+        "Preços com data e fonte",
+        "Suas lojas"
+      ]
     }
   }
 }

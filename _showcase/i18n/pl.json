@@ -195,6 +195,15 @@
         "Analiza w telefonie",
         "28 języków"
       ]
+    },
+    "monprochaintel": {
+      "tagline": "Cena całkowita smartfona, z dostawą.",
+      "features": [
+        "Cena całkowita z dostawą",
+        "Nowe i odnowione",
+        "Ceny z datą i źródłem",
+        "Wybrane sklepy"
+      ]
     }
   }
 }

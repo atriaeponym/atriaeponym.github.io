@@ -195,6 +195,15 @@
         "Telefonda analiz",
         "28 dil"
       ]
+    },
+    "monprochaintel": {
+      "tagline": "Bir akıllı telefonun kargo dahil toplam fiyatı.",
+      "features": [
+        "Kargo dahil toplam fiyat",
+        "Sıfır ve yenilenmiş",
+        "Tarihli ve kaynaklı fiyatlar",
+        "Mağazalarınız"
+      ]
     }
   }
 }
