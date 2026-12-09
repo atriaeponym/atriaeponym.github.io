@@ -4,18 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Conditions de vente — Y'a plus d'lait !</title>
+<link rel="icon" href="../icon.png">
 <style>
   :root { --page: #FAFAF8; --ink: #111; --muted: #666; --line: #e6e6e2; }
   @media (prefers-color-scheme: dark) { :root { --page: #111; --ink: #F4F4F2; --muted: #9a9a96; --line: #2c2c2c; } }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 48px; }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.6 -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px 16px 48px; }
   h1 { font-size: 26px; line-height: 1.25; margin: 0 0 6px; }
-  h2 { font-size: 18px; margin: 28px 0 6px; }
-  p, li { color: var(--ink); }
+  h2 { font-size: 18px; margin: 26px 0 6px; }
+  p, li { margin: 0 0 10px; overflow-wrap: anywhere; }
+  a { color: var(--ink); }
   .muted { color: var(--muted); font-size: 14px; }
-  nav { margin-bottom: 20px; font-size: 14px; }
-  nav a { color: var(--ink); }
+  nav { display: flex; justify-content: flex-end; margin-bottom: 18px; }
+  select { font: inherit; font-size: 14px; color: var(--ink); background: var(--page); border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; max-width: 100%; }
   section[hidden] { display: none; }
   footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 </style>
@@ -23,77 +25,617 @@
 </head>
 <body>
 <main>
-  <nav><a href="#fr" id="to-fr">Français</a> · <a href="#en" id="to-en">English</a></nav>
-
-  <section id="fr" lang="fr">
-    <h1>Conditions de vente de l'abonnement Famille</h1>
-    <p class="muted">Application « Y'a plus d'lait ! » · Mises à jour le 18 novembre 2026</p>
-
+  <nav><select id="lang" aria-label="Language / Langue">
+    <option value="fr">Français</option>
+    <option value="en">English</option>
+    <option value="de">Deutsch</option>
+    <option value="es">Español</option>
+    <option value="it">Italiano</option>
+    <option value="pt">Português (Portugal)</option>
+    <option value="pt-BR">Português (Brasil)</option>
+    <option value="nl">Nederlands</option>
+    <option value="sv">Svenska</option>
+    <option value="nb">Norsk bokmål</option>
+    <option value="fi">Suomi</option>
+    <option value="pl">Polski</option>
+    <option value="el">Ελληνικά</option>
+    <option value="tr">Türkçe</option>
+    <option value="ru">Русский</option>
+    <option value="uk">Українська</option>
+    <option value="ar">العربية</option>
+    <option value="he">עברית</option>
+    <option value="fa">فارسی</option>
+    <option value="ur">اردو</option>
+    <option value="hi">हिन्दी</option>
+    <option value="bn">বাংলা</option>
+    <option value="th">ไทย</option>
+    <option value="vi">Tiếng Việt</option>
+    <option value="id">Bahasa Indonesia</option>
+    <option value="ja">日本語</option>
+    <option value="ko">한국어</option>
+    <option value="zh">简体中文</option>
+  </select></nav>
+  <section id="l-fr" lang="fr" data-title="Conditions de vente de l&#x27;abonnement Plus — Y&#x27;a plus d&#x27;lait !" hidden>
+    <h1>Conditions de vente de l&#x27;abonnement Plus</h1>
+    <p class="muted">Y&#x27;a plus d&#x27;lait ! · Mises à jour le 9 décembre 2026</p>
     <h2>Ce qui est gratuit</h2>
-    <p>La liste de courses partagée entre les membres d'une famille est gratuite, avec ou sans abonnement : ajouter, cocher, voir qui a demandé quoi, inviter sa famille.</p>
-
-    <h2>Ce que donne l'abonnement</h2>
-    <p>L'abonnement Famille ajoute, pour toute la famille (12 personnes au plus) : les listes spéciales, les magasins et l'ordre de leurs rayons, les habitués qui reviennent seuls sur la liste, et les menus de la semaine. Il les donne <strong>pour la période payée</strong> ; Atria.Eponym maintient l'application en état de marche pendant cette période, sans engagement au-delà.</p>
-
+    <p>La liste de courses partagée entre les membres d&#x27;une famille est gratuite, avec ou sans abonnement : ajouter, cocher, voir qui a demandé quoi, inviter sa famille.</p>
+    <h2>Ce que donne l&#x27;abonnement</h2>
+    <p>L&#x27;abonnement Plus ajoute, pour toute la famille (12 personnes au plus) :</p>
+    <ul><li><strong>Listes spéciales</strong> : Une liste à part pour une fête ou les vacances, sans la mélanger à celle de la maison.</li><li><strong>Mes magasins et leurs rayons</strong> : La liste suit l&#x27;ordre des rayons de votre magasin.</li><li><strong>Les habitués qui reviennent seuls</strong> : L&#x27;appli repère ce que vous achetez régulièrement et vous le propose au bon moment.</li><li><strong>Les menus de la semaine</strong> : Prévoyez les repas et mettez leurs ingrédients sur la liste d&#x27;un geste.</li></ul>
+    <p>Il les donne pour la période payée ; Atria.Eponym maintient l&#x27;application en état de marche pendant cette période, sans engagement au-delà.</p>
     <h2>Prix, essai et renouvellement</h2>
-    <ul>
-      <li>9,99 € par an (prix en France, toutes taxes comprises ; le store affiche le prix de votre pays avant l'achat).</li>
-      <li>14 jours d'essai gratuit pour qui ne l'a jamais eu. Si vous résiliez pendant l'essai, rien n'est prélevé.</li>
-      <li>Sinon, le prix est prélevé à la fin de l'essai, puis renouvelé automatiquement chaque année.</li>
-      <li>Une seule personne paie ; tous les membres de la famille en profitent tant que son abonnement court.</li>
-    </ul>
-
+    <ul><li>9,99 € par an (prix en France, toutes taxes comprises ; le store affiche le prix de votre pays avant l&#x27;achat).</li><li>14 jours d&#x27;essai gratuit pour qui ne l&#x27;a jamais eu. Si vous résiliez pendant l&#x27;essai, rien n&#x27;est prélevé.</li><li>Sinon, le prix est prélevé à la fin de l&#x27;essai, puis renouvelé automatiquement chaque année.</li><li>Une seule personne paie ; tous les membres de la famille en profitent tant que son abonnement court.</li></ul>
     <h2>Sans engagement</h2>
-    <p>Résiliable à tout moment, sans frais, dans les abonnements de Google Play ou de l'App Store (le bouton « Gérer / résilier mon abonnement » de l'onglet Famille y mène). L'accès reste ouvert jusqu'à la fin de la période déjà payée, qui n'est pas remboursée automatiquement. Les paiements et les remboursements passent par le store où l'abonnement a été pris (Google Play ou l'App Store), selon ses propres règles.</p>
-
-    <h2>Ce qui ne dépend pas d'Atria.Eponym</h2>
-    <p>La synchronisation de la liste entre les téléphones passe par un serveur hébergé en Europe chez un prestataire. Les stores, les réseaux et ce prestataire peuvent changer leurs conditions ou connaître des interruptions : Atria.Eponym ne le garantit pas.</p>
-
-    <h2>Éditeur</h2>
+    <p>Résiliable à tout moment, sans frais, dans vos abonnements Google Play ou App Store (le bouton « Gérer / résilier mon abonnement » de l&#x27;application y mène). L&#x27;accès reste ouvert jusqu&#x27;à la fin de la période déjà payée, qui n&#x27;est pas remboursée automatiquement. Les paiements et les remboursements passent par le store où l&#x27;abonnement a été pris (Google Play ou l&#x27;App Store), selon ses propres règles.</p>
+    <h2>Sources et limites</h2>
+    <p>Y&#x27;a plus d&#x27;lait ! n&#x27;a pas de source extérieure : la liste ne contient que ce que les membres de votre famille y écrivent. Elle passe d&#x27;un téléphone à l&#x27;autre par un serveur hébergé en Europe ; sans réseau, l&#x27;application l&#x27;indique et vos changements partent au retour du réseau.</p>
+    <p>Malgré tout notre soin, un retard, une erreur ou une interruption reste possible, dans l&#x27;application comme chez l&#x27;hébergeur du serveur, les stores ou les services de notification de Google et d&#x27;Apple : une notification peut arriver en retard, ou pas du tout. En cas de doute, ouvrez l&#x27;application avec du réseau : la liste qu&#x27;elle affiche fait foi.</p>
+    <p>Atria.Eponym, développeur individuel établi en France, ne contrôle ni les réseaux, ni les stores, ni ces services. Dans les limites permises par la loi, il ne répond pas des conséquences d&#x27;un retard ou d&#x27;une interruption de la synchronisation ou des notifications. Vos droits légaux de consommateur restent inchangés.</p>
+    <h2>Contact</h2>
     <p>Atria.Eponym, développeur individuel établi en France · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
   </section>
-
-  <section id="en" lang="en" hidden>
-    <h1>Terms of sale of the Family subscription</h1>
-    <p class="muted">App "Who's finished the milk?" · Updated 18 November 2026</p>
-
+  <section id="l-en" lang="en" data-title="Terms of sale of the Plus subscription — Who&#x27;s finished the milk?" hidden>
+    <h1>Terms of sale of the Plus subscription</h1>
+    <p class="muted">Who&#x27;s finished the milk? · Updated 9 December 2026</p>
     <h2>What is free</h2>
     <p>The shopping list shared between the members of a family is free, with or without a subscription: adding, ticking, seeing who asked for what, inviting your family.</p>
-
     <h2>What the subscription gives</h2>
-    <p>The Family subscription adds, for the whole family (up to 12 people): special lists, shops and the order of their aisles, regulars that come back to the list by themselves, and the week's menus. It gives them <strong>for the period paid</strong>; Atria.Eponym keeps the app working during that period, with no commitment beyond it.</p>
-
+    <p>The Plus subscription adds, for the whole family (up to 12 people):</p>
+    <ul><li><strong>Special lists</strong>: A list of its own for a party or the holidays, kept apart from the home list.</li><li><strong>My shops and their aisles</strong>: The list follows the order of the aisles of your shop.</li><li><strong>Regulars that come back by themselves</strong>: The app notices what you buy regularly and suggests it at the right time.</li><li><strong>The week&#x27;s menus</strong>: Plan the meals and put their ingredients on the list in one touch.</li></ul>
+    <p>It gives them for the period paid; Atria.Eponym keeps the app working during that period, with no commitment beyond it.</p>
     <h2>Price, trial and renewal</h2>
-    <ul>
-      <li>€9.99 per year (price in France, all taxes included; the store shows the price of your country before the purchase).</li>
-      <li>A 14-day free trial for anyone who has never had it. If you cancel during the trial, nothing is charged.</li>
-      <li>Otherwise, the price is charged at the end of the trial, then renewed automatically every year.</li>
-      <li>One person pays; every member of the family benefits while their subscription runs.</li>
-    </ul>
-
+    <ul><li>€9.99 per year (price in France, all taxes included; the store shows the price of your country before the purchase).</li><li>A 14-day free trial for anyone who has never had it. If you cancel during the trial, nothing is charged.</li><li>Otherwise, the price is charged at the end of the trial, then renewed automatically every year.</li><li>One person pays; every member of the family benefits while their subscription runs.</li></ul>
     <h2>No commitment</h2>
-    <p>Cancel at any time, at no cost, in your Google Play or App Store subscriptions (the "Manage / cancel my subscription" button of the Family tab leads there). Access stays open until the end of the period already paid, which is not refunded automatically. Payments and refunds go through the store where the subscription was taken (Google Play or the App Store), under its own rules.</p>
-
-    <h2>What does not depend on Atria.Eponym</h2>
-    <p>The list is synchronised between phones through a server hosted in Europe by a provider. The stores, the networks and this provider may change their terms or have outages: Atria.Eponym does not guarantee them.</p>
-
-    <h2>Publisher</h2>
+    <p>Cancel at any time, at no cost, in your Google Play or App Store subscriptions (the &quot;Manage / cancel my subscription&quot; button in the app leads there). Access stays open until the end of the period already paid, which is not refunded automatically. Payments and refunds go through the store where the subscription was taken (Google Play or the App Store), under its own rules.</p>
+    <h2>Sources and limits</h2>
+    <p>Who&#x27;s finished the milk? has no outside source: the list only holds what the members of your family write in it. It goes from one phone to another through a server hosted in Europe; without a network, the app says so and your changes are sent when the network is back.</p>
+    <p>Despite all our care, a delay, an error or an outage remains possible, in the app as well as at the server&#x27;s host, the stores or the notification services of Google and Apple: a notification may arrive late, or not at all. If in doubt, open the app with a network connection: the list it shows is the reference.</p>
+    <p>Atria.Eponym, independent developer based in France, controls neither the networks, nor the stores, nor these services. To the extent permitted by law, it is not liable for the consequences of a delay or an outage of syncing or notifications. Your statutory consumer rights are not affected.</p>
+    <h2>Contact</h2>
     <p>Atria.Eponym, independent developer based in France · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
   </section>
-
+  <section id="l-de" lang="de" data-title="Verkaufsbedingungen des Plus-Abonnements — Keine Milch mehr!" hidden>
+    <h1>Verkaufsbedingungen des Plus-Abonnements</h1>
+    <p class="muted">Keine Milch mehr! · Aktualisiert am 9. Dezember 2026</p>
+    <h2>Was kostenlos ist</h2>
+    <p>Die gemeinsame Einkaufsliste der Mitglieder einer Familie ist kostenlos, mit oder ohne Abonnement: hinzufügen, abhaken, sehen, wer was gewünscht hat, die Familie einladen.</p>
+    <h2>Was das Abonnement bietet</h2>
+    <p>Das Plus-Abonnement bietet der ganzen Familie (höchstens 12 Personen):</p>
+    <ul><li><strong>Speziallisten</strong>: Eine eigene Liste für ein Fest oder die Ferien, getrennt von der Liste für zu Hause.</li><li><strong>Meine Geschäfte und ihre Abteilungen</strong>: Die Liste folgt der Reihenfolge der Regale in Ihrem Geschäft.</li><li><strong>Stammartikel, die von selbst wiederkommen</strong>: Die App erkennt, was Sie regelmäßig kaufen, und schlägt es zur richtigen Zeit vor.</li><li><strong>Die Menüs der Woche</strong>: Planen Sie die Mahlzeiten und setzen Sie ihre Zutaten mit einem Tippen auf die Liste.</li></ul>
+    <p>Es bietet dies für den bezahlten Zeitraum; Atria.Eponym hält die App während dieses Zeitraums funktionsfähig, ohne Verpflichtung darüber hinaus.</p>
+    <h2>Preis, Testzeitraum und Verlängerung</h2>
+    <ul><li>9,99 € pro Jahr (Preis in Frankreich, inklusive aller Steuern; der Store zeigt vor dem Kauf den Preis Ihres Landes an).</li><li>14 Tage kostenlos testen, wenn Sie es noch nie hatten. Wenn Sie während des Testzeitraums kündigen, wird nichts abgebucht.</li><li>Andernfalls wird der Preis am Ende des Testzeitraums abgebucht und dann jedes Jahr automatisch verlängert.</li><li>Eine Person zahlt; alle Mitglieder der Familie profitieren davon, solange ihr Abonnement läuft.</li></ul>
+    <h2>Ohne Bindung</h2>
+    <p>Jederzeit kostenlos kündbar in Ihren Abonnements bei Google Play oder im App Store (die Schaltfläche „Abonnement verwalten / kündigen“ in der App führt dorthin). Der Zugang bleibt bis zum Ende des bereits bezahlten Zeitraums bestehen, der nicht automatisch erstattet wird. Zahlungen und Erstattungen laufen über den Store, in dem das Abonnement abgeschlossen wurde (Google Play oder App Store), nach dessen eigenen Regeln.</p>
+    <h2>Quellen und Grenzen</h2>
+    <p>Keine Milch mehr! hat keine externe Quelle: Die Liste enthält nur, was die Mitglieder Ihrer Familie selbst eintragen. Sie gelangt über einen in Europa gehosteten Server von einem Telefon zum anderen; ohne Netz zeigt die App das an, und Ihre Änderungen werden gesendet, sobald das Netz zurück ist.</p>
+    <p>Trotz aller Sorgfalt bleiben eine Verzögerung, ein Fehler oder ein Ausfall möglich, in der App ebenso wie beim Hoster des Servers, in den Stores oder bei den Benachrichtigungsdiensten von Google und Apple: Eine Benachrichtigung kann verspätet oder gar nicht ankommen. Im Zweifel öffnen Sie die App mit Netzverbindung: Maßgeblich ist die Liste, die sie anzeigt.</p>
+    <p>Atria.Eponym, unabhängiger Entwickler mit Sitz in Frankreich, hat weder die Netze noch die Stores noch diese Dienste in der Hand. Soweit gesetzlich zulässig, haftet er nicht für die Folgen einer Verzögerung oder eines Ausfalls der Synchronisierung oder der Benachrichtigungen. Ihre gesetzlichen Verbraucherrechte bleiben unberührt.</p>
+    <h2>Kontakt</h2>
+    <p>Atria.Eponym, unabhängiger Entwickler mit Sitz in Frankreich · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-es" lang="es" data-title="Condiciones de venta de la suscripción Plus — ¡No queda leche!" hidden>
+    <h1>Condiciones de venta de la suscripción Plus</h1>
+    <p class="muted">¡No queda leche! · Actualizadas el 9 de diciembre de 2026</p>
+    <h2>Lo que es gratuito</h2>
+    <p>La lista de la compra compartida entre los miembros de una familia es gratuita, con o sin suscripción: añadir, marcar, ver quién pidió qué, invitar a su familia.</p>
+    <h2>Lo que ofrece la suscripción</h2>
+    <p>La suscripción Plus añade, para toda la familia (12 personas como máximo):</p>
+    <ul><li><strong>Listas especiales</strong>: Una lista aparte para una fiesta o las vacaciones, sin mezclarla con la de casa.</li><li><strong>Mis tiendas y sus secciones</strong>: La lista sigue el orden de los pasillos de su tienda.</li><li><strong>Los habituales que vuelven solos</strong>: La app detecta lo que compra con regularidad y se lo propone en el momento oportuno.</li><li><strong>Los menús de la semana</strong>: Planifique las comidas y ponga sus ingredientes en la lista con un toque.</li></ul>
+    <p>Las ofrece durante el periodo pagado; Atria.Eponym mantiene la aplicación en funcionamiento durante ese periodo, sin compromiso más allá.</p>
+    <h2>Precio, prueba y renovación</h2>
+    <ul><li>9,99 € al año (precio en Francia, impuestos incluidos; la tienda muestra el precio de su país antes de la compra).</li><li>14 días de prueba gratuita para quien no la haya tenido nunca. Si cancela durante la prueba, no se cobra nada.</li><li>De lo contrario, el precio se cobra al final de la prueba y se renueva automáticamente cada año.</li><li>Paga una sola persona; todos los miembros de la familia lo disfrutan mientras su suscripción siga activa.</li></ul>
+    <h2>Sin compromiso</h2>
+    <p>Puede cancelarla en cualquier momento, sin coste, en sus suscripciones de Google Play o del App Store (el botón «Gestionar / cancelar mi suscripción» de la aplicación le lleva allí). El acceso sigue abierto hasta el final del periodo ya pagado, que no se reembolsa automáticamente. Los pagos y reembolsos pasan por la tienda donde se contrató la suscripción (Google Play o el App Store), según sus propias reglas.</p>
+    <h2>Fuentes y límites</h2>
+    <p>¡No queda leche! no tiene ninguna fuente externa: la lista solo contiene lo que escriben en ella los miembros de su familia. Pasa de un teléfono a otro a través de un servidor alojado en Europa; sin red, la aplicación lo indica y sus cambios se envían cuando vuelve la red.</p>
+    <p>Pese a todo nuestro cuidado, sigue siendo posible un retraso, un error o una interrupción, tanto en la aplicación como en el proveedor del servidor, las tiendas o los servicios de notificación de Google y Apple: una notificación puede llegar tarde o no llegar. En caso de duda, abra la aplicación con conexión: la lista que muestra es la que vale.</p>
+    <p>Atria.Eponym, desarrollador independiente establecido en Francia, no controla ni las redes, ni las tiendas, ni estos servicios. En la medida en que lo permita la ley, no responde de las consecuencias de un retraso o una interrupción de la sincronización o de las notificaciones. Sus derechos legales como consumidor no se ven afectados.</p>
+    <h2>Contacto</h2>
+    <p>Atria.Eponym, desarrollador independiente establecido en Francia · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-it" lang="it" data-title="Condizioni di vendita dell&#x27;abbonamento Plus — È finito il latte!" hidden>
+    <h1>Condizioni di vendita dell&#x27;abbonamento Plus</h1>
+    <p class="muted">È finito il latte! · Aggiornate il 9 dicembre 2026</p>
+    <h2>Cosa è gratuito</h2>
+    <p>La lista della spesa condivisa tra i membri di una famiglia è gratuita, con o senza abbonamento: aggiungere, spuntare, vedere chi ha chiesto cosa, invitare la propria famiglia.</p>
+    <h2>Cosa offre l&#x27;abbonamento</h2>
+    <p>L&#x27;abbonamento Plus aggiunge, per tutta la famiglia (al massimo 12 persone):</p>
+    <ul><li><strong>Liste speciali</strong>: Una lista a parte per una festa o le vacanze, senza mescolarla con quella di casa.</li><li><strong>I miei negozi e i loro reparti</strong>: La lista segue l&#x27;ordine dei reparti del suo negozio.</li><li><strong>Gli abituali che tornano da soli</strong>: L&#x27;app riconosce ciò che compra regolarmente e glielo propone al momento giusto.</li><li><strong>I menu della settimana</strong>: Pianifichi i pasti e metta i loro ingredienti nella lista con un tocco.</li></ul>
+    <p>Li offre per il periodo pagato; Atria.Eponym mantiene l&#x27;app funzionante durante tale periodo, senza impegni oltre.</p>
+    <h2>Prezzo, prova e rinnovo</h2>
+    <ul><li>9,99 € all&#x27;anno (prezzo in Francia, tasse incluse; lo store mostra il prezzo del Suo Paese prima dell&#x27;acquisto).</li><li>14 giorni di prova gratuita per chi non l&#x27;ha mai avuta. Se disdice durante la prova, non viene addebitato nulla.</li><li>Altrimenti il prezzo viene addebitato alla fine della prova, poi rinnovato automaticamente ogni anno.</li><li>Paga una sola persona; tutti i membri della famiglia ne beneficiano finché il suo abbonamento è attivo.</li></ul>
+    <h2>Senza vincoli</h2>
+    <p>Disdicibile in qualsiasi momento, senza costi, nei Suoi abbonamenti Google Play o App Store (il pulsante «Gestire / disdire il mio abbonamento» dell&#x27;app La porta lì). L&#x27;accesso resta aperto fino alla fine del periodo già pagato, che non viene rimborsato automaticamente. Pagamenti e rimborsi passano dallo store in cui è stato sottoscritto l&#x27;abbonamento (Google Play o App Store), secondo le sue regole.</p>
+    <h2>Fonti e limiti</h2>
+    <p>È finito il latte! non ha fonti esterne: la lista contiene solo ciò che vi scrivono i membri della Sua famiglia. Passa da un telefono all&#x27;altro tramite un server ospitato in Europa; senza rete, l&#x27;app lo segnala e le Sue modifiche partono al ritorno della rete.</p>
+    <p>Nonostante tutta la nostra cura, restano possibili un ritardo, un errore o un&#x27;interruzione, nell&#x27;app come presso il fornitore del server, gli store o i servizi di notifica di Google e Apple: una notifica può arrivare in ritardo o non arrivare affatto. In caso di dubbio, apra l&#x27;app con la rete: fa fede la lista che mostra.</p>
+    <p>Atria.Eponym, sviluppatore indipendente con sede in Francia, non controlla né le reti, né gli store, né questi servizi. Nei limiti consentiti dalla legge, non risponde delle conseguenze di un ritardo o di un&#x27;interruzione della sincronizzazione o delle notifiche. I Suoi diritti legali di consumatore restano invariati.</p>
+    <h2>Contatti</h2>
+    <p>Atria.Eponym, sviluppatore indipendente con sede in Francia · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-pt" lang="pt" data-title="Condições de venda da subscrição Plus — Acabou o leite!" hidden>
+    <h1>Condições de venda da subscrição Plus</h1>
+    <p class="muted">Acabou o leite! · Atualizadas a 9 de dezembro de 2026</p>
+    <h2>O que é gratuito</h2>
+    <p>A lista de compras partilhada entre os membros de uma família é gratuita, com ou sem subscrição: adicionar, marcar, ver quem pediu o quê, convidar a família.</p>
+    <h2>O que a subscrição oferece</h2>
+    <p>A subscrição Plus acrescenta, para toda a família (12 pessoas no máximo):</p>
+    <ul><li><strong>Listas especiais</strong>: Uma lista à parte para uma festa ou as férias, sem a misturar com a de casa.</li><li><strong>As minhas lojas e as suas secções</strong>: A lista segue a ordem dos corredores da sua loja.</li><li><strong>Os habituais que voltam sozinhos</strong>: A app identifica o que compra com regularidade e propõe-no no momento certo.</li><li><strong>As ementas da semana</strong>: Planeie as refeições e coloque os ingredientes na lista com um toque.</li></ul>
+    <p>Oferece-as durante o período pago; a Atria.Eponym mantém a aplicação a funcionar durante esse período, sem compromisso além dele.</p>
+    <h2>Preço, avaliação e renovação</h2>
+    <ul><li>9,99 € por ano (preço em França, impostos incluídos; a loja mostra o preço do seu país antes da compra).</li><li>14 dias de avaliação gratuita para quem nunca a teve. Se cancelar durante a avaliação, nada é cobrado.</li><li>Caso contrário, o preço é cobrado no fim da avaliação e depois renovado automaticamente todos os anos.</li><li>Paga uma só pessoa; todos os membros da família beneficiam enquanto a sua subscrição estiver ativa.</li></ul>
+    <h2>Sem compromisso</h2>
+    <p>Pode cancelar a qualquer momento, sem custos, nas suas subscrições do Google Play ou da App Store (o botão «Gerir / cancelar a minha subscrição» da aplicação leva até lá). O acesso mantém-se até ao fim do período já pago, que não é reembolsado automaticamente. Os pagamentos e reembolsos passam pela loja onde a subscrição foi feita (Google Play ou App Store), segundo as suas próprias regras.</p>
+    <h2>Fontes e limites</h2>
+    <p>Acabou o leite! não tem nenhuma fonte externa: a lista contém apenas o que os membros da sua família nela escrevem. Passa de um telemóvel para outro através de um servidor alojado na Europa; sem rede, a aplicação indica-o e as suas alterações são enviadas quando a rede voltar.</p>
+    <p>Apesar de todo o nosso cuidado, um atraso, um erro ou uma interrupção continuam possíveis, na aplicação como no fornecedor do servidor, nas lojas ou nos serviços de notificação da Google e da Apple: uma notificação pode chegar atrasada ou não chegar. Em caso de dúvida, abra a aplicação com rede: a lista que ela mostra é a que faz fé.</p>
+    <p>A Atria.Eponym, programador independente estabelecido em França, não controla as redes, as lojas nem estes serviços. Nos limites permitidos por lei, não responde pelas consequências de um atraso ou de uma interrupção da sincronização ou das notificações. Os seus direitos legais de consumidor mantêm-se inalterados.</p>
+    <h2>Contacto</h2>
+    <p>Atria.Eponym, programador independente estabelecido em França · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-pt-BR" lang="pt-BR" data-title="Condições de venda da assinatura Plus — Acabou o leite!" hidden>
+    <h1>Condições de venda da assinatura Plus</h1>
+    <p class="muted">Acabou o leite! · Atualizadas em 9 de dezembro de 2026</p>
+    <h2>O que é gratuito</h2>
+    <p>A lista de compras compartilhada entre os membros de uma família é gratuita, com ou sem assinatura: adicionar, marcar, ver quem pediu o quê, convidar a família.</p>
+    <h2>O que a assinatura oferece</h2>
+    <p>A assinatura Plus acrescenta, para toda a família (no máximo 12 pessoas):</p>
+    <ul><li><strong>Listas especiais</strong>: Uma lista separada para uma festa ou as férias, sem misturar com a de casa.</li><li><strong>Minhas lojas e suas seções</strong>: A lista segue a ordem dos corredores da sua loja.</li><li><strong>Os habituais que voltam sozinhos</strong>: O app identifica o que você compra com frequência e sugere no momento certo.</li><li><strong>Os cardápios da semana</strong>: Planeje as refeições e coloque os ingredientes na lista com um toque.</li></ul>
+    <p>Ela os oferece durante o período pago; a Atria.Eponym mantém o aplicativo funcionando durante esse período, sem compromisso além dele.</p>
+    <h2>Preço, teste e renovação</h2>
+    <ul><li>€ 9,99 por ano (preço na França, impostos incluídos; a loja mostra o preço do seu país antes da compra).</li><li>14 dias de teste grátis para quem nunca teve. Se você cancelar durante o teste, nada é cobrado.</li><li>Caso contrário, o preço é cobrado no fim do teste e depois renovado automaticamente todo ano.</li><li>Uma só pessoa paga; todos os membros da família aproveitam enquanto a assinatura dela estiver ativa.</li></ul>
+    <h2>Sem compromisso</h2>
+    <p>Cancele quando quiser, sem custo, nas suas assinaturas do Google Play ou da App Store (o botão “Gerenciar / cancelar minha assinatura” do aplicativo leva até lá). O acesso continua até o fim do período já pago, que não é reembolsado automaticamente. Pagamentos e reembolsos passam pela loja onde a assinatura foi feita (Google Play ou App Store), conforme as regras dela.</p>
+    <h2>Fontes e limites</h2>
+    <p>Acabou o leite! não tem nenhuma fonte externa: a lista contém apenas o que os membros da sua família escrevem nela. Ela passa de um celular a outro por um servidor hospedado na Europa; sem rede, o aplicativo avisa e suas alterações são enviadas quando a rede voltar.</p>
+    <p>Apesar de todo o nosso cuidado, um atraso, um erro ou uma interrupção continuam possíveis, no aplicativo e também no provedor do servidor, nas lojas ou nos serviços de notificação do Google e da Apple: uma notificação pode chegar atrasada ou não chegar. Em caso de dúvida, abra o aplicativo com conexão: vale a lista que ele mostra.</p>
+    <p>A Atria.Eponym, desenvolvedor independente estabelecido na França, não controla as redes, as lojas nem esses serviços. Nos limites permitidos por lei, não responde pelas consequências de um atraso ou de uma interrupção da sincronização ou das notificações. Seus direitos legais de consumidor permanecem inalterados.</p>
+    <h2>Contato</h2>
+    <p>Atria.Eponym, desenvolvedor independente estabelecido na França · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-nl" lang="nl" data-title="Verkoopvoorwaarden van het Plus-abonnement — De melk is op!" hidden>
+    <h1>Verkoopvoorwaarden van het Plus-abonnement</h1>
+    <p class="muted">De melk is op! · Bijgewerkt op 9 december 2026</p>
+    <h2>Wat gratis is</h2>
+    <p>De boodschappenlijst die de leden van een gezin delen is gratis, met of zonder abonnement: toevoegen, afvinken, zien wie wat vroeg, uw gezin uitnodigen.</p>
+    <h2>Wat het abonnement biedt</h2>
+    <p>Het Plus-abonnement voegt voor het hele gezin (maximaal 12 personen) toe:</p>
+    <ul><li><strong>Speciale lijsten</strong>: Een aparte lijst voor een feest of de vakantie, los van de lijst voor thuis.</li><li><strong>Mijn winkels en hun afdelingen</strong>: De lijst volgt de volgorde van de afdelingen in uw winkel.</li><li><strong>Vaste artikelen die vanzelf terugkomen</strong>: De app ziet wat u regelmatig koopt en stelt het op het juiste moment voor.</li><li><strong>De menu&#x27;s van de week</strong>: Plan de maaltijden en zet de ingrediënten met één tik op de lijst.</li></ul>
+    <p>Het biedt dit voor de betaalde periode; Atria.Eponym houdt de app in die periode werkend, zonder verplichting daarna.</p>
+    <h2>Prijs, proefperiode en verlenging</h2>
+    <ul><li>€ 9,99 per jaar (prijs in Frankrijk, inclusief belastingen; de store toont vóór de aankoop de prijs van uw land).</li><li>14 dagen gratis proberen voor wie het nog nooit had. Als u tijdens de proefperiode opzegt, wordt er niets afgeschreven.</li><li>Anders wordt de prijs aan het einde van de proefperiode afgeschreven en daarna elk jaar automatisch verlengd.</li><li>Eén persoon betaalt; alle gezinsleden profiteren zolang diens abonnement loopt.</li></ul>
+    <h2>Zonder verplichting</h2>
+    <p>Op elk moment kosteloos op te zeggen in uw abonnementen van Google Play of de App Store (de knop ‘Mijn abonnement beheren / opzeggen’ in de app brengt u daar). De toegang blijft open tot het einde van de al betaalde periode, die niet automatisch wordt terugbetaald. Betalingen en terugbetalingen lopen via de store waar het abonnement is afgesloten (Google Play of de App Store), volgens diens eigen regels.</p>
+    <h2>Bronnen en grenzen</h2>
+    <p>De melk is op! heeft geen externe bron: de lijst bevat alleen wat de leden van uw gezin erin zetten. Hij gaat van telefoon naar telefoon via een server die in Europa wordt gehost; zonder netwerk meldt de app dat en worden uw wijzigingen verstuurd zodra het netwerk terug is.</p>
+    <p>Ondanks al onze zorg blijft een vertraging, een fout of een storing mogelijk, in de app en ook bij de host van de server, de stores of de meldingsdiensten van Google en Apple: een melding kan te laat of helemaal niet aankomen. Bij twijfel opent u de app met netwerk: de lijst die hij toont is leidend.</p>
+    <p>Atria.Eponym, onafhankelijke ontwikkelaar gevestigd in Frankrijk, heeft geen controle over de netwerken, de stores of deze diensten. Voor zover de wet dat toestaat, is hij niet aansprakelijk voor de gevolgen van een vertraging of storing van de synchronisatie of de meldingen. Uw wettelijke consumentenrechten blijven onverminderd gelden.</p>
+    <h2>Contact</h2>
+    <p>Atria.Eponym, onafhankelijke ontwikkelaar gevestigd in Frankrijk · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-sv" lang="sv" data-title="Försäljningsvillkor för Plus-prenumerationen — Mjölken är slut!" hidden>
+    <h1>Försäljningsvillkor för Plus-prenumerationen</h1>
+    <p class="muted">Mjölken är slut! · Uppdaterade den 9 december 2026</p>
+    <h2>Det som är gratis</h2>
+    <p>Inköpslistan som delas mellan familjens medlemmar är gratis, med eller utan prenumeration: lägga till, bocka av, se vem som bad om vad, bjuda in familjen.</p>
+    <h2>Det prenumerationen ger</h2>
+    <p>Plus-prenumerationen lägger till, för hela familjen (högst 12 personer):</p>
+    <ul><li><strong>Speciallistor</strong>: En egen lista för en fest eller semestern, skild från hemmalistan.</li><li><strong>Mina butiker och deras avdelningar</strong>: Listan följer avdelningarnas ordning i din butik.</li><li><strong>Återkommande varor som kommer tillbaka av sig själva</strong>: Appen märker vad du köper regelbundet och föreslår det vid rätt tillfälle.</li><li><strong>Veckans menyer</strong>: Planera måltiderna och lägg ingredienserna på listan med en tryckning.</li></ul>
+    <p>Den ger detta under den betalda perioden; Atria.Eponym håller appen fungerande under den perioden, utan åtagande därefter.</p>
+    <h2>Pris, provperiod och förnyelse</h2>
+    <ul><li>9,99 € per år (pris i Frankrike, inklusive skatter; butiken visar priset i ditt land före köpet).</li><li>14 dagars gratis provperiod för den som aldrig har haft den. Om du säger upp under provperioden dras ingenting.</li><li>Annars dras priset i slutet av provperioden och förnyas sedan automatiskt varje år.</li><li>En person betalar; alla i familjen får ta del av det så länge den personens prenumeration löper.</li></ul>
+    <h2>Ingen bindningstid</h2>
+    <p>Kan sägas upp när som helst, utan kostnad, i dina prenumerationer på Google Play eller App Store (knappen ”Hantera / säg upp min prenumeration” i appen leder dit). Åtkomsten finns kvar till slutet av den redan betalda perioden, som inte återbetalas automatiskt. Betalningar och återbetalningar går via butiken där prenumerationen tecknades (Google Play eller App Store), enligt dess egna regler.</p>
+    <h2>Källor och begränsningar</h2>
+    <p>Mjölken är slut! har ingen extern källa: listan innehåller bara det som medlemmarna i din familj skriver i den. Den går från en telefon till en annan via en server i Europa; utan nätverk visar appen det och dina ändringar skickas när nätverket är tillbaka.</p>
+    <p>Trots all vår omsorg kan en fördröjning, ett fel eller ett avbrott inträffa, i appen liksom hos serverns leverantör, butikerna eller Googles och Apples aviseringstjänster: en avisering kan komma sent eller inte alls. Om du är osäker, öppna appen med nätverk: listan den visar är den som gäller.</p>
+    <p>Atria.Eponym, oberoende utvecklare med säte i Frankrike, kontrollerar varken näten, butikerna eller dessa tjänster. I den utsträckning lagen tillåter ansvarar han inte för följderna av en fördröjning eller ett avbrott i synkroniseringen eller aviseringarna. Dina lagstadgade konsumenträttigheter påverkas inte.</p>
+    <h2>Kontakt</h2>
+    <p>Atria.Eponym, oberoende utvecklare med säte i Frankrike · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-nb" lang="nb" data-title="Salgsvilkår for Plus-abonnementet — Tomt for melk!" hidden>
+    <h1>Salgsvilkår for Plus-abonnementet</h1>
+    <p class="muted">Tomt for melk! · Oppdatert 9. desember 2026</p>
+    <h2>Det som er gratis</h2>
+    <p>Handlelisten som deles mellom medlemmene i en familie er gratis, med eller uten abonnement: legge til, krysse av, se hvem som ba om hva, invitere familien.</p>
+    <h2>Det abonnementet gir</h2>
+    <p>Plus-abonnementet gir hele familien (høyst 12 personer) i tillegg:</p>
+    <ul><li><strong>Spesiallister</strong>: En egen liste til en fest eller ferien, holdt adskilt fra listen hjemme.</li><li><strong>Mine butikker og avdelingene deres</strong>: Listen følger rekkefølgen på avdelingene i butikken din.</li><li><strong>Faste varer som kommer tilbake av seg selv</strong>: Appen ser hva du kjøper jevnlig og foreslår det til rett tid.</li><li><strong>Ukens menyer</strong>: Planlegg måltidene og legg ingrediensene på listen med ett trykk.</li></ul>
+    <p>Det gir dette for den betalte perioden; Atria.Eponym holder appen i gang i den perioden, uten forpliktelser utover den.</p>
+    <h2>Pris, prøveperiode og fornyelse</h2>
+    <ul><li>9,99 € per år (pris i Frankrike, alle avgifter inkludert; butikken viser prisen i ditt land før kjøpet).</li><li>14 dagers gratis prøveperiode for den som aldri har hatt den. Sier du opp i prøveperioden, trekkes ingenting.</li><li>Ellers trekkes prisen ved slutten av prøveperioden og fornyes deretter automatisk hvert år.</li><li>Én person betaler; alle i familien har glede av det så lenge abonnementet løper.</li></ul>
+    <h2>Ingen binding</h2>
+    <p>Kan sies opp når som helst, uten kostnad, i abonnementene dine på Google Play eller App Store (knappen «Administrer / si opp abonnementet mitt» i appen fører dit). Tilgangen varer til slutten av perioden som allerede er betalt, som ikke refunderes automatisk. Betalinger og refusjoner går gjennom butikken der abonnementet ble tegnet (Google Play eller App Store), etter dens egne regler.</p>
+    <h2>Kilder og begrensninger</h2>
+    <p>Tomt for melk! har ingen ekstern kilde: listen inneholder bare det medlemmene i familien din skriver i den. Den går fra én telefon til en annen via en server i Europa; uten nett sier appen fra, og endringene dine sendes når nettet er tilbake.</p>
+    <p>Til tross for all vår omhu kan en forsinkelse, en feil eller et avbrudd forekomme, i appen så vel som hos serverens leverandør, butikkene eller varslingstjenestene til Google og Apple: et varsel kan komme sent eller ikke i det hele tatt. Er du i tvil, åpne appen med nett: listen den viser, er den som gjelder.</p>
+    <p>Atria.Eponym, uavhengig utvikler med base i Frankrike, kontrollerer verken nettene, butikkene eller disse tjenestene. Så langt loven tillater, er han ikke ansvarlig for følgene av en forsinkelse eller et avbrudd i synkroniseringen eller varslene. Dine lovfestede forbrukerrettigheter påvirkes ikke.</p>
+    <h2>Kontakt</h2>
+    <p>Atria.Eponym, uavhengig utvikler etablert i Frankrike · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-fi" lang="fi" data-title="Plus-tilauksen myyntiehdot — Maito loppui!" hidden>
+    <h1>Plus-tilauksen myyntiehdot</h1>
+    <p class="muted">Maito loppui! · Päivitetty 9. joulukuuta 2026</p>
+    <h2>Mikä on maksutonta</h2>
+    <p>Perheenjäsenten yhteinen ostoslista on maksuton, tilauksen kanssa tai ilman: lisääminen, rastiminen, sen näkeminen kuka pyysi mitäkin, perheen kutsuminen.</p>
+    <h2>Mitä tilaus tuo</h2>
+    <p>Plus-tilaus tuo koko perheelle (enintään 12 henkilöä):</p>
+    <ul><li><strong>Erikoislistat</strong>: Oma lista juhliin tai lomalle, erillään kodin listasta.</li><li><strong>Omat kauppani ja niiden osastot</strong>: Lista seuraa kauppanne osastojen järjestystä.</li><li><strong>Vakiotuotteet, jotka palaavat itsestään</strong>: Sovellus huomaa, mitä ostatte säännöllisesti, ja ehdottaa sitä oikeaan aikaan.</li><li><strong>Viikon ruokalistat</strong>: Suunnitelkaa ateriat ja lisätkää niiden ainekset listalle yhdellä napautuksella.</li></ul>
+    <p>Ne ovat käytössä maksetun jakson ajan; Atria.Eponym pitää sovelluksen toimintakunnossa tuon jakson ajan, ilman sitoumuksia sen jälkeen.</p>
+    <h2>Hinta, kokeilu ja uusiminen</h2>
+    <ul><li>9,99 € vuodessa (hinta Ranskassa, verot sisältäen; kauppa näyttää maanne hinnan ennen ostoa).</li><li>14 päivän maksuton kokeilu niille, joilla sitä ei ole koskaan ollut. Jos peruutatte kokeilun aikana, mitään ei veloiteta.</li><li>Muuten hinta veloitetaan kokeilun lopussa ja uusitaan sen jälkeen automaattisesti joka vuosi.</li><li>Yksi henkilö maksaa; kaikki perheenjäsenet hyötyvät niin kauan kuin hänen tilauksensa on voimassa.</li></ul>
+    <h2>Ei sitoutumista</h2>
+    <p>Voitte peruuttaa milloin tahansa maksutta Google Playn tai App Storen tilauksissanne (sovelluksen painike ”Hallitse / peru tilaus” vie sinne). Käyttöoikeus säilyy jo maksetun jakson loppuun, eikä sitä hyvitetä automaattisesti. Maksut ja hyvitykset kulkevat sen kaupan kautta, josta tilaus tehtiin (Google Play tai App Store), sen omien sääntöjen mukaan.</p>
+    <h2>Lähteet ja rajoitukset</h2>
+    <p>Maito loppui! ei käytä ulkoisia lähteitä: listalla on vain se, mitä perheenne jäsenet siihen kirjoittavat. Se kulkee puhelimesta toiseen Euroopassa sijaitsevan palvelimen kautta; ilman verkkoa sovellus kertoo sen, ja muutoksenne lähtevät, kun verkko palaa.</p>
+    <p>Kaikesta huolellisuudestamme huolimatta viive, virhe tai katkos on mahdollinen, niin sovelluksessa kuin palvelimen ylläpitäjällä, kaupoissa tai Googlen ja Applen ilmoituspalveluissa: ilmoitus voi tulla myöhässä tai jäädä tulematta. Epäselvissä tilanteissa avatkaa sovellus verkkoyhteyden kanssa: sen näyttämä lista on ratkaiseva.</p>
+    <p>Atria.Eponym, Ranskassa toimiva itsenäinen kehittäjä, ei hallitse verkkoja, kauppoja eikä näitä palveluja. Lain sallimissa rajoissa hän ei vastaa synkronoinnin tai ilmoitusten viiveen tai katkoksen seurauksista. Lakisääteiset kuluttajan oikeutenne säilyvät ennallaan.</p>
+    <h2>Yhteystiedot</h2>
+    <p>Atria.Eponym, Ranskassa toimiva itsenäinen kehittäjä · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-pl" lang="pl" data-title="Warunki sprzedaży subskrypcji Plus — Nie ma mleka!" hidden>
+    <h1>Warunki sprzedaży subskrypcji Plus</h1>
+    <p class="muted">Nie ma mleka! · Zaktualizowano 9 grudnia 2026</p>
+    <h2>Co jest bezpłatne</h2>
+    <p>Lista zakupów udostępniana członkom rodziny jest bezpłatna, z subskrypcją lub bez: dodawanie, odhaczanie, sprawdzanie, kto o co prosił, zapraszanie rodziny.</p>
+    <h2>Co daje subskrypcja</h2>
+    <p>Subskrypcja Plus dodaje dla całej rodziny (maksymalnie 12 osób):</p>
+    <ul><li><strong>Listy specjalne</strong>: Osobna lista na przyjęcie lub wakacje, oddzielona od listy domowej.</li><li><strong>Moje sklepy i ich działy</strong>: Lista podąża za kolejnością działów w Państwa sklepie.</li><li><strong>Stałe zakupy, które wracają same</strong>: Aplikacja zauważa, co jest kupowane regularnie, i proponuje to we właściwym momencie.</li><li><strong>Jadłospisy na tydzień</strong>: Wystarczy zaplanować posiłki i jednym dotknięciem dodać składniki do listy.</li></ul>
+    <p>Daje je na opłacony okres; Atria.Eponym utrzymuje aplikację w działaniu przez ten okres, bez zobowiązań poza nim.</p>
+    <h2>Cena, okres próbny i odnowienie</h2>
+    <ul><li>9,99 € rocznie (cena we Francji z podatkami; sklep pokazuje cenę w Państwa kraju przed zakupem).</li><li>14 dni bezpłatnego okresu próbnego dla osób, które nigdy z niego nie korzystały. Rezygnacja w okresie próbnym oznacza, że nic nie zostanie pobrane.</li><li>W przeciwnym razie cena jest pobierana na koniec okresu próbnego, a następnie subskrypcja odnawia się automatycznie co roku.</li><li>Płaci jedna osoba; korzystają wszyscy członkowie rodziny, dopóki jej subskrypcja trwa.</li></ul>
+    <h2>Bez zobowiązań</h2>
+    <p>Można zrezygnować w dowolnym momencie, bez opłat, w subskrypcjach Google Play lub App Store (prowadzi tam przycisk „Zarządzaj / anuluj subskrypcję” w aplikacji). Dostęp pozostaje otwarty do końca już opłaconego okresu, który nie jest automatycznie zwracany. Płatności i zwroty przechodzą przez sklep, w którym wykupiono subskrypcję (Google Play lub App Store), zgodnie z jego zasadami.</p>
+    <h2>Źródła i ograniczenia</h2>
+    <p>Nie ma mleka! nie korzysta z żadnego zewnętrznego źródła: lista zawiera tylko to, co wpisują do niej członkowie Państwa rodziny. Przechodzi z telefonu na telefon przez serwer w Europie; bez sieci aplikacja to sygnalizuje, a Państwa zmiany zostaną wysłane po powrocie sieci.</p>
+    <p>Mimo całej naszej staranności możliwe jest opóźnienie, błąd lub przerwa, zarówno w aplikacji, jak i u dostawcy serwera, w sklepach czy w usługach powiadomień Google i Apple: powiadomienie może dotrzeć z opóźnieniem lub wcale. W razie wątpliwości proszę otworzyć aplikację z dostępem do sieci: wiążąca jest lista, którą wyświetla.</p>
+    <p>Atria.Eponym, niezależny programista z siedzibą we Francji, nie kontroluje sieci, sklepów ani tych usług. W granicach dozwolonych przez prawo nie odpowiada za skutki opóźnienia lub przerwy w synchronizacji albo powiadomieniach. Ustawowe prawa konsumenta pozostają bez zmian.</p>
+    <h2>Kontakt</h2>
+    <p>Atria.Eponym, niezależny deweloper z siedzibą we Francji · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-el" lang="el" data-title="Όροι πώλησης της συνδρομής Plus — Τελείωσε το γάλα!" hidden>
+    <h1>Όροι πώλησης της συνδρομής Plus</h1>
+    <p class="muted">Τελείωσε το γάλα! · Ενημέρωση: 9 Δεκεμβρίου 2026</p>
+    <h2>Τι είναι δωρεάν</h2>
+    <p>Η λίστα αγορών που μοιράζονται τα μέλη μιας οικογένειας είναι δωρεάν, με ή χωρίς συνδρομή: προσθήκη, τσεκάρισμα, ποιος ζήτησε τι, πρόσκληση της οικογένειάς σας.</p>
+    <h2>Τι προσφέρει η συνδρομή</h2>
+    <p>Η συνδρομή Plus προσθέτει, για όλη την οικογένεια (έως 12 άτομα):</p>
+    <ul><li><strong>Ειδικές λίστες</strong>: Ξεχωριστή λίστα για μια γιορτή ή τις διακοπές, χωρίς να μπλέκεται με του σπιτιού.</li><li><strong>Τα καταστήματά μου και τα τμήματά τους</strong>: Η λίστα ακολουθεί τη σειρά των διαδρόμων του καταστήματός σας.</li><li><strong>Τα τακτικά που επιστρέφουν μόνα τους</strong>: Η εφαρμογή εντοπίζει ό,τι αγοράζετε τακτικά και σας το προτείνει την κατάλληλη στιγμή.</li><li><strong>Τα μενού της εβδομάδας</strong>: Σχεδιάστε τα γεύματα και βάλτε τα υλικά τους στη λίστα με ένα άγγιγμα.</li></ul>
+    <p>Τα προσφέρει για την περίοδο που έχει πληρωθεί· η Atria.Eponym διατηρεί την εφαρμογή σε λειτουργία κατά την περίοδο αυτή, χωρίς δέσμευση πέραν αυτής.</p>
+    <h2>Τιμή, δοκιμή και ανανέωση</h2>
+    <ul><li>9,99 € τον χρόνο (τιμή στη Γαλλία, με όλους τους φόρους· το κατάστημα δείχνει την τιμή της χώρας σας πριν από την αγορά).</li><li>14 ημέρες δωρεάν δοκιμής για όσους δεν την είχαν ποτέ. Αν ακυρώσετε κατά τη δοκιμή, δεν χρεώνεται τίποτα.</li><li>Διαφορετικά, η τιμή χρεώνεται στο τέλος της δοκιμής και ανανεώνεται αυτόματα κάθε χρόνο.</li><li>Πληρώνει ένα άτομο· όλα τα μέλη της οικογένειας επωφελούνται όσο διαρκεί η συνδρομή του.</li></ul>
+    <h2>Χωρίς δέσμευση</h2>
+    <p>Ακυρώνεται οποιαδήποτε στιγμή, χωρίς κόστος, στις συνδρομές σας στο Google Play ή στο App Store (το κουμπί «Διαχείριση / ακύρωση συνδρομής» της εφαρμογής οδηγεί εκεί). Η πρόσβαση παραμένει ανοιχτή έως το τέλος της περιόδου που έχει ήδη πληρωθεί, η οποία δεν επιστρέφεται αυτόματα. Οι πληρωμές και οι επιστροφές γίνονται μέσω του καταστήματος όπου αγοράστηκε η συνδρομή (Google Play ή App Store), σύμφωνα με τους δικούς του κανόνες.</p>
+    <h2>Πηγές και όρια</h2>
+    <p>Η εφαρμογή Τελείωσε το γάλα! δεν έχει εξωτερική πηγή: η λίστα περιέχει μόνο ό,τι γράφουν σε αυτήν τα μέλη της οικογένειάς σας. Περνά από το ένα τηλέφωνο στο άλλο μέσω διακομιστή που φιλοξενείται στην Ευρώπη· χωρίς δίκτυο, η εφαρμογή το δείχνει και οι αλλαγές σας αποστέλλονται όταν επανέλθει το δίκτυο.</p>
+    <p>Παρά όλη μας την προσοχή, μια καθυστέρηση, ένα σφάλμα ή μια διακοπή παραμένουν πιθανά, στην εφαρμογή όπως και στον πάροχο του διακομιστή, στα καταστήματα ή στις υπηρεσίες ειδοποιήσεων της Google και της Apple: μια ειδοποίηση μπορεί να φτάσει καθυστερημένα ή καθόλου. Αν έχετε αμφιβολία, ανοίξτε την εφαρμογή με σύνδεση: ισχύει η λίστα που εμφανίζει.</p>
+    <p>Η Atria.Eponym, ανεξάρτητος προγραμματιστής εγκατεστημένος στη Γαλλία, δεν ελέγχει ούτε τα δίκτυα ούτε τα καταστήματα ούτε αυτές τις υπηρεσίες. Στο μέτρο που επιτρέπει ο νόμος, δεν ευθύνεται για τις συνέπειες μιας καθυστέρησης ή διακοπής του συγχρονισμού ή των ειδοποιήσεων. Τα νόμιμα δικαιώματά σας ως καταναλωτή παραμένουν αμετάβλητα.</p>
+    <h2>Επικοινωνία</h2>
+    <p>Atria.Eponym, ανεξάρτητος προγραμματιστής με έδρα τη Γαλλία · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-tr" lang="tr" data-title="Plus aboneliğinin satış koşulları — Süt bitti!" hidden>
+    <h1>Plus aboneliğinin satış koşulları</h1>
+    <p class="muted">Süt bitti! · Güncelleme: 9 Aralık 2026</p>
+    <h2>Ücretsiz olanlar</h2>
+    <p>Bir ailenin üyeleri arasında paylaşılan alışveriş listesi, abonelikli ya da aboneliksiz ücretsizdir: eklemek, işaretlemek, kimin ne istediğini görmek, ailenizi davet etmek.</p>
+    <h2>Aboneliğin sundukları</h2>
+    <p>Plus aboneliği tüm aileye (en fazla 12 kişi) şunları ekler:</p>
+    <ul><li><strong>Özel listeler</strong>: Bir parti ya da tatil için evin listesinden ayrı bir liste.</li><li><strong>Mağazalarım ve reyonları</strong>: Liste, mağazanızın reyon sırasını izler.</li><li><strong>Kendiliğinden geri gelen düzenli alınanlar</strong>: Uygulama düzenli aldıklarınızı fark eder ve doğru zamanda önerir.</li><li><strong>Haftanın menüleri</strong>: Yemekleri planlayın, malzemelerini tek dokunuşla listeye ekleyin.</li></ul>
+    <p>Bunları ödenen dönem boyunca sunar; Atria.Eponym bu dönem boyunca uygulamayı çalışır durumda tutar, sonrası için taahhüt vermez.</p>
+    <h2>Fiyat, deneme ve yenileme</h2>
+    <ul><li>Yılda 9,99 € (Fransa fiyatı, tüm vergiler dahil; mağaza satın almadan önce ülkenizin fiyatını gösterir).</li><li>Daha önce hiç kullanmamış olanlar için 14 günlük ücretsiz deneme. Deneme sırasında iptal ederseniz hiçbir ücret alınmaz.</li><li>Aksi halde fiyat deneme sonunda tahsil edilir, ardından her yıl otomatik olarak yenilenir.</li><li>Tek bir kişi öder; aboneliği sürdükçe ailenin tüm üyeleri yararlanır.</li></ul>
+    <h2>Taahhüt yok</h2>
+    <p>Google Play veya App Store aboneliklerinizden istediğiniz zaman, ücretsiz olarak iptal edebilirsiniz (uygulamadaki “Aboneliği yönetin / iptal edin” düğmesi oraya götürür). Erişim, önceden ödenmiş dönemin sonuna kadar açık kalır; bu dönem otomatik olarak iade edilmez. Ödemeler ve iadeler, aboneliğin alındığı mağaza (Google Play veya App Store) üzerinden, onun kurallarına göre yapılır.</p>
+    <h2>Kaynaklar ve sınırlar</h2>
+    <p>Süt bitti! herhangi bir dış kaynak kullanmaz: liste yalnızca ailenizin üyelerinin içine yazdıklarını içerir. Avrupa&#x27;da barındırılan bir sunucu aracılığıyla bir telefondan diğerine geçer; ağ yokken uygulama bunu belirtir ve değişiklikleriniz ağ geri geldiğinde gönderilir.</p>
+    <p>Tüm özenimize rağmen, uygulamada olduğu gibi sunucu sağlayıcısında, mağazalarda veya Google ve Apple&#x27;ın bildirim hizmetlerinde bir gecikme, hata ya da kesinti yaşanabilir: bir bildirim geç gelebilir veya hiç gelmeyebilir. Şüphe halinde uygulamayı ağa bağlıyken açın: geçerli olan, gösterdiği listedir.</p>
+    <p>Fransa&#x27;da yerleşik bağımsız geliştirici Atria.Eponym ne ağları ne mağazaları ne de bu hizmetleri kontrol eder. Yasanın izin verdiği ölçüde, eşitlemenin veya bildirimlerin gecikmesinin ya da kesintisinin sonuçlarından sorumlu değildir. Yasal tüketici haklarınız aynen geçerlidir.</p>
+    <h2>İletişim</h2>
+    <p>Atria.Eponym, Fransa&#x27;da yerleşik bağımsız geliştirici · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-ru" lang="ru" data-title="Условия продажи подписки Plus — Молоко кончилось!" hidden>
+    <h1>Условия продажи подписки Plus</h1>
+    <p class="muted">Молоко кончилось! · Обновлено 9 декабря 2026 г.</p>
+    <h2>Что бесплатно</h2>
+    <p>Общий список покупок для членов семьи бесплатен, с подпиской или без: добавлять, отмечать, видеть, кто что просил, приглашать семью.</p>
+    <h2>Что даёт подписка</h2>
+    <p>Подписка Plus добавляет для всей семьи (не более 12 человек):</p>
+    <ul><li><strong>Особые списки</strong>: Отдельный список для праздника или отпуска, не смешанный с домашним.</li><li><strong>Мои магазины и их отделы</strong>: Список идёт в порядке отделов вашего магазина.</li><li><strong>Постоянные покупки, которые возвращаются сами</strong>: Приложение замечает, что вы покупаете регулярно, и предлагает это в нужный момент.</li><li><strong>Меню на неделю</strong>: Планируйте блюда и добавляйте их ингредиенты в список одним касанием.</li></ul>
+    <p>Она даёт это на оплаченный период; Atria.Eponym поддерживает работу приложения в течение этого периода, без обязательств сверх него.</p>
+    <h2>Цена, пробный период и продление</h2>
+    <ul><li>9,99 € в год (цена во Франции, все налоги включены; магазин показывает цену в вашей стране до покупки).</li><li>14 дней бесплатного пробного периода для тех, у кого его ещё не было. Если вы отмените подписку во время пробного периода, ничего не спишется.</li><li>Иначе цена списывается в конце пробного периода, затем подписка автоматически продлевается каждый год.</li><li>Платит один человек; все члены семьи пользуются, пока действует его подписка.</li></ul>
+    <h2>Без обязательств</h2>
+    <p>Отменить можно в любой момент, бесплатно, в ваших подписках Google Play или App Store (туда ведёт кнопка «Управлять подпиской / отменить» в приложении). Доступ сохраняется до конца уже оплаченного периода, который не возвращается автоматически. Платежи и возвраты проходят через магазин, где оформлена подписка (Google Play или App Store), по его правилам.</p>
+    <h2>Источники и ограничения</h2>
+    <p>У Молоко кончилось! нет внешних источников: в списке только то, что в него записывают члены вашей семьи. Он передаётся с одного телефона на другой через сервер в Европе; без сети приложение сообщает об этом, и ваши изменения отправляются, когда сеть вернётся.</p>
+    <p>Несмотря на всю нашу тщательность, задержка, ошибка или сбой остаются возможными — в приложении, у хостинга сервера, в магазинах или в службах уведомлений Google и Apple: уведомление может прийти с опозданием или не прийти вовсе. В случае сомнения откройте приложение при подключении к сети: верным считается список, который оно показывает.</p>
+    <p>Atria.Eponym, независимый разработчик из Франции, не управляет ни сетями, ни магазинами, ни этими службами. В пределах, допускаемых законом, он не отвечает за последствия задержки или сбоя синхронизации либо уведомлений. Ваши законные права потребителя остаются неизменными.</p>
+    <h2>Контакты</h2>
+    <p>Atria.Eponym, независимый разработчик из Франции · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-uk" lang="uk" data-title="Умови продажу підписки Plus — Молоко скінчилося!" hidden>
+    <h1>Умови продажу підписки Plus</h1>
+    <p class="muted">Молоко скінчилося! · Оновлено 9 грудня 2026 р.</p>
+    <h2>Що безкоштовно</h2>
+    <p>Спільний список покупок для членів родини безкоштовний, з підпискою чи без: додавати, позначати, бачити, хто що просив, запрошувати родину.</p>
+    <h2>Що дає підписка</h2>
+    <p>Підписка Plus додає для всієї родини (не більше 12 осіб):</p>
+    <ul><li><strong>Особливі списки</strong>: Окремий список для свята чи відпустки, не змішаний із домашнім.</li><li><strong>Мої магазини та їхні відділи</strong>: Список іде в порядку відділів вашого магазину.</li><li><strong>Постійні покупки, що повертаються самі</strong>: Застосунок помічає, що ви купуєте регулярно, і пропонує це вчасно.</li><li><strong>Меню на тиждень</strong>: Плануйте страви та додавайте їхні інгредієнти до списку одним дотиком.</li></ul>
+    <p>Вона дає це на оплачений період; Atria.Eponym підтримує роботу застосунку протягом цього періоду, без зобов&#x27;язань понад нього.</p>
+    <h2>Ціна, пробний період і поновлення</h2>
+    <ul><li>9,99 € на рік (ціна у Франції, усі податки включено; магазин показує ціну у вашій країні перед покупкою).</li><li>14 днів безкоштовного пробного періоду для тих, хто його ще не мав. Якщо ви скасуєте підписку під час пробного періоду, нічого не буде списано.</li><li>Інакше ціну буде списано наприкінці пробного періоду, а потім підписка автоматично поновлюватиметься щороку.</li><li>Платить одна особа; усі члени родини користуються, поки діє її підписка.</li></ul>
+    <h2>Без зобов&#x27;язань</h2>
+    <p>Скасувати можна будь-коли, безкоштовно, у ваших підписках Google Play або App Store (туди веде кнопка «Керувати підпискою / скасувати» у застосунку). Доступ зберігається до кінця вже оплаченого періоду, який не повертається автоматично. Платежі й повернення проходять через магазин, де оформлено підписку (Google Play або App Store), за його правилами.</p>
+    <h2>Джерела та обмеження</h2>
+    <p>Молоко скінчилося! не має зовнішніх джерел: у списку лише те, що записують у нього члени вашої родини. Він передається з одного телефона на інший через сервер у Європі; без мережі застосунок повідомляє про це, а ваші зміни надсилаються, щойно мережа повернеться.</p>
+    <p>Попри всю нашу ретельність, затримка, помилка чи збій залишаються можливими — у застосунку, у хостингу сервера, у магазинах або в службах сповіщень Google і Apple: сповіщення може прийти із запізненням або не прийти зовсім. У разі сумніву відкрийте застосунок із мережею: чинним є список, який він показує.</p>
+    <p>Atria.Eponym, незалежний розробник із Франції, не керує ні мережами, ні магазинами, ні цими службами. У межах, дозволених законом, він не відповідає за наслідки затримки чи збою синхронізації або сповіщень. Ваші законні права споживача залишаються незмінними.</p>
+    <h2>Контакти</h2>
+    <p>Atria.Eponym, незалежний розробник із Франції · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-ar" lang="ar" dir="rtl" data-title="شروط بيع اشتراك Plus — نفد الحليب!" hidden>
+    <h1>شروط بيع اشتراك Plus</h1>
+    <p class="muted">نفد الحليب! · تاريخ التحديث: 9 ديسمبر 2026</p>
+    <h2>ما هو مجاني</h2>
+    <p>قائمة التسوق المشتركة بين أفراد العائلة مجانية، مع الاشتراك أو بدونه: الإضافة، والتأشير، ومعرفة من طلب ماذا، ودعوة عائلتكم.</p>
+    <h2>ما يقدّمه الاشتراك</h2>
+    <p>يضيف اشتراك Plus للعائلة كلها (12 شخصًا على الأكثر):</p>
+    <ul><li><strong>قوائم خاصة</strong>: قائمة مستقلة لحفلة أو للعطلة، منفصلة عن قائمة المنزل.</li><li><strong>متاجري وأقسامها</strong>: تتبع القائمة ترتيب أقسام متجركم.</li><li><strong>المشتريات المعتادة التي تعود وحدها</strong>: يلاحظ التطبيق ما تشترونه بانتظام ويقترحه في الوقت المناسب.</li><li><strong>قوائم طعام الأسبوع</strong>: خطّطوا الوجبات وأضيفوا مكوّناتها إلى القائمة بلمسة واحدة.</li></ul>
+    <p>ويقدّمها طوال المدة المدفوعة؛ وتحافظ Atria.Eponym على عمل التطبيق خلال هذه المدة، دون أي التزام بعدها.</p>
+    <h2>السعر والتجربة والتجديد</h2>
+    <ul><li>9.99 € سنويًا (السعر في فرنسا شاملًا جميع الضرائب؛ يعرض المتجر سعر بلدكم قبل الشراء).</li><li>تجربة مجانية لمدة 14 يومًا لمن لم يحصل عليها من قبل. إذا ألغيتم خلال التجربة فلن يُقتطع أي مبلغ.</li><li>وإلا يُقتطع السعر في نهاية التجربة، ثم يتجدد تلقائيًا كل سنة.</li><li>يدفع شخص واحد؛ ويستفيد جميع أفراد العائلة ما دام اشتراكه ساريًا.</li></ul>
+    <h2>دون التزام</h2>
+    <p>يمكن الإلغاء في أي وقت ودون رسوم من اشتراكاتكم في Google Play أو App Store (يقود إليها زر «إدارة / إلغاء اشتراكي» في التطبيق). يبقى الوصول مفتوحًا حتى نهاية المدة المدفوعة مسبقًا، والتي لا تُستردّ تلقائيًا. تمرّ المدفوعات والمبالغ المستردة عبر المتجر الذي اشتُري منه الاشتراك (Google Play أو App Store)، وفق قواعده الخاصة.</p>
+    <h2>المصادر والحدود</h2>
+    <p>ليس لتطبيق نفد الحليب! أي مصدر خارجي: لا تحتوي القائمة إلا على ما يكتبه فيها أفراد عائلتكم. تنتقل من هاتف إلى آخر عبر خادم مستضاف في أوروبا؛ وعند انقطاع الشبكة يُظهر التطبيق ذلك وتُرسَل تغييراتكم عند عودة الشبكة.</p>
+    <p>رغم كل عنايتنا، يبقى التأخير أو الخطأ أو الانقطاع ممكنًا، في التطبيق كما لدى مستضيف الخادم أو المتاجر أو خدمات الإشعارات لدى Google وApple: قد يصل الإشعار متأخرًا أو لا يصل أبدًا. عند الشك، افتحوا التطبيق مع اتصال بالشبكة: فالقائمة التي يعرضها هي المعتمدة.</p>
+    <p>لا تتحكم Atria.Eponym، المطوّر المستقل المقيم في فرنسا، في الشبكات ولا في المتاجر ولا في هذه الخدمات. وفي الحدود التي يسمح بها القانون، لا تتحمّل عواقب أي تأخير أو انقطاع في المزامنة أو الإشعارات. وتبقى حقوقكم القانونية كمستهلكين دون تغيير.</p>
+    <h2>التواصل</h2>
+    <p>Atria.Eponym، مطوّر مستقل مقيم في فرنسا · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-he" lang="he" dir="rtl" data-title="תנאי המכירה של מינוי Plus — נגמר החלב!" hidden>
+    <h1>תנאי המכירה של מינוי Plus</h1>
+    <p class="muted">נגמר החלב! · עודכן ב־9 בדצמבר 2026</p>
+    <h2>מה בחינם</h2>
+    <p>רשימת הקניות המשותפת לבני המשפחה היא בחינם, עם מינוי או בלעדיו: הוספה, סימון, לראות מי ביקש מה, הזמנת המשפחה.</p>
+    <h2>מה המינוי נותן</h2>
+    <p>מינוי Plus מוסיף לכל המשפחה (עד 12 אנשים):</p>
+    <ul><li><strong>רשימות מיוחדות</strong>: רשימה נפרדת למסיבה או לחופשה, בלי לערבב עם רשימת הבית.</li><li><strong>החנויות שלי והמחלקות שלהן</strong>: הרשימה עוקבת אחר סדר המחלקות בחנות שלכם.</li><li><strong>הקבועים שחוזרים מעצמם</strong>: האפליקציה מזהה מה אתם קונים בקביעות ומציעה זאת בזמן הנכון.</li><li><strong>התפריטים של השבוע</strong>: תכננו את הארוחות והוסיפו את המרכיבים לרשימה בנגיעה אחת.</li></ul>
+    <p>הוא נותן אותם לתקופה ששולמה; Atria.Eponym שומר על פעולת האפליקציה במהלך תקופה זו, ללא התחייבות מעבר לה.</p>
+    <h2>מחיר, תקופת ניסיון וחידוש</h2>
+    <ul><li>‎9.99 €‎ לשנה (מחיר בצרפת, כולל כל המסים; החנות מציגה את המחיר במדינה שלכם לפני הרכישה).</li><li>14 ימי ניסיון בחינם למי שלא קיבל אותם מעולם. אם תבטלו במהלך תקופת הניסיון, לא ייגבה דבר.</li><li>אחרת, המחיר נגבה בסוף תקופת הניסיון ומתחדש אוטומטית מדי שנה.</li><li>אדם אחד משלם; כל בני המשפחה נהנים כל עוד המינוי שלו בתוקף.</li></ul>
+    <h2>ללא התחייבות</h2>
+    <p>ניתן לבטל בכל עת, ללא עלות, במינויים שלכם ב־Google Play או ב־App Store (הכפתור „ניהול / ביטול המינוי שלי” באפליקציה מוביל לשם). הגישה נשארת פתוחה עד סוף התקופה שכבר שולמה, שאינה מוחזרת אוטומטית. תשלומים והחזרים עוברים דרך החנות שבה נרכש המינוי (Google Play או App Store), לפי הכללים שלה.</p>
+    <h2>מקורות ומגבלות</h2>
+    <p>ל־נגמר החלב! אין מקור חיצוני: הרשימה מכילה רק את מה שבני המשפחה שלכם כותבים בה. היא עוברת מטלפון לטלפון דרך שרת המאוחסן באירופה; ללא רשת, האפליקציה מציינת זאת והשינויים שלכם נשלחים כשהרשת חוזרת.</p>
+    <p>למרות כל הקפדתנו, עיכוב, שגיאה או הפסקה עדיין אפשריים, באפליקציה וגם אצל מארח השרת, בחנויות או בשירותי ההתראות של Google ו־Apple: התראה עלולה להגיע באיחור או לא להגיע כלל. במקרה של ספק, פתחו את האפליקציה עם חיבור לרשת: הרשימה שהיא מציגה היא הקובעת.</p>
+    <p>Atria.Eponym, מפתח עצמאי הפועל בצרפת, אינו שולט ברשתות, בחנויות או בשירותים אלה. במידה שהחוק מתיר, הוא אינו אחראי לתוצאות של עיכוב או הפסקה בסנכרון או בהתראות. זכויותיכם החוקיות כצרכנים נשארות ללא שינוי.</p>
+    <h2>יצירת קשר</h2>
+    <p>Atria.Eponym, מפתח עצמאי שפועל בצרפת · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-fa" lang="fa" dir="rtl" data-title="شرایط فروش اشتراک Plus — شیر تمام شد!" hidden>
+    <h1>شرایط فروش اشتراک Plus</h1>
+    <p class="muted">شیر تمام شد! · به‌روزرسانی: ۹ دسامبر ۲۰۲۶</p>
+    <h2>چه چیزی رایگان است</h2>
+    <p>فهرست خرید مشترک میان اعضای یک خانواده رایگان است، با اشتراک یا بدون آن: افزودن، علامت زدن، دیدن اینکه چه کسی چه چیزی خواسته، دعوت از خانواده.</p>
+    <h2>اشتراک چه می‌دهد</h2>
+    <p>اشتراک Plus برای همهٔ خانواده (حداکثر ۱۲ نفر) این‌ها را اضافه می‌کند:</p>
+    <ul><li><strong>فهرست‌های ویژه</strong>: فهرستی جدا برای یک جشن یا تعطیلات، بدون قاطی شدن با فهرست خانه.</li><li><strong>فروشگاه‌های من و بخش‌هایشان</strong>: فهرست از ترتیب بخش‌های فروشگاه شما پیروی می‌کند.</li><li><strong>خریدهای همیشگی که خودشان برمی‌گردند</strong>: برنامه آنچه را مرتب می‌خرید تشخیص می‌دهد و به‌موقع پیشنهاد می‌کند.</li><li><strong>برنامهٔ غذایی هفته</strong>: غذاها را برنامه‌ریزی کنید و مواد آن‌ها را با یک لمس به فهرست بیفزایید.</li></ul>
+    <p>آن‌ها را برای دورهٔ پرداخت‌شده می‌دهد؛ Atria.Eponym در این دوره برنامه را فعال نگه می‌دارد، بی‌هیچ تعهدی پس از آن.</p>
+    <h2>قیمت، دورهٔ آزمایشی و تمدید</h2>
+    <ul><li>سالانه ۹٫۹۹ یورو (قیمت در فرانسه با همهٔ مالیات‌ها؛ فروشگاه پیش از خرید قیمت کشور شما را نشان می‌دهد).</li><li>۱۴ روز آزمایش رایگان برای کسی که هرگز آن را نداشته است. اگر در دورهٔ آزمایشی لغو کنید، هیچ مبلغی برداشت نمی‌شود.</li><li>در غیر این صورت، قیمت در پایان دورهٔ آزمایشی برداشت می‌شود و سپس هر سال خودکار تمدید می‌شود.</li><li>یک نفر پرداخت می‌کند؛ تا وقتی اشتراک او برقرار است، همهٔ اعضای خانواده بهره می‌برند.</li></ul>
+    <h2>بدون تعهد</h2>
+    <p>هر زمان و بی‌هزینه در اشتراک‌های Google Play یا App Store قابل لغو است (دکمهٔ «مدیریت / لغو اشتراک من» در برنامه شما را به آنجا می‌برد). دسترسی تا پایان دورهٔ پرداخت‌شده باز می‌ماند و این دوره به‌طور خودکار بازپرداخت نمی‌شود. پرداخت‌ها و بازپرداخت‌ها از طریق فروشگاهی انجام می‌شود که اشتراک از آن خریده شده (Google Play یا App Store)، طبق قوانین خود آن.</p>
+    <h2>منابع و محدودیت‌ها</h2>
+    <p>شیر تمام شد! هیچ منبع بیرونی ندارد: فهرست فقط شامل چیزی است که اعضای خانوادهٔ شما در آن می‌نویسند. از راه سروری میزبانی‌شده در اروپا از گوشی‌ای به گوشی دیگر می‌رود؛ بدون شبکه، برنامه این را نشان می‌دهد و تغییرات شما با بازگشت شبکه فرستاده می‌شوند.</p>
+    <p>با وجود همهٔ دقت ما، تأخیر، خطا یا قطعی همچنان ممکن است، در برنامه و نیز نزد میزبان سرور، فروشگاه‌ها یا سرویس‌های اعلان Google و Apple: ممکن است اعلانی دیر برسد یا اصلاً نرسد. در صورت تردید، برنامه را با اتصال به شبکه باز کنید: فهرستی که نشان می‌دهد معتبر است.</p>
+    <p>Atria.Eponym، توسعه‌دهندهٔ مستقل مستقر در فرانسه، بر شبکه‌ها، فروشگاه‌ها و این سرویس‌ها کنترلی ندارد. در حدودی که قانون اجازه می‌دهد، مسئول پیامدهای تأخیر یا قطعی همگام‌سازی یا اعلان‌ها نیست. حقوق قانونی شما به‌عنوان مصرف‌کننده بدون تغییر باقی می‌ماند.</p>
+    <h2>تماس</h2>
+    <p>Atria.Eponym، توسعه‌دهندهٔ مستقل مستقر در فرانسه · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-ur" lang="ur" dir="rtl" data-title="Plus سبسکرپشن کی فروخت کی شرائط — دودھ ختم ہو گیا!" hidden>
+    <h1>Plus سبسکرپشن کی فروخت کی شرائط</h1>
+    <p class="muted">دودھ ختم ہو گیا! · تازہ کاری: 9 دسمبر 2026</p>
+    <h2>کیا مفت ہے</h2>
+    <p>خاندان کے افراد کے درمیان مشترکہ خریداری کی فہرست مفت ہے، سبسکرپشن کے ساتھ یا اس کے بغیر: شامل کرنا، نشان لگانا، یہ دیکھنا کہ کس نے کیا مانگا، اپنے خاندان کو مدعو کرنا۔</p>
+    <h2>سبسکرپشن کیا دیتی ہے</h2>
+    <p>Plus سبسکرپشن پورے خاندان (زیادہ سے زیادہ 12 افراد) کے لیے یہ شامل کرتی ہے:</p>
+    <ul><li><strong>خاص فہرستیں</strong>: کسی تقریب یا چھٹیوں کے لیے الگ فہرست، گھر کی فہرست سے جدا۔</li><li><strong>میری دکانیں اور ان کے شعبے</strong>: فہرست آپ کی دکان کے حصوں کی ترتیب پر چلتی ہے۔</li><li><strong>باقاعدہ چیزیں جو خود لوٹ آتی ہیں</strong>: ایپ دیکھتی ہے کہ آپ باقاعدگی سے کیا خریدتے ہیں اور صحیح وقت پر تجویز کرتی ہے۔</li><li><strong>ہفتے کے مینو</strong>: کھانوں کی منصوبہ بندی کریں اور ایک ٹچ سے ان کے اجزاء فہرست میں شامل کریں۔</li></ul>
+    <p>یہ انہیں ادا شدہ مدت کے لیے دیتی ہے؛ Atria.Eponym اس مدت کے دوران ایپ کو چالو رکھتا ہے، اس کے بعد کسی پابندی کے بغیر۔</p>
+    <h2>قیمت، آزمائش اور تجدید</h2>
+    <ul><li>سالانہ 9.99 € (فرانس میں قیمت، تمام ٹیکس شامل؛ اسٹور خریداری سے پہلے آپ کے ملک کی قیمت دکھاتا ہے)۔</li><li>ان لوگوں کے لیے 14 دن کی مفت آزمائش جنہوں نے یہ کبھی نہیں لی۔ اگر آپ آزمائش کے دوران منسوخ کریں تو کچھ نہیں کاٹا جاتا۔</li><li>ورنہ قیمت آزمائش کے اختتام پر کاٹی جاتی ہے، پھر ہر سال خود بخود تجدید ہوتی ہے۔</li><li>ایک شخص ادائیگی کرتا ہے؛ جب تک اس کی سبسکرپشن جاری ہے، خاندان کے تمام افراد فائدہ اٹھاتے ہیں۔</li></ul>
+    <h2>کوئی پابندی نہیں</h2>
+    <p>Google Play یا App Store میں اپنی سبسکرپشنز سے کسی بھی وقت، بغیر کسی خرچ کے منسوخ کی جا سکتی ہے (ایپ کا “میری سبسکرپشن کا انتظام / منسوخی” بٹن وہاں لے جاتا ہے)۔ رسائی پہلے سے ادا شدہ مدت کے اختتام تک کھلی رہتی ہے، جو خود بخود واپس نہیں کی جاتی۔ ادائیگیاں اور رقم کی واپسی اسی اسٹور کے ذریعے ہوتی ہیں جہاں سے سبسکرپشن لی گئی (Google Play یا App Store)، اس کے اپنے قواعد کے مطابق۔</p>
+    <h2>ذرائع اور حدود</h2>
+    <p>دودھ ختم ہو گیا! کا کوئی بیرونی ذریعہ نہیں: فہرست میں صرف وہی ہوتا ہے جو آپ کے خاندان کے افراد اس میں لکھتے ہیں۔ یہ یورپ میں میزبانی کیے گئے ایک سرور کے ذریعے ایک فون سے دوسرے فون تک جاتی ہے؛ نیٹ ورک نہ ہو تو ایپ یہ بتاتی ہے اور آپ کی تبدیلیاں نیٹ ورک واپس آنے پر بھیجی جاتی ہیں۔</p>
+    <p>ہماری پوری احتیاط کے باوجود، تاخیر، غلطی یا رکاوٹ ممکن ہے، ایپ میں بھی اور سرور کے میزبان، اسٹورز یا Google اور Apple کی اطلاعاتی سروسز میں بھی: کوئی اطلاع دیر سے پہنچ سکتی ہے یا بالکل نہیں۔ شک کی صورت میں ایپ کو نیٹ ورک کے ساتھ کھولیں: جو فہرست وہ دکھاتی ہے وہی معتبر ہے۔</p>
+    <p>Atria.Eponym، فرانس میں قائم ایک آزاد ڈویلپر، نہ نیٹ ورکس، نہ اسٹورز اور نہ ان سروسز پر اختیار رکھتا ہے۔ قانون کی اجازت کی حد تک، وہ ہم آہنگی یا اطلاعات کی تاخیر یا رکاوٹ کے نتائج کا ذمہ دار نہیں۔ بطور صارف آپ کے قانونی حقوق برقرار رہتے ہیں۔</p>
+    <h2>رابطہ</h2>
+    <p>Atria.Eponym، فرانس میں مقیم آزاد ڈویلپر · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-hi" lang="hi" data-title="Plus सदस्यता की बिक्री शर्तें — दूध ख़त्म हो गया!" hidden>
+    <h1>Plus सदस्यता की बिक्री शर्तें</h1>
+    <p class="muted">दूध ख़त्म हो गया! · अद्यतन: 9 दिसंबर 2026</p>
+    <h2>क्या मुफ़्त है</h2>
+    <p>परिवार के सदस्यों के बीच साझा की गई ख़रीदारी सूची मुफ़्त है, सदस्यता के साथ या उसके बिना: जोड़ना, टिक करना, देखना कि किसने क्या माँगा, अपने परिवार को आमंत्रित करना।</p>
+    <h2>सदस्यता क्या देती है</h2>
+    <p>Plus सदस्यता पूरे परिवार (अधिकतम 12 लोग) के लिए यह जोड़ती है:</p>
+    <ul><li><strong>ख़ास सूचियाँ</strong>: किसी त्योहार या छुट्टियों के लिए अलग सूची, घर की सूची से अलग।</li><li><strong>मेरी दुकानें और उनके विभाग</strong>: सूची आपकी दुकान के सेक्शन के क्रम में चलती है।</li><li><strong>नियमित आइटम जो अपने-आप लौट आते हैं</strong>: ऐप पहचानता है कि आप नियमित रूप से क्या ख़रीदते हैं और सही समय पर सुझाता है।</li><li><strong>हफ़्ते के मेनू</strong>: भोजन की योजना बनाएँ और एक स्पर्श में उनकी सामग्री सूची में डालें।</li></ul>
+    <p>यह इन्हें भुगतान की गई अवधि के लिए देती है; Atria.Eponym इस अवधि में ऐप को चालू रखता है, उसके बाद किसी प्रतिबद्धता के बिना।</p>
+    <h2>मूल्य, परीक्षण और नवीनीकरण</h2>
+    <ul><li>प्रति वर्ष 9.99 € (फ़्रांस में मूल्य, सभी कर सहित; स्टोर ख़रीद से पहले आपके देश का मूल्य दिखाता है)।</li><li>जिन्होंने इसे कभी नहीं लिया, उनके लिए 14 दिन का मुफ़्त परीक्षण। यदि आप परीक्षण के दौरान रद्द करते हैं, तो कुछ नहीं काटा जाता।</li><li>अन्यथा, मूल्य परीक्षण के अंत में काटा जाता है, फिर हर साल स्वतः नवीनीकृत होता है।</li><li>एक व्यक्ति भुगतान करता है; जब तक उसकी सदस्यता चलती है, परिवार के सभी सदस्य लाभ उठाते हैं।</li></ul>
+    <h2>कोई प्रतिबद्धता नहीं</h2>
+    <p>Google Play या App Store में अपनी सदस्यताओं से किसी भी समय, बिना शुल्क रद्द की जा सकती है (ऐप का “मेरा सब्सक्रिप्शन प्रबंधित करें / रद्द करें” बटन वहाँ ले जाता है)। पहुँच पहले से भुगतान की गई अवधि के अंत तक खुली रहती है, जिसकी राशि स्वतः वापस नहीं की जाती। भुगतान और धनवापसी उसी स्टोर के माध्यम से होते हैं जहाँ सदस्यता ली गई थी (Google Play या App Store), उसके अपने नियमों के अनुसार।</p>
+    <h2>स्रोत और सीमाएँ</h2>
+    <p>दूध ख़त्म हो गया! का कोई बाहरी स्रोत नहीं है: सूची में केवल वही होता है जो आपके परिवार के सदस्य उसमें लिखते हैं। यह यूरोप में होस्ट किए गए एक सर्वर के ज़रिए एक फ़ोन से दूसरे फ़ोन तक जाती है; नेटवर्क न होने पर ऐप यह बताता है और नेटवर्क लौटने पर आपके बदलाव भेजे जाते हैं।</p>
+    <p>हमारी पूरी सावधानी के बावजूद, देरी, त्रुटि या रुकावट संभव है, ऐप में भी और सर्वर के होस्ट, स्टोर या Google और Apple की सूचना सेवाओं में भी: कोई सूचना देर से पहुँच सकती है या बिल्कुल नहीं। संदेह होने पर ऐप को नेटवर्क के साथ खोलें: जो सूची वह दिखाता है, वही मान्य है।</p>
+    <p>Atria.Eponym, फ़्रांस में स्थित एक स्वतंत्र डेवलपर, न नेटवर्कों, न स्टोरों और न इन सेवाओं को नियंत्रित करता है। क़ानून द्वारा अनुमत सीमा तक, वह सिंक या सूचनाओं में देरी या रुकावट के परिणामों के लिए उत्तरदायी नहीं है। उपभोक्ता के रूप में आपके क़ानूनी अधिकार अपरिवर्तित रहते हैं।</p>
+    <h2>संपर्क</h2>
+    <p>Atria.Eponym, फ़्रांस में स्थित स्वतंत्र डेवलपर · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-bn" lang="bn" data-title="Plus সাবস্ক্রিপশনের বিক্রয় শর্তাবলি — দুধ শেষ!" hidden>
+    <h1>Plus সাবস্ক্রিপশনের বিক্রয় শর্তাবলি</h1>
+    <p class="muted">দুধ শেষ! · হালনাগাদ: ৯ ডিসেম্বর ২০২৬</p>
+    <h2>কী বিনামূল্যে</h2>
+    <p>পরিবারের সদস্যদের মধ্যে ভাগ করা কেনাকাটার তালিকা বিনামূল্যে, সাবস্ক্রিপশন থাকুক বা না থাকুক: যোগ করা, টিক দেওয়া, কে কী চেয়েছে দেখা, পরিবারকে আমন্ত্রণ জানানো।</p>
+    <h2>সাবস্ক্রিপশন কী দেয়</h2>
+    <p>Plus সাবস্ক্রিপশন পুরো পরিবারের জন্য (সর্বোচ্চ ১২ জন) যোগ করে:</p>
+    <ul><li><strong>বিশেষ তালিকা</strong>: কোনো উৎসব বা ছুটির জন্য আলাদা তালিকা, বাড়ির তালিকা থেকে আলাদা।</li><li><strong>আমার দোকান ও তাদের বিভাগ</strong>: তালিকাটি আপনার দোকানের বিভাগের ক্রম অনুসরণ করে।</li><li><strong>নিয়মিত জিনিস যা নিজে থেকেই ফিরে আসে</strong>: অ্যাপটি আপনি নিয়মিত কী কেনেন তা লক্ষ করে এবং সঠিক সময়ে প্রস্তাব করে।</li><li><strong>সপ্তাহের মেনু</strong>: খাবারের পরিকল্পনা করুন এবং এক স্পর্শে উপকরণগুলো তালিকায় যোগ করুন।</li></ul>
+    <p>এগুলি পরিশোধিত সময়কালের জন্য দেয়; Atria.Eponym এই সময়ে অ্যাপটি চালু রাখে, তার পরে কোনো প্রতিশ্রুতি ছাড়া।</p>
+    <h2>মূল্য, ট্রায়াল ও নবায়ন</h2>
+    <ul><li>বছরে ৯.৯৯ € (ফ্রান্সে মূল্য, সব কর সহ; কেনার আগে স্টোর আপনার দেশের মূল্য দেখায়)।</li><li>যাঁরা আগে কখনো পাননি তাঁদের জন্য ১৪ দিনের বিনামূল্যে ট্রায়াল। ট্রায়ালের মধ্যে বাতিল করলে কিছুই কাটা হয় না।</li><li>অন্যথায় ট্রায়ালের শেষে মূল্য কাটা হয়, তারপর প্রতি বছর স্বয়ংক্রিয়ভাবে নবায়ন হয়।</li><li>একজন অর্থ প্রদান করেন; তাঁর সাবস্ক্রিপশন চালু থাকা পর্যন্ত পরিবারের সব সদস্য সুবিধা পান।</li></ul>
+    <h2>কোনো বাধ্যবাধকতা নেই</h2>
+    <p>Google Play বা App Store-এ আপনার সাবস্ক্রিপশন থেকে যেকোনো সময়, বিনা খরচে বাতিল করা যায় (অ্যাপের “আমার সাবস্ক্রিপশন পরিচালনা / বাতিল করুন” বোতাম সেখানে নিয়ে যায়)। ইতিমধ্যে পরিশোধিত সময়ের শেষ পর্যন্ত অ্যাক্সেস খোলা থাকে, যা স্বয়ংক্রিয়ভাবে ফেরত দেওয়া হয় না। অর্থপ্রদান ও ফেরত সেই স্টোরের মাধ্যমে হয় যেখান থেকে সাবস্ক্রিপশন নেওয়া হয়েছে (Google Play বা App Store), তার নিজস্ব নিয়মে।</p>
+    <h2>উৎস ও সীমাবদ্ধতা</h2>
+    <p>দুধ শেষ!-এর কোনো বাইরের উৎস নেই: তালিকায় শুধু সেটুকুই থাকে যা আপনার পরিবারের সদস্যরা লেখেন। এটি ইউরোপে হোস্ট করা একটি সার্ভারের মাধ্যমে এক ফোন থেকে অন্য ফোনে যায়; নেটওয়ার্ক না থাকলে অ্যাপ তা জানায় এবং নেটওয়ার্ক ফিরলে আপনার পরিবর্তনগুলি পাঠানো হয়।</p>
+    <p>আমাদের সব যত্ন সত্ত্বেও বিলম্ব, ত্রুটি বা বিঘ্ন ঘটতে পারে, অ্যাপে এবং সার্ভারের হোস্ট, স্টোর বা Google ও Apple-এর বিজ্ঞপ্তি পরিষেবাতেও: কোনো বিজ্ঞপ্তি দেরিতে আসতে পারে বা একেবারেই না আসতে পারে। সন্দেহ হলে নেটওয়ার্কসহ অ্যাপটি খুলুন: এটি যে তালিকা দেখায় সেটিই চূড়ান্ত।</p>
+    <p>ফ্রান্সে প্রতিষ্ঠিত স্বাধীন ডেভেলপার Atria.Eponym নেটওয়ার্ক, স্টোর বা এই পরিষেবাগুলি নিয়ন্ত্রণ করে না। আইন যতটা অনুমতি দেয়, সেই সীমার মধ্যে সিঙ্ক বা বিজ্ঞপ্তির বিলম্ব বা বিঘ্নের পরিণতির জন্য তিনি দায়ী নন। ভোক্তা হিসেবে আপনার আইনি অধিকার অপরিবর্তিত থাকে।</p>
+    <h2>যোগাযোগ</h2>
+    <p>Atria.Eponym, ফ্রান্সে প্রতিষ্ঠিত স্বাধীন ডেভেলপার · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-th" lang="th" data-title="เงื่อนไขการขายของการสมัครสมาชิก Plus — นมหมดแล้ว!" hidden>
+    <h1>เงื่อนไขการขายของการสมัครสมาชิก Plus</h1>
+    <p class="muted">นมหมดแล้ว! · ปรับปรุงเมื่อ 9 ธันวาคม 2026</p>
+    <h2>สิ่งที่ใช้ได้ฟรี</h2>
+    <p>รายการซื้อของที่สมาชิกในครอบครัวใช้ร่วมกันนั้นฟรี ไม่ว่าจะสมัครสมาชิกหรือไม่: เพิ่ม ติ๊ก ดูว่าใครขออะไร เชิญครอบครัวของคุณ</p>
+    <h2>สิ่งที่การสมัครสมาชิกมอบให้</h2>
+    <p>การสมัครสมาชิก Plus เพิ่มสิ่งต่อไปนี้ให้ทั้งครอบครัว (สูงสุด 12 คน):</p>
+    <ul><li><strong>รายการพิเศษ</strong>: รายการแยกสำหรับงานเลี้ยงหรือวันหยุด ไม่ปนกับรายการของบ้าน</li><li><strong>ร้านของฉันและแผนกต่าง ๆ</strong>: รายการจะเรียงตามลำดับโซนในร้านของคุณ</li><li><strong>ของที่ซื้อประจำที่กลับมาเอง</strong>: แอปจะสังเกตสิ่งที่คุณซื้อเป็นประจำและเสนอให้ในเวลาที่เหมาะสม</li><li><strong>เมนูอาหารประจำสัปดาห์</strong>: วางแผนมื้ออาหารและใส่วัตถุดิบลงในรายการได้ในแตะเดียว</li></ul>
+    <p>โดยมอบให้ตลอดช่วงเวลาที่ชำระแล้ว Atria.Eponym ดูแลให้แอปทำงานได้ในช่วงเวลานั้น โดยไม่มีข้อผูกพันหลังจากนั้น</p>
+    <h2>ราคา ช่วงทดลอง และการต่ออายุ</h2>
+    <ul><li>9.99 € ต่อปี (ราคาในฝรั่งเศส รวมภาษีทั้งหมดแล้ว ร้านค้าจะแสดงราคาของประเทศคุณก่อนการซื้อ)</li><li>ทดลองใช้ฟรี 14 วันสำหรับผู้ที่ไม่เคยได้รับมาก่อน หากคุณยกเลิกระหว่างช่วงทดลอง จะไม่มีการเรียกเก็บเงิน</li><li>มิฉะนั้น จะเรียกเก็บเงินเมื่อสิ้นสุดช่วงทดลอง แล้วต่ออายุอัตโนมัติทุกปี</li><li>จ่ายเพียงคนเดียว สมาชิกทุกคนในครอบครัวได้ใช้ตราบที่การสมัครสมาชิกของผู้นั้นยังมีผล</li></ul>
+    <h2>ไม่มีข้อผูกมัด</h2>
+    <p>ยกเลิกได้ทุกเมื่อโดยไม่มีค่าใช้จ่าย ในการสมัครสมาชิกของคุณบน Google Play หรือ App Store (ปุ่ม “จัดการ / ยกเลิกการสมัครสมาชิก” ในแอปจะพาไปที่นั่น) การเข้าถึงยังคงเปิดอยู่จนสิ้นสุดช่วงเวลาที่ชำระแล้ว ซึ่งจะไม่ได้รับเงินคืนโดยอัตโนมัติ การชำระเงินและการคืนเงินดำเนินการผ่านร้านค้าที่สมัครสมาชิกไว้ (Google Play หรือ App Store) ตามกฎของร้านค้านั้น</p>
+    <h2>แหล่งข้อมูลและข้อจำกัด</h2>
+    <p>นมหมดแล้ว! ไม่มีแหล่งข้อมูลภายนอก รายการมีเพียงสิ่งที่สมาชิกในครอบครัวของคุณเขียนลงไป รายการส่งต่อจากโทรศัพท์เครื่องหนึ่งไปยังอีกเครื่องผ่านเซิร์ฟเวอร์ที่โฮสต์ในยุโรป เมื่อไม่มีเครือข่าย แอปจะแจ้งให้ทราบ และการเปลี่ยนแปลงของคุณจะถูกส่งเมื่อเครือข่ายกลับมา</p>
+    <p>แม้เราจะใส่ใจอย่างเต็มที่ ความล่าช้า ข้อผิดพลาด หรือการหยุดชะงักก็ยังอาจเกิดขึ้นได้ ทั้งในแอป ที่ผู้ให้บริการโฮสต์เซิร์ฟเวอร์ ร้านค้า หรือบริการแจ้งเตือนของ Google และ Apple การแจ้งเตือนอาจมาถึงช้าหรือไม่มาเลย หากไม่แน่ใจ โปรดเปิดแอปขณะเชื่อมต่อเครือข่าย รายการที่แอปแสดงคือรายการที่ถือเป็นหลัก</p>
+    <p>Atria.Eponym นักพัฒนาอิสระที่ตั้งอยู่ในฝรั่งเศส ไม่ได้ควบคุมเครือข่าย ร้านค้า หรือบริการเหล่านี้ ภายในขอบเขตที่กฎหมายอนุญาต จะไม่รับผิดชอบต่อผลที่เกิดจากความล่าช้าหรือการหยุดชะงักของการซิงค์หรือการแจ้งเตือน สิทธิตามกฎหมายของคุณในฐานะผู้บริโภคยังคงไม่เปลี่ยนแปลง</p>
+    <h2>ติดต่อ</h2>
+    <p>Atria.Eponym นักพัฒนาอิสระในฝรั่งเศส · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-vi" lang="vi" data-title="Điều kiện bán gói đăng ký Plus — Hết sữa rồi!" hidden>
+    <h1>Điều kiện bán gói đăng ký Plus</h1>
+    <p class="muted">Hết sữa rồi! · Cập nhật ngày 9 tháng 12 năm 2026</p>
+    <h2>Những gì miễn phí</h2>
+    <p>Danh sách mua sắm chia sẻ giữa các thành viên trong gia đình là miễn phí, dù có đăng ký hay không: thêm, đánh dấu, xem ai đã yêu cầu gì, mời gia đình của quý vị.</p>
+    <h2>Gói đăng ký mang lại gì</h2>
+    <p>Gói đăng ký Plus bổ sung cho cả gia đình (tối đa 12 người):</p>
+    <ul><li><strong>Danh sách đặc biệt</strong>: Một danh sách riêng cho bữa tiệc hay kỳ nghỉ, tách khỏi danh sách ở nhà.</li><li><strong>Cửa hàng của tôi và các quầy hàng</strong>: Danh sách theo thứ tự các quầy trong cửa hàng của quý vị.</li><li><strong>Món mua thường xuyên tự quay lại</strong>: Ứng dụng nhận ra những gì quý vị thường mua và gợi ý đúng lúc.</li><li><strong>Thực đơn trong tuần</strong>: Lên kế hoạch bữa ăn và thêm nguyên liệu vào danh sách chỉ với một chạm.</li></ul>
+    <p>Gói mang lại những điều này trong thời gian đã thanh toán; Atria.Eponym duy trì ứng dụng hoạt động trong thời gian đó, không có cam kết nào sau đó.</p>
+    <h2>Giá, dùng thử và gia hạn</h2>
+    <ul><li>9,99 € mỗi năm (giá tại Pháp, đã gồm thuế; cửa hàng hiển thị giá tại quốc gia của quý vị trước khi mua).</li><li>14 ngày dùng thử miễn phí cho người chưa từng dùng thử. Nếu quý vị hủy trong thời gian dùng thử, sẽ không bị trừ tiền.</li><li>Nếu không, giá sẽ được trừ khi hết thời gian dùng thử, sau đó tự động gia hạn mỗi năm.</li><li>Chỉ một người trả tiền; mọi thành viên trong gia đình đều được hưởng khi gói đăng ký của người đó còn hiệu lực.</li></ul>
+    <h2>Không ràng buộc</h2>
+    <p>Có thể hủy bất cứ lúc nào, miễn phí, trong mục đăng ký của Google Play hoặc App Store (nút “Quản lý / hủy gói đăng ký” trong ứng dụng sẽ dẫn đến đó). Quyền truy cập vẫn mở đến hết thời gian đã thanh toán, khoản này không được hoàn tiền tự động. Thanh toán và hoàn tiền đi qua cửa hàng nơi đã đăng ký (Google Play hoặc App Store), theo quy định riêng của cửa hàng đó.</p>
+    <h2>Nguồn và giới hạn</h2>
+    <p>Hết sữa rồi! không có nguồn bên ngoài nào: danh sách chỉ chứa những gì các thành viên trong gia đình quý vị ghi vào. Danh sách đi từ điện thoại này sang điện thoại khác qua một máy chủ đặt tại châu Âu; khi không có mạng, ứng dụng sẽ báo và các thay đổi của quý vị được gửi khi có mạng trở lại.</p>
+    <p>Dù chúng tôi hết sức cẩn thận, chậm trễ, lỗi hoặc gián đoạn vẫn có thể xảy ra, trong ứng dụng cũng như tại nhà cung cấp máy chủ, các cửa hàng hoặc dịch vụ thông báo của Google và Apple: một thông báo có thể đến muộn hoặc không đến. Khi có nghi ngờ, quý vị hãy mở ứng dụng khi có mạng: danh sách mà ứng dụng hiển thị là căn cứ.</p>
+    <p>Atria.Eponym, nhà phát triển độc lập tại Pháp, không kiểm soát mạng, cửa hàng hay các dịch vụ này. Trong phạm vi pháp luật cho phép, Atria.Eponym không chịu trách nhiệm về hậu quả của sự chậm trễ hay gián đoạn trong việc đồng bộ hoặc thông báo. Các quyền hợp pháp của quý vị với tư cách người tiêu dùng vẫn được giữ nguyên.</p>
+    <h2>Liên hệ</h2>
+    <p>Atria.Eponym, nhà phát triển độc lập tại Pháp · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-id" lang="id" data-title="Ketentuan penjualan langganan Plus — Susunya habis!" hidden>
+    <h1>Ketentuan penjualan langganan Plus</h1>
+    <p class="muted">Susunya habis! · Diperbarui 9 Desember 2026</p>
+    <h2>Yang gratis</h2>
+    <p>Daftar belanja yang dibagikan antaranggota keluarga gratis, dengan atau tanpa langganan: menambah, mencentang, melihat siapa meminta apa, mengundang keluarga Anda.</p>
+    <h2>Yang diberikan langganan</h2>
+    <p>Langganan Plus menambahkan untuk seluruh keluarga (maksimal 12 orang):</p>
+    <ul><li><strong>Daftar khusus</strong>: Daftar tersendiri untuk pesta atau liburan, terpisah dari daftar rumah.</li><li><strong>Toko saya dan lorongnya</strong>: Daftar mengikuti urutan lorong di toko Anda.</li><li><strong>Belanja rutin yang kembali sendiri</strong>: Aplikasi mengenali apa yang rutin Anda beli dan menyarankannya pada saat yang tepat.</li><li><strong>Menu mingguan</strong>: Rencanakan menu dan masukkan bahannya ke daftar dengan satu sentuhan.</li></ul>
+    <p>Semua itu diberikan selama periode yang dibayar; Atria.Eponym menjaga aplikasi tetap berjalan selama periode itu, tanpa komitmen sesudahnya.</p>
+    <h2>Harga, uji coba, dan perpanjangan</h2>
+    <ul><li>€9,99 per tahun (harga di Prancis, termasuk semua pajak; toko menampilkan harga negara Anda sebelum pembelian).</li><li>Uji coba gratis 14 hari bagi yang belum pernah mendapatkannya. Jika Anda membatalkan selama uji coba, tidak ada yang ditagih.</li><li>Jika tidak, harga ditagih di akhir uji coba, lalu diperpanjang otomatis setiap tahun.</li><li>Satu orang membayar; semua anggota keluarga menikmatinya selama langganannya berjalan.</li></ul>
+    <h2>Tanpa ikatan</h2>
+    <p>Dapat dibatalkan kapan saja, tanpa biaya, di langganan Google Play atau App Store Anda (tombol “Kelola / batalkan langganan saya” di aplikasi mengarah ke sana). Akses tetap terbuka hingga akhir periode yang sudah dibayar, yang tidak dikembalikan secara otomatis. Pembayaran dan pengembalian dana melalui toko tempat langganan dibuat (Google Play atau App Store), sesuai aturannya sendiri.</p>
+    <h2>Sumber dan batasan</h2>
+    <p>Susunya habis! tidak memiliki sumber luar: daftar hanya berisi apa yang ditulis anggota keluarga Anda. Daftar berpindah dari satu ponsel ke ponsel lain melalui server yang dihosting di Eropa; tanpa jaringan, aplikasi memberi tahu dan perubahan Anda dikirim saat jaringan kembali.</p>
+    <p>Meski kami sangat berhati-hati, keterlambatan, kesalahan, atau gangguan tetap mungkin terjadi, di aplikasi maupun di penyedia server, toko, atau layanan notifikasi Google dan Apple: notifikasi bisa datang terlambat atau tidak datang sama sekali. Jika ragu, buka aplikasi dengan jaringan: daftar yang ditampilkannya yang berlaku.</p>
+    <p>Atria.Eponym, pengembang independen yang berbasis di Prancis, tidak mengendalikan jaringan, toko, maupun layanan tersebut. Sejauh diizinkan oleh hukum, Atria.Eponym tidak bertanggung jawab atas akibat keterlambatan atau gangguan sinkronisasi maupun notifikasi. Hak hukum Anda sebagai konsumen tetap tidak berubah.</p>
+    <h2>Kontak</h2>
+    <p>Atria.Eponym, pengembang independen yang berbasis di Prancis · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-ja" lang="ja" data-title="Plus サブスクリプションの販売条件 — 牛乳がない！" hidden>
+    <h1>Plus サブスクリプションの販売条件</h1>
+    <p class="muted">牛乳がない！ · 2026年12月9日更新</p>
+    <h2>無料でできること</h2>
+    <p>家族のメンバーで共有する買い物リストは、サブスクリプションの有無にかかわらず無料です。追加、チェック、誰が何を頼んだかの確認、家族の招待ができます。</p>
+    <h2>サブスクリプションで使えるもの</h2>
+    <p>Plus サブスクリプションでは、家族全員（最大12人）に次の機能が加わります。</p>
+    <ul><li><strong>特別リスト</strong>: パーティーや休暇用に、家のリストとは別のリストを作れます。</li><li><strong>マイショップと売り場</strong>: リストがお店の売り場の順に並びます。</li><li><strong>自動で戻ってくる定番品</strong>: よく買うものをアプリが見つけて、ちょうどよいタイミングで提案します。</li><li><strong>1週間の献立</strong>: 献立を立てて、材料をワンタップでリストに追加できます。</li></ul>
+    <p>これらは支払済みの期間中にご利用いただけます。Atria.Eponym はその期間中アプリが動作するよう維持し、それ以降の約束はいたしません。</p>
+    <h2>料金・無料体験・更新</h2>
+    <ul><li>年額 9.99 €（フランスでの税込価格。購入前にストアがお住まいの国の価格を表示します）。</li><li>初めての方は14日間の無料体験をご利用いただけます。体験期間中に解約すれば、料金は一切かかりません。</li><li>解約しない場合は体験期間の終了時に料金が請求され、その後は毎年自動更新されます。</li><li>支払うのは1人だけです。その方のサブスクリプションが有効な間、家族全員がご利用いただけます。</li></ul>
+    <h2>契約の縛りなし</h2>
+    <p>Google Play または App Store のサブスクリプションからいつでも無料で解約できます（アプリの「定期購入の管理・解約」ボタンから移動できます）。すでに支払済みの期間の終わりまで引き続きご利用いただけますが、その分は自動では返金されません。支払いと返金は、サブスクリプションを購入したストア（Google Play または App Store）を通じ、そのストアの規約に従って行われます。</p>
+    <h2>情報源と限界</h2>
+    <p>牛乳がない！ は外部の情報源を使いません。リストに入っているのは、ご家族のメンバーが書き込んだ内容だけです。リストはヨーロッパにあるサーバーを経由して端末から端末へ届きます。ネットワークがないときはアプリがそのことを表示し、変更はネットワークが戻ったときに送信されます。</p>
+    <p>細心の注意を払っていますが、アプリ内でも、サーバーのホスティング事業者、ストア、Google や Apple の通知サービスでも、遅延・誤り・停止が起こる可能性はあります。通知が遅れたり、届かなかったりすることもあります。気になるときは、ネットワークにつながった状態でアプリを開いてください。アプリに表示されるリストが正となります。</p>
+    <p>フランスを拠点とする個人開発者 Atria.Eponym は、ネットワーク、ストア、これらのサービスを管理していません。法律で認められる範囲で、同期または通知の遅延・停止によって生じた結果について責任を負いません。消費者としての法的権利は、これにより何ら影響を受けません。</p>
+    <h2>お問い合わせ</h2>
+    <p>Atria.Eponym（フランスを拠点とする個人開発者） · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-ko" lang="ko" data-title="Plus 구독 판매 조건 — 우유가 떨어졌어요!" hidden>
+    <h1>Plus 구독 판매 조건</h1>
+    <p class="muted">우유가 떨어졌어요! · 2026년 12월 9일 업데이트</p>
+    <h2>무료로 제공되는 것</h2>
+    <p>가족 구성원이 함께 쓰는 장보기 목록은 구독 여부와 관계없이 무료입니다. 추가하기, 체크하기, 누가 무엇을 요청했는지 보기, 가족 초대하기.</p>
+    <h2>구독으로 제공되는 것</h2>
+    <p>Plus 구독은 가족 전체(최대 12명)에게 다음을 더해 드립니다.</p>
+    <ul><li><strong>특별 목록</strong>: 파티나 휴가를 위한 별도의 목록, 집 목록과 섞이지 않습니다.</li><li><strong>내 매장과 코너</strong>: 목록이 매장의 코너 순서를 따릅니다.</li><li><strong>저절로 다시 돌아오는 단골 품목</strong>: 자주 사는 물건을 앱이 알아보고 알맞은 때에 제안합니다.</li><li><strong>주간 식단</strong>: 식단을 계획하고 재료를 한 번의 터치로 목록에 추가하세요.</li></ul>
+    <p>이 기능들은 결제한 기간 동안 제공됩니다. Atria.Eponym은 그 기간 동안 앱이 작동하도록 유지하며, 그 이후에 대한 약정은 없습니다.</p>
+    <h2>가격, 무료 체험, 갱신</h2>
+    <ul><li>연 9.99 €(프랑스 가격, 모든 세금 포함. 스토어가 구매 전에 고객님 국가의 가격을 보여 드립니다).</li><li>처음 이용하시는 분께 14일 무료 체험을 드립니다. 체험 기간 중 해지하시면 아무것도 청구되지 않습니다.</li><li>그렇지 않으면 체험이 끝날 때 요금이 청구되고, 이후 매년 자동으로 갱신됩니다.</li><li>한 사람만 결제하면, 그 구독이 유지되는 동안 가족 모두가 이용할 수 있습니다.</li></ul>
+    <h2>약정 없음</h2>
+    <p>Google Play 또는 App Store의 구독 메뉴에서 언제든지 무료로 해지하실 수 있습니다(앱의 ‘내 구독 관리 / 해지’ 버튼으로 이동). 이미 결제한 기간이 끝날 때까지 이용하실 수 있으며, 그 기간은 자동으로 환불되지 않습니다. 결제와 환불은 구독한 스토어(Google Play 또는 App Store)를 통해 해당 스토어의 규정에 따라 처리됩니다.</p>
+    <h2>출처와 한계</h2>
+    <p>우유가 떨어졌어요!에는 외부 출처가 없습니다. 목록에는 가족 구성원이 직접 적은 내용만 들어 있습니다. 목록은 유럽에 있는 서버를 거쳐 휴대폰에서 휴대폰으로 전달되며, 네트워크가 없으면 앱이 이를 알려 드리고 변경 사항은 네트워크가 돌아오면 전송됩니다.</p>
+    <p>세심하게 관리하고 있지만, 앱은 물론 서버 호스팅 업체, 스토어, Google 및 Apple의 알림 서비스에서도 지연, 오류, 중단이 생길 수 있습니다. 알림이 늦게 오거나 오지 않을 수도 있습니다. 확실하지 않을 때는 네트워크에 연결된 상태에서 앱을 열어 주세요. 앱에 표시되는 목록이 기준입니다.</p>
+    <p>프랑스에 기반을 둔 개인 개발자 Atria.Eponym은 네트워크, 스토어, 이러한 서비스를 통제하지 않습니다. 법이 허용하는 범위 내에서, 동기화나 알림의 지연 또는 중단으로 인한 결과에 대해 책임지지 않습니다. 소비자로서의 법적 권리는 그대로 유지됩니다.</p>
+    <h2>연락처</h2>
+    <p>Atria.Eponym, 프랑스에 기반을 둔 개인 개발자 · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
+  <section id="l-zh" lang="zh" data-title="Plus 订阅销售条款 — 牛奶没了！" hidden>
+    <h1>Plus 订阅销售条款</h1>
+    <p class="muted">牛奶没了！ · 更新于 2026 年 12 月 9 日</p>
+    <h2>免费内容</h2>
+    <p>家庭成员共享的购物清单免费使用，无论是否订阅：添加、勾选、查看谁要了什么、邀请家人。</p>
+    <h2>订阅提供的内容</h2>
+    <p>Plus 订阅为全家（最多 12 人）增加：</p>
+    <ul><li><strong>特别清单</strong>: 为聚会或假期单独建一份清单，不与家里的清单混在一起。</li><li><strong>我的商店及其分区</strong>: 清单按您所去商店的货架顺序排列。</li><li><strong>自动回来的常购商品</strong>: 应用会发现您经常购买的东西，并在合适的时候提醒您。</li><li><strong>一周菜单</strong>: 规划餐食，一键把食材加入清单。</li></ul>
+    <p>这些功能在已付费期间内提供；Atria.Eponym 在此期间保持应用正常运行，此后不作承诺。</p>
+    <h2>价格、试用与续订</h2>
+    <ul><li>每年 9.99 €（法国价格，含全部税费；购买前商店会显示您所在国家/地区的价格）。</li><li>从未试用过的用户可免费试用 14 天。如在试用期内取消，不会扣除任何费用。</li><li>否则将在试用期结束时扣费，之后每年自动续订。</li><li>只需一人付费；在其订阅有效期间，全家成员均可使用。</li></ul>
+    <h2>无需承诺</h2>
+    <p>可随时在 Google Play 或 App Store 的订阅中免费取消（应用中的“管理 / 取消我的订阅”按钮可前往）。访问权限保留至已付费期间结束，该期间费用不会自动退还。付款和退款通过购买订阅的商店（Google Play 或 App Store）按其规则处理。</p>
+    <h2>来源与局限</h2>
+    <p>牛奶没了！ 没有任何外部来源：清单中只有您的家庭成员写入的内容。清单通过托管在欧洲的服务器在手机之间传递；没有网络时，应用会提示，您的更改将在网络恢复后发送。</p>
+    <p>尽管我们十分用心，应用本身以及服务器托管商、应用商店或 Google 和 Apple 的通知服务仍可能出现延迟、错误或中断：通知可能延迟送达，或根本收不到。如有疑问，请在联网状态下打开应用：以应用显示的清单为准。</p>
+    <p>Atria.Eponym 是位于法国的独立开发者，无法控制网络、应用商店或上述服务。在法律允许的范围内，对因同步或通知延迟、中断而产生的后果不承担责任。您作为消费者的法定权利不受影响。</p>
+    <h2>联系方式</h2>
+    <p>Atria.Eponym，位于法国的独立开发者 · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+  </section>
   <footer>© 2026 Atria.Eponym</footer>
 </main>
 <script>
-  // the page's language: the link chosen, else the browser's
-  function show(lang) {
-    document.getElementById("fr").hidden = lang !== "fr";
-    document.getElementById("en").hidden = lang !== "en";
-    document.documentElement.lang = lang;
-    document.title = lang === "fr" ? "Conditions de vente — Y'a plus d'lait !" : "Terms of sale — Who's finished the milk?";
+  // the page's language: the one in the address (#de), else the browser's, else French
+  const codes = ["fr", "en", "de", "es", "it", "pt", "pt-BR", "nl", "sv", "nb", "fi", "pl", "el", "tr", "ru", "uk", "ar", "he", "fa", "ur", "hi", "bn", "th", "vi", "id", "ja", "ko", "zh"];
+  function pick(wanted) {
+    wanted = (wanted || "").toLowerCase().replace(/^(no|nn)/, "nb").replace(/^iw/, "he").replace(/^in/, "id");
+    return codes.find(c => c.toLowerCase() === wanted) || codes.find(c => wanted.startsWith(c.toLowerCase().split("-")[0]) && (c !== "pt-BR" || wanted === "pt-br")) || null;
   }
-  const asked = location.hash.slice(1);
-  show(asked === "en" || asked === "fr" ? asked : ((navigator.language || "fr").toLowerCase().startsWith("fr") ? "fr" : "en"));
-  window.addEventListener("hashchange", () => { const h = location.hash.slice(1); if (h === "fr" || h === "en") show(h); });
+  function show(lang) {
+    for (const c of codes) document.getElementById("l-" + c).hidden = c !== lang;
+    const s = document.getElementById("l-" + lang);
+    document.documentElement.lang = lang;
+    document.documentElement.dir = s.dir || "ltr";
+    document.title = s.dataset.title;
+    document.getElementById("lang").value = lang;
+  }
+  const browser = (navigator.languages || [navigator.language || "fr"]).map(pick).find(Boolean);
+  show(pick(location.hash.slice(1)) || browser || "fr");
+  document.getElementById("lang").addEventListener("change", e => { history.replaceState(null, "", "#" + e.target.value); show(e.target.value); });
+  window.addEventListener("hashchange", () => { const l = pick(location.hash.slice(1)); if (l) show(l); });
 </script>
 </body>
 </html>
