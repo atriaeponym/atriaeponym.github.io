@@ -1,0 +1,5 @@
+# Legal amounts read by the app (no user data is ever sent). One line per period, from the given date:
+# from;smic;mg;min_am;min_am_title;employee_ppm;alsace_ppm;entretien_floor;spe_min;employer_ppm;deduction;source (cents)
+2026-06-01;1231;435;420;437;218800;13000;265;1231;446960;200;Urssaf, barèmes assistant maternel au 1er juin 2026 ; SMIC au 1er juin 2026
+2026-11-01;1231;435;420;437;218800;13000;265;1268;446960;200;Grille de l'avenant 11 (salariés du particulier employeur) au 1er novembre 2026 ; Urssaf
+2026-12-01;1251;439;420;437;218800;13000;265;1268;446960;200;SMIC et minimum garanti au 1er décembre 2026 (décret 2026-1082) ; service-public.gouv.fr
