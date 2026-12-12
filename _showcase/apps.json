@@ -848,7 +848,8 @@
         {
           "platform": "mac",
           "channel": "appstore",
-          "status": "soon"
+          "status": "live",
+          "url": "https://apps.apple.com/app/id6840887317"
         }
       ],
       "more": "fxy/",
