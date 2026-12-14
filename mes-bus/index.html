@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#141416">
+<title>Horaires de bus et tram à Grenoble en temps réel – Mes Bus</title>
+<meta name="description" content="Appli d&#x27;horaires de bus, tram et cars à Grenoble, Grésivaudan et Voironnais : les prochains passages en temps réel quand le réseau l&#x27;envoie. Sans compte.">
+<link rel="canonical" href="https://atriaeponym.com/mes-bus/">
+<link rel="alternate" hreflang="fr" href="https://atriaeponym.com/mes-bus/">
+<link rel="alternate" hreflang="x-default" href="https://atriaeponym.com/mes-bus/">
+<link rel="icon" href="/icons/mes-bus.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atria.Eponym">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://atriaeponym.com/mes-bus/">
+<meta property="og:title" content="Horaires de bus et tram à Grenoble en temps réel – Mes Bus">
+<meta property="og:description" content="Appli d&#x27;horaires de bus, tram et cars à Grenoble, Grésivaudan et Voironnais : les prochains passages en temps réel quand le réseau l&#x27;envoie. Sans compte.">
+<meta property="og:image" content="https://atriaeponym.com/icons/mes-bus.png">
+<meta name="twitter:card" content="summary">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#141416;--ink:#f2efe8;--muted:#a7a29a;--accent:#e9c46a;--accent2:#d4a64a;--on:#1a1306;
+      --line:rgba(255,255,255,.07);--card:rgba(255,255,255,.035)}
+html{background:var(--bg)}
+body{min-height:100vh;color:var(--ink);line-height:1.6;font-size:16px;
+     background:radial-gradient(circle at 92% 0,rgba(233,196,106,.16) 0,rgba(233,196,106,.04) 32%,transparent 60%),var(--bg) fixed;
+     font-family:-apple-system,'Segoe UI',Roboto,'Noto Sans',Helvetica,sans-serif;
+     display:flex;flex-direction:column;align-items:center;padding:48px 16px 32px;overflow-x:hidden}
+main{width:100%;max-width:640px;min-width:0;flex:1}
+.hero{text-align:center;max-width:520px;margin:0 auto}
+.icon{width:128px;height:128px;border-radius:29px;box-shadow:0 16px 40px rgba(0,0,0,.6);display:block;margin:0 auto 22px}
+h1{font-size:34px;font-weight:800;letter-spacing:-.5px;line-height:1.15}
+h1 .sub{display:block;margin-top:8px;font-size:19px;font-weight:600;letter-spacing:0;color:var(--muted)}
+.kicker{margin-top:14px;font-family:Menlo,'SF Mono',Consolas,monospace;font-size:12.5px;font-weight:700;letter-spacing:4px;color:var(--accent)}
+.lead{margin:22px auto 0;font-size:17.5px;max-width:520px}
+.promise{margin-top:10px;color:var(--muted);font-size:15px}
+.stores{display:grid;gap:12px;margin:30px auto 0;max-width:340px}
+.store{display:flex;align-items:center;gap:14px;padding:12px 18px;border-radius:14px;text-align:start;text-decoration:none;
+       color:var(--ink);background:#1d1d20;border:1px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .15s,box-shadow .15s}
+.store:hover,.store:focus-visible{transform:translateY(-1px);box-shadow:0 10px 26px rgba(0,0,0,.45)}
+.store.mine{background:linear-gradient(180deg,var(--accent),var(--accent2));border-color:var(--accent);color:var(--on)}
+.store.mine small{color:rgba(0,0,0,.6)}
+.store svg{flex:none;width:28px;height:28px;fill:currentColor}
+.store small{display:block;font-size:12px;color:var(--muted);line-height:1.3}
+.store b{display:block;font-size:17px;line-height:1.3}
+.store i{display:block;font-style:normal;font-size:12px;opacity:.75}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:40px -16px 0;padding:6px 16px 14px;
+       -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 16px),transparent 100%)}
+.shots figure{flex:none;width:200px;scroll-snap-align:center}
+.shots img{width:200px;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 12px 30px rgba(0,0,0,.5);display:block}
+section{margin-top:44px}
+h2{font-size:22px;line-height:1.3;font-weight:750;margin-bottom:12px}
+h2::before{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--accent);margin-bottom:12px}
+h3{font-size:13px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--accent);margin:20px 0 8px}
+section p+p{margin-top:10px}
+ul,ol{padding-left:22px;margin:10px 0}
+li{margin:6px 0}
+li::marker{color:var(--accent)}
+a{color:var(--accent)}
+.note{color:var(--muted);font-size:14.5px;margin-top:12px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:10px 0;padding:0 18px}
+.faq summary{cursor:pointer;font-weight:650;padding:14px 0;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 0 14px;color:#d9d5cd}
+.disclaimer{margin-top:36px;padding:14px 18px;border-left:3px solid var(--accent);background:var(--card);border-radius:0 12px 12px 0;font-size:14px;color:var(--muted)}
+footer{width:100%;max-width:640px;margin-top:48px;padding-top:18px;border-top:1px solid var(--line);text-align:center;font-size:13.5px;color:var(--muted)}
+footer a{color:var(--ink)}
+footer p+p{margin-top:6px}
+@media (max-width:380px){h1{font-size:29px}.kicker{font-size:11px;letter-spacing:2px}body{padding-top:36px}}
+
+.store.soon{opacity:.55;box-shadow:none;cursor:default}
+.store.soon:hover{transform:none}
+.shots figure.wide{width:340px}
+.shots figure.wide img{width:340px;border-radius:12px}
+.lang{position:absolute;top:16px;right:16px;font-size:13.5px}
+.lang a{color:var(--muted);text-decoration:none;border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+body{position:relative}
+/* i18n: logical sides for right-to-left pages, no letter-spacing on joined or complex scripts */
+ul,ol{padding-left:0;padding-inline-start:22px}
+.faq summary::after{float:inline-end}
+html[dir=rtl] .lang{right:auto;left:16px}
+html[dir=rtl] .kicker,html[dir=rtl] h3,:lang(hi) .kicker,:lang(hi) h3,:lang(bn) .kicker,:lang(bn) h3,:lang(th) .kicker,:lang(th) h3{letter-spacing:0;font-family:inherit}
+html[dir=rtl] h1,:lang(hi) h1,:lang(bn) h1,:lang(th) h1{letter-spacing:0}
+html[dir=rtl] body{font-family:-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic','Noto Sans Hebrew',sans-serif}
+:lang(ur) body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.9}
+:lang(ja) body{font-family:-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+:lang(zh-Hans) body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+:lang(ja) .kicker,:lang(ko) .kicker,:lang(zh-Hans) .kicker{font-family:inherit;letter-spacing:2px}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Mes Bus", "url": "https://atriaeponym.com/mes-bus/", "description": "Appli d'horaires de bus, tram et cars à Grenoble, Grésivaudan et Voironnais : les prochains passages en temps réel quand le réseau l'envoie. Sans compte.", "inLanguage": "fr", "applicationCategory": "TravelApplication", "image": "https://atriaeponym.com/icons/mes-bus.png", "publisher": {"@type": "Organization", "name": "Atria.Eponym", "url": "https://atriaeponym.com/"}, "sameAs": []}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "Quels réseaux Mes Bus couvre-t-elle ?", "acceptedAnswer": {"@type": "Answer", "text": "Le bus et le tram de la métropole grenobloise, du Grésivaudan et du Pays Voironnais (réseau M réso), ainsi que les lignes de cars Région Isère présentes dans les données publiques Mobilités M (SMMAG). Seule une partie des lignes de cars Région Isère y figure. L'application ne fait ni calcul d'itinéraire ni vente de titres."}}, {"@type": "Question", "name": "Comment savoir si un horaire est en temps réel ?", "acceptedAnswer": {"@type": "Answer", "text": "Un passage en temps réel porte un point vert : c'est une estimation transmise par le réseau, qui peut varier. Sans temps réel, l'application affiche l'horaire prévu, marqué « prévu ». Un passage annoncé supprimé par le réseau est barré. L'âge des données est toujours affiché."}}, {"@type": "Question", "name": "Faut-il créer un compte ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Mes Bus n'a ni compte, ni publicité, ni mesure d'audience. Vos arrêts favoris et vos réglages restent sur le téléphone."}}, {"@type": "Question", "name": "Ma position est-elle envoyée ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Elle sert seulement pendant que l'écran « À proximité » est ouvert, pour trouver les arrêts autour de vous, et le calcul se fait sur le téléphone. Le serveur de Mes Bus, hébergé par Cloudflare, reçoit les codes des arrêts et des lignes consultés, sans identifiant."}}, {"@type": "Question", "name": "Comment fonctionne l'alerte « Partir maintenant » ?", "acceptedAnswer": {"@type": "Answer", "text": "Avec Premium, touchez la cloche à côté d'un passage : une notification arrive quelques minutes avant, et elle suit le temps réel si le bus est en avance ou en retard. Pour cela, le serveur de Mes Bus garde le départ suivi et un identifiant de notification jusqu'au passage, puis les supprime."}}, {"@type": "Question", "name": "Mes Bus fonctionne-t-elle sans connexion ?", "acceptedAnswer": {"@type": "Answer", "text": "Avec Essentiel, Premium ou pendant l'essai, l'application enregistre sur le téléphone les horaires prévus de vos arrêts favoris pour le jour même et les deux jours suivants. Hors connexion, elle les affiche avec leur date, sans temps réel : les retards et les suppressions n'y apparaissent pas."}}, {"@type": "Question", "name": "Combien coûte Mes Bus ?", "acceptedAnswer": {"@type": "Answer", "text": "Le téléchargement est gratuit, avec un essai gratuit de toute l'application, Premium compris, géré par votre boutique. Ensuite, sans abonnement, restent la recherche d'arrêts, les arrêts à proximité et un arrêt favori avec ses prochains passages. Essentiel et Premium sont des abonnements au mois ou à l'année, sans engagement ; la boutique affiche le prix avant tout achat."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atria.Eponym", "item": "https://atriaeponym.com/fr/"}, {"@type": "ListItem", "position": 2, "name": "Mes Bus", "item": "https://atriaeponym.com/mes-bus/"}]}</script>
+</head>
+<body>
+<main>
+<div class="hero">
+<img class="icon" src="/icons/mes-bus.png" width="128" height="128" alt="Icône de Mes Bus">
+<h1>Mes Bus<span class="sub">horaires de bus et tram en temps réel</span></h1>
+<div class="kicker">GRENOBLE · GRÉSIVAUDAN · VOIRONNAIS · CARS D&#x27;ISÈRE</div>
+<p class="lead">Mes Bus est une application d&#x27;horaires de bus pour Grenoble et sa région : vos arrêts et leurs prochains passages, en grandes minutes, pour le bus, le tram et les cars du réseau M réso (Grésivaudan, Pays Voironnais) et les lignes de cars Région Isère présentes dans les données Mobilités M. Le temps réel est signalé seulement quand le réseau le transmet ; sinon, l&#x27;horaire prévu est marqué « prévu ». Sans compte, sans publicité.</p>
+<p class="promise">Sans compte · sans publicité · essai gratuit</p>
+<div class="stores">
+<div class="store soon" data-os="ios" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.3-.1 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.5-1-2.5-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span><small>Bientôt sur</small><b>App Store</b><i>iPhone, iOS 17 ou plus récent</i></span></div>
+<div class="store soon" data-os="android" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 2.6c-.3.3-.4.7-.4 1.2v16.4c0 .5.1.9.4 1.2l9.2-9.4-9.2-9.4zm10.4 8.2 2.7-2.8L6.1 1.6c-.4-.2-.8-.3-1.1-.2l9.6 9.4zm0 2.4L5 22.6c.3.1.7 0 1.1-.2l11.2-6.4-2.7-2.8zm3.9-4.5-3.1 3.3 3.1 3.2 3.4-1.9c1-.6 1-1.5 0-2.1l-3.4-2.5z"/></svg><span><small>Bientôt sur</small><b>Google Play</b><i>Android 8 ou plus récent</i></span></div>
+</div>
+</div>
+<section>
+<h2>CE QUE FAIT L’APPLICATION</h2>
+<ul>
+<li>Mes arrêts : vos arrêts favoris et leurs prochains passages, en grandes minutes (« 4 min »).</li>
+<li>Le temps réel signalé par un point vert ; sinon « prévu 17:34 », l’horaire théorique. Jamais confondus.</li>
+<li>L’âge des données toujours affiché (« il y a 20 s »).</li>
+<li>Le détail d’un arrêt : toutes les lignes, triées par heure de passage, avec le retard quand le réseau le donne.</li>
+<li>Le plan d’une ligne : les arrêts dans l’ordre et la position estimée des bus, déduite des heures de passage.</li>
+<li>À proximité : les arrêts autour de vous, calculés sur le téléphone.</li>
+<li>Perturbations : seulement sur les lignes que vous suivez, les plus graves d’abord.</li>
+<li>Alertes « Partir maintenant » : une notification quelques minutes avant le passage, qui suit le temps réel.</li>
+<li>Widgets : l’arrêt favori sur l’écran d’accueil, avec l’heure de mise à jour.</li>
+<li>Horaires hors connexion pour vos lignes, signalés comme théoriques.</li>
+</ul>
+</section>
+<section>
+<h2>RÉSEAUX COUVERTS</h2>
+<ul>
+<li>Bus et tram de la métropole grenobloise, du Grésivaudan et du Pays Voironnais (réseau M réso).</li>
+<li>Les cars Région Isère présents dans les données Mobilités M.</li>
+<li>Ce que l’application ne fait pas : pas de calcul d’itinéraire, pas de vente de titres de transport, pas de position GPS des véhicules.</li>
+</ul>
+</section>
+<section>
+<h2>VIE PRIVÉE</h2>
+<ul>
+<li>Aucun compte, aucune publicité, aucune mesure d’audience.</li>
+<li>Votre position sert seulement pendant que l’écran « À proximité » est ouvert, et reste sur le téléphone.</li>
+<li>Le serveur de Mes Bus, hébergé par Cloudflare (société américaine), reçoit les codes des arrêts et des lignes consultés. Pour une alerte, il reçoit aussi le départ suivi et un identifiant de notification, supprimés après le passage ; notification via Google ou Apple.</li>
+</ul>
+</section>
+<section>
+<h2>ESSAI GRATUIT ET ABONNEMENTS</h2>
+<ul>
+<li>Essai gratuit de 14 jours de toute l’application, Premium compris, géré par votre boutique. Rappel à l’ouverture de l’appli, 2 jours avant la fin.</li>
+<li>Gratuit après l’essai : recherche d’arrêts, arrêts à proximité, 1 arrêt favori avec ses prochains passages en temps réel, dans l’appli seulement.</li>
+<li>Essentiel, au mois ou à l’année, sans engagement : tous vos arrêts favoris, plan des lignes, perturbations, horaires hors connexion.</li>
+<li>Premium, au mois ou à l’année, sans engagement : tout Essentiel, plus les widgets, les alertes « Partir maintenant » en temps réel et les notifications de perturbation sur vos lignes.</li>
+<li>Le prix, la période et la date de renouvellement sont affichés par votre boutique avant tout achat. L’abonnement mensuel est renouvelé chaque mois ; l’abonnement annuel est payé pour l’année et renouvelé chaque année.</li>
+<li>Sans engagement : résiliable à tout moment depuis l’application ou les abonnements de votre boutique ; l’abonnement reste actif jusqu’à la fin de la période payée. Remboursements : par la boutique.</li>
+<li>Votre formule donne les fonctions listées pendant la période payée ; l’appli est maintenue pour cette période, sans engagement au-delà.</li>
+</ul>
+</section>
+<section>
+<h2>SOURCES ET LIMITES</h2>
+<p>Données publiques du SMMAG (Mobilités M, data.mobilites-m.fr), licence ODbL (opendatacommons.org/licenses/odbl/). Le temps réel est partiel sur certaines lignes ; une source peut changer ou disparaître, et la liste des sources n’est pas garantie.</p>
+<p>Application indépendante, non affiliée à M réso, au SMMAG (Mobilités M), à la Région Auvergne-Rhône-Alpes ni à Cars Région, et non approuvée par eux. Les noms des réseaux servent uniquement à identifier les données publiques utilisées.</p>
+<p>Les passages en temps réel sont des estimations transmises par les réseaux ; ils peuvent varier. Prévoyez une marge.</p>
+<p>Une erreur ou une interruption reste possible. Vérifiez l’information auprès de la source officielle avant toute décision importante.</p>
+<p>Atria.Eponym, développeur individuel établi en France — atria.eponym@gmail.com</p>
+</section>
+<p class="note"><a href="/mes-bus/privacy/">Politique de confidentialité</a> · <a href="/mes-bus/terms/">Conditions de vente</a></p>
+<section class="faq">
+<h2>QUESTIONS FRÉQUENTES</h2>
+<details><summary>Quels réseaux Mes Bus couvre-t-elle ?</summary><p>Le bus et le tram de la métropole grenobloise, du Grésivaudan et du Pays Voironnais (réseau M réso), ainsi que les lignes de cars Région Isère présentes dans les données publiques Mobilités M (SMMAG). Seule une partie des lignes de cars Région Isère y figure. L&#x27;application ne fait ni calcul d&#x27;itinéraire ni vente de titres.</p></details>
+<details><summary>Comment savoir si un horaire est en temps réel ?</summary><p>Un passage en temps réel porte un point vert : c&#x27;est une estimation transmise par le réseau, qui peut varier. Sans temps réel, l&#x27;application affiche l&#x27;horaire prévu, marqué « prévu ». Un passage annoncé supprimé par le réseau est barré. L&#x27;âge des données est toujours affiché.</p></details>
+<details><summary>Faut-il créer un compte ?</summary><p>Non. Mes Bus n&#x27;a ni compte, ni publicité, ni mesure d&#x27;audience. Vos arrêts favoris et vos réglages restent sur le téléphone.</p></details>
+<details><summary>Ma position est-elle envoyée ?</summary><p>Non. Elle sert seulement pendant que l&#x27;écran « À proximité » est ouvert, pour trouver les arrêts autour de vous, et le calcul se fait sur le téléphone. Le serveur de Mes Bus, hébergé par Cloudflare, reçoit les codes des arrêts et des lignes consultés, sans identifiant.</p></details>
+<details><summary>Comment fonctionne l&#x27;alerte « Partir maintenant » ?</summary><p>Avec Premium, touchez la cloche à côté d&#x27;un passage : une notification arrive quelques minutes avant, et elle suit le temps réel si le bus est en avance ou en retard. Pour cela, le serveur de Mes Bus garde le départ suivi et un identifiant de notification jusqu&#x27;au passage, puis les supprime.</p></details>
+<details><summary>Mes Bus fonctionne-t-elle sans connexion ?</summary><p>Avec Essentiel, Premium ou pendant l&#x27;essai, l&#x27;application enregistre sur le téléphone les horaires prévus de vos arrêts favoris pour le jour même et les deux jours suivants. Hors connexion, elle les affiche avec leur date, sans temps réel : les retards et les suppressions n&#x27;y apparaissent pas.</p></details>
+<details><summary>Combien coûte Mes Bus ?</summary><p>Le téléchargement est gratuit, avec un essai gratuit de toute l&#x27;application, Premium compris, géré par votre boutique. Ensuite, sans abonnement, restent la recherche d&#x27;arrêts, les arrêts à proximité et un arrêt favori avec ses prochains passages. Essentiel et Premium sont des abonnements au mois ou à l&#x27;année, sans engagement ; la boutique affiche le prix avant tout achat.</p></details>
+</section>
+</main>
+<footer>
+<p><a href="/fr/">Toutes les applis d&#x27;Atria.Eponym</a> · <a href="/mes-bus/privacy/">Politique de confidentialité</a></p>
+<p>Atria.Eponym, développeur individuel établi en France · <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
+</footer>
+<script>
+// Highlights the store of the visitor's device. No redirect: search engines and visitors see the same page.
+(function () {
+  var ua = navigator.userAgent || "", os =
+    /Android/i.test(ua) ? "android" :
+    /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? "ios" :
+    /Macintosh/.test(ua) ? "mac" : /Windows NT/i.test(ua) ? "windows" : "";
+  var el = document.querySelector('a.store[data-os="' + os + '"]') || document.querySelector("a.store");
+  if (el) { el.classList.add("mine"); el.parentNode.insertBefore(el, el.parentNode.firstChild); }
+})();
+</script>
+</body>
+</html>
