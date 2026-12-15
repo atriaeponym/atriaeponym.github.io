@@ -195,6 +195,16 @@
         "Analisi sul telefono",
         "28 lingue"
       ]
+    },
+    "remboursements-mutuelle": {
+      "tagline": "Segua i rimborsi della Sécu e dell'integrativa di tutta la famiglia, i documenti da inviare e i Suoi diritti per occhiali e udito.",
+      "features": [
+        "Da ricevere / da inviare",
+        "Scadenze, promemoria",
+        "Diritti occhiali e udito",
+        "Importazione estratti ameli e riepilogo annuale",
+        "Famiglia e integrative illimitate"
+      ]
     }
   }
 }

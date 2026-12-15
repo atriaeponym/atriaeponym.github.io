@@ -195,6 +195,16 @@
         "Análise no telemóvel",
         "28 línguas"
       ]
+    },
+    "remboursements-mutuelle": {
+      "tagline": "Acompanhe os reembolsos da Segurança Social francesa e do seguro complementar de toda a família, os papéis a enviar e os seus direitos de ótica e audição.",
+      "features": [
+        "A receber / a enviar",
+        "Prazos, lembretes",
+        "Direitos de óculos e audição",
+        "Importação de extratos ameli e resumo anual",
+        "Família e seguros complementares ilimitados"
+      ]
     }
   }
 }

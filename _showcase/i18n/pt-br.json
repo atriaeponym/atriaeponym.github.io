@@ -195,6 +195,16 @@
         "Análise no celular",
         "28 idiomas"
       ]
+    },
+    "remboursements-mutuelle": {
+      "tagline": "Acompanhe os reembolsos da Sécu e do plano complementar de toda a família, os papéis a enviar e seus direitos de óculos e audição.",
+      "features": [
+        "A receber / a enviar",
+        "Prazos, lembretes",
+        "Direitos de óculos e audição",
+        "Importação dos extratos ameli e resumo anual",
+        "Família e planos complementares ilimitados"
+      ]
     }
   }
 }

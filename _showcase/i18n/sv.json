@@ -195,6 +195,16 @@
         "Analys i telefonen",
         "28 språk"
       ]
+    },
+    "remboursements-mutuelle": {
+      "tagline": "Följ ersättningarna från Sécu och tilläggsförsäkringen för hela familjen, papperen att skicka och er rätt till glasögon och hörapparat.",
+      "features": [
+        "Att få / att skicka",
+        "Sista dagar, påminnelser",
+        "Rätt till glasögon och hörapparat",
+        "Import av utdrag från ameli och årssammanställning",
+        "Obegränsat antal familjemedlemmar och tilläggsförsäkringar"
+      ]
     }
   }
 }

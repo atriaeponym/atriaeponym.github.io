@@ -948,6 +948,61 @@
           "url": "qrcheck/privacy/"
         }
       ]
+    },
+    {
+      "id": "remboursements-mutuelle",
+      "name": "Remboursements Mutuelle",
+      "icon": "icons/remboursements-mutuelle.png",
+      "tagline": {
+        "fr": "Suivez les remboursements Sécu et mutuelle de toute la famille, les papiers à envoyer et vos droits optique et audition.",
+        "en": "Follow the Sécu and mutuelle reimbursements of the whole family, the papers to send and your glasses and hearing rights."
+      },
+      "features": {
+        "fr": [
+          "À recevoir / à envoyer",
+          "Dates limites, rappels",
+          "Droits lunettes et audition",
+          "Import des relevés ameli et bilan annuel",
+          "Famille et mutuelles illimitées"
+        ],
+        "en": [
+          "To receive / to send",
+          "Deadlines, reminders",
+          "Glasses and hearing rights",
+          "ameli statement import and yearly summary",
+          "Unlimited family and mutuelles"
+        ]
+      },
+      "more_features": true,
+      "paid": true,
+      "platforms": [
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "soon"
+        },
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "soon"
+        },
+        {
+          "platform": "mac",
+          "channel": "appstore",
+          "status": "soon"
+        },
+        {
+          "platform": "mac",
+          "channel": "msstore",
+          "status": "soon"
+        }
+      ],
+      "more": "remboursements-mutuelle/",
+      "privacy": [
+        {
+          "url": "remboursements-mutuelle/privacy/"
+        }
+      ]
     }
   ]
 }

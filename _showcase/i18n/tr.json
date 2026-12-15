@@ -195,6 +195,16 @@
         "Telefonda analiz",
         "28 dil"
       ]
+    },
+    "remboursements-mutuelle": {
+      "tagline": "Tüm ailenin devlet ve tamamlayıcı sigorta geri ödemelerini, gönderilecek belgeleri ve gözlük ile işitme haklarınızı takip edin.",
+      "features": [
+        "Alınacak / gönderilecek",
+        "Son tarihler, hatırlatıcılar",
+        "Gözlük ve işitme hakları",
+        "ameli dökümlerini içe aktarma ve yıllık rapor",
+        "Sınırsız aile ve tamamlayıcı sigorta"
+      ]
     }
   }
 }

@@ -195,6 +195,16 @@
         "Analiza w telefonie",
         "28 języków"
       ]
+    },
+    "remboursements-mutuelle": {
+      "tagline": "Zwroty z kasy chorych i ubezpieczenia dodatkowego dla całej rodziny, dokumenty do wysłania oraz uprawnienia do okularów i aparatów słuchowych.",
+      "features": [
+        "Do otrzymania / do wysłania",
+        "Terminy, przypomnienia",
+        "Uprawnienia: okulary i słuch",
+        "Import wyciągów ameli i roczne podsumowanie",
+        "Bez limitu osób i ubezpieczeń dodatkowych"
+      ]
     }
   }
 }

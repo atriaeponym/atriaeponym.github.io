@@ -195,6 +195,16 @@
         "Analisis di ponsel",
         "28 bahasa"
       ]
+    },
+    "remboursements-mutuelle": {
+      "tagline": "Pantau penggantian asuransi negara dan asuransi tambahan seluruh keluarga, dokumen yang harus dikirim, serta hak kacamata dan alat bantu dengar Anda.",
+      "features": [
+        "Ditunggu / kirim",
+        "Tenggat, pengingat",
+        "Hak kacamata dan pendengaran",
+        "Impor laporan ameli dan ringkasan tahunan",
+        "Keluarga dan asuransi tambahan tanpa batas"
+      ]
     }
   }
 }

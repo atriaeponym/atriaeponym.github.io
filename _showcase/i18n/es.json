@@ -195,6 +195,16 @@
         "Análisis en el teléfono",
         "28 idiomas"
       ]
+    },
+    "remboursements-mutuelle": {
+      "tagline": "Siga los reembolsos de la Seguridad Social francesa y de la mutua de toda la familia, los papeles por enviar y sus derechos de óptica y audición.",
+      "features": [
+        "Por recibir / por enviar",
+        "Plazos, recordatorios",
+        "Derechos de gafas y audición",
+        "Importación de extractos de ameli y resumen anual",
+        "Familia y mutuas ilimitadas"
+      ]
     }
   }
 }

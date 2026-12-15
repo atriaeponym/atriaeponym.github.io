@@ -195,6 +195,16 @@
         "Phân tích trên điện thoại",
         "28 ngôn ngữ"
       ]
+    },
+    "remboursements-mutuelle": {
+      "tagline": "Theo dõi khoản hoàn tiền từ bảo hiểm công và bảo hiểm bổ sung của cả gia đình, giấy tờ cần gửi và quyền lợi kính mắt, máy trợ thính của bạn.",
+      "features": [
+        "Chờ nhận / cần gửi",
+        "Hạn chót, lời nhắc",
+        "Quyền lợi kính mắt và thính lực",
+        "Nhập sao kê ameli và tổng kết năm",
+        "Không giới hạn gia đình và bảo hiểm bổ sung"
+      ]
     }
   }
 }

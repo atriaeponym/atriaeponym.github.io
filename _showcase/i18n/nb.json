@@ -195,6 +195,16 @@
         "Analyse på telefonen",
         "28 språk"
       ]
+    },
+    "remboursements-mutuelle": {
+      "tagline": "Følg refusjonene fra Sécu og tilleggsforsikringen for hele familien, papirene som må sendes, og rettighetene Deres for briller og hørsel.",
+      "features": [
+        "Å motta / å sende",
+        "Frister, påminnelser",
+        "Rettigheter for briller og hørsel",
+        "Import av ameli-oversikter og årsoversikt",
+        "Ubegrenset familie og tilleggsforsikringer"
+      ]
     }
   }
 }

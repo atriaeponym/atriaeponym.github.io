@@ -195,6 +195,16 @@
         "Analyse op de telefoon",
         "28 talen"
       ]
+    },
+    "remboursements-mutuelle": {
+      "tagline": "Volg de vergoedingen van de Sécu en de aanvullende verzekering voor het hele gezin, de papieren die u moet versturen en uw rechten voor bril en gehoor.",
+      "features": [
+        "Te ontvangen / te versturen",
+        "Deadlines, herinneringen",
+        "Rechten bril en gehoor",
+        "Import van ameli-overzichten en jaaroverzicht",
+        "Onbeperkt gezinsleden en aanvullende verzekeringen"
+      ]
     }
   }
 }
