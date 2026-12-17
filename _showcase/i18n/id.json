@@ -187,12 +187,12 @@
       "tagline": "Prediksi sepak bola bersama teman: buat grup, setiap orang mengisi skornya, peringkat dihitung otomatis. Tanpa iklan, tanpa akun."
     },
     "qrcheck": {
-      "tagline": "Lihat ke mana kode QR mengarah sebelum membukanya, dengan tanda-tanda penipuan yang dijelaskan dengan jelas. Tanpa iklan, tanpa akun.",
+      "tagline": "Pembaca kode QR yang menjelaskan mengapa tautan tampak mencurigakan: tiap tanda dalam satu kalimat jelas, diperiksa di ponsel Anda, tak pernah “lampu hijau”. Tanpa iklan, tanpa akun.",
       "features": [
         "Alamat jelas lebih dulu",
-        "Tanda penipuan dijelaskan",
+        "Tiap tanda dijelaskan sekalimat",
         "Pembayaran, Wi-Fi, SMS",
-        "Analisis di ponsel",
+        "Offline: tidak ada yang dikirim",
         "28 bahasa"
       ]
     },

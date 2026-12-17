@@ -187,12 +187,12 @@
       "tagline": "Palpites de futebol entre amigos: crie um grupo, cada um dá seus placares e o ranking se calcula sozinho. Sem anúncios, sem conta."
     },
     "qrcheck": {
-      "tagline": "Veja aonde leva um QR code antes de abri-lo, com os sinais de golpe explicados com clareza. Sem anúncios, sem conta.",
+      "tagline": "O leitor de QR code que explica por que um link parece suspeito: cada sinal em uma frase clara, analisado no seu celular, sem nunca dar «luz verde». Sem anúncios, sem conta.",
       "features": [
         "Endereço por extenso antes de abrir",
-        "Sinais de golpe explicados",
+        "Cada sinal explicado em uma frase",
         "Pagamento, Wi-Fi, SMS",
-        "Análise no celular",
+        "Offline: nada é enviado",
         "28 idiomas"
       ]
     },

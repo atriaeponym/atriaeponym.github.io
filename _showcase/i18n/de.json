@@ -187,12 +187,12 @@
       "tagline": "Fußballtipps unter Freunden: Gruppe gründen, jeder tippt seine Ergebnisse, die Rangliste berechnet sich von selbst. Ohne Werbung, ohne Konto."
     },
     "qrcheck": {
-      "tagline": "Sehen Sie, wohin ein QR-Code führt, bevor Sie ihn öffnen, mit klar erklärten Anzeichen von Betrug. Ohne Werbung, ohne Konto.",
+      "tagline": "Der QR-Code-Scanner, der erklärt, warum ein Link verdächtig wirkt: jedes Anzeichen in einem klaren Satz, auf Ihrem Telefon geprüft, nie eine „Entwarnung“. Ohne Werbung, ohne Konto.",
       "features": [
         "Adresse im Klartext vorab",
-        "Betrugsanzeichen erklärt",
+        "Jedes Anzeichen in einem Satz",
         "Zahlung, WLAN, SMS",
-        "Analyse auf dem Telefon",
+        "Offline: nichts wird gesendet",
         "28 Sprachen"
       ]
     },

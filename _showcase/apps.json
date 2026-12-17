@@ -909,22 +909,22 @@
       "name": "QRcode check",
       "icon": "icons/qrcheck.png",
       "tagline": {
-        "fr": "Voyez où mène un QR code avant de l'ouvrir, avec les signes d'arnaque expliqués en clair. Sans publicité, sans compte.",
-        "en": "See where a QR code leads before you open it, with the signs of a scam explained in plain words. No ads, no account."
+        "fr": "Le lecteur de QR code qui explique pourquoi un lien paraît suspect : chaque signe en une phrase claire, analysé sur votre téléphone, sans jamais dire « sans risque ». Sans publicité, sans compte.",
+        "en": "The QR scanner that explains why a link looks suspicious: each sign in one plain sentence, checked on your phone, never an “all clear”. No ads, no account."
       },
       "features": {
         "fr": [
           "Adresse en clair avant d'ouvrir",
-          "Signes d'arnaque expliqués",
+          "Chaque signe expliqué en une phrase",
           "Paiement, Wi-Fi, SMS",
-          "Analyse sur le téléphone",
+          "Hors ligne : rien n'est envoyé",
           "28 langues"
         ],
         "en": [
           "Address in plain words first",
-          "Scam signs explained",
+          "Each sign explained in a sentence",
           "Payment, Wi-Fi, SMS",
-          "Analysis on the phone",
+          "Offline: nothing is sent",
           "28 languages"
         ]
       },

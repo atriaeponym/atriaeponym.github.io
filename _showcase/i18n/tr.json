@@ -187,12 +187,12 @@
       "tagline": "Arkadaşlar arasında futbol tahminleri: grup kurun, herkes skorlarını girsin, sıralama kendiliğinden hesaplanır. Reklam yok, hesap yok."
     },
     "qrcheck": {
-      "tagline": "Bir QR kodun nereye gittiğini açmadan önce görün, dolandırıcılık işaretleri açıkça açıklanmış olarak. Reklamsız, hesapsız.",
+      "tagline": "Bir bağlantının neden şüpheli göründüğünü açıklayan QR kod okuyucu: her işaret tek bir net cümleyle, telefonunuzda denetlenir, asla “yeşil ışık” yok. Reklamsız, hesapsız.",
       "features": [
         "Önce açıkça adres",
-        "Dolandırıcılık işaretleri açıklanır",
+        "Her işaret tek cümleyle açıklanır",
         "Ödeme, Wi-Fi, SMS",
-        "Telefonda analiz",
+        "Çevrimdışı: hiçbir şey gitmez",
         "28 dil"
       ]
     },
