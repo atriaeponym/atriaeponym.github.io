@@ -726,8 +726,8 @@
       "name": "Y'a plus d'lait !",
       "icon": "icons/yaplusdlait.png",
       "tagline": {
-        "fr": "La liste de courses de la famille, partagée en direct. Sans compte.",
-        "en": "Your family's shopping list, shared live between phones. No account."
+        "fr": "La liste de courses de la famille : on voit qui a demandé quoi. Sans compte.",
+        "en": "Your family's shopping list that shows who asked for what. No account."
       },
       "features": {
         "fr": [

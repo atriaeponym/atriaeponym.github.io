@@ -99,8 +99,8 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - Page: https://atriaeponym.com/carburant/
 
 ### Y'a plus d'lait !
-- Your family's shopping list, shared live between phones. No account.
-- FR : La liste de courses de la famille, partagée en direct. Sans compte.
+- Your family's shopping list that shows who asked for what. No account.
+- FR : La liste de courses de la famille : on voit qui a demandé quoi. Sans compte.
 - Google Play (Android): https://play.google.com/store/apps/details?id=com.atriaeponym.courses
 - App Store (iPhone): https://apps.apple.com/app/id6836298329
 - Page: https://atriaeponym.com/yaplusdlait/
