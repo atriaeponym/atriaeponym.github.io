@@ -131,8 +131,8 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - Page: https://atriaeponym.com/qrcheck/
 
 ### Remboursements Mutuelle
-- Follow the Sécu and mutuelle reimbursements of the whole family, the papers to send and your glasses and hearing rights.
-- FR : Suivez les remboursements Sécu et mutuelle de toute la famille, les papiers à envoyer et vos droits optique et audition.
+- What the Sécu and your mutuelle still owe you, the papers to send and the date of your next refunded glasses.
+- FR : Ce que la Sécu et votre mutuelle vous doivent encore, les papiers à envoyer et la date de vos prochaines lunettes remboursées.
 - Page: https://atriaeponym.com/remboursements-mutuelle/
 
 ### Heures Creuses Elec

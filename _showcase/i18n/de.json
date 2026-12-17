@@ -198,11 +198,11 @@
       ]
     },
     "remboursements-mutuelle": {
-      "tagline": "Verfolgen Sie die Erstattungen von Krankenkasse und Zusatzversicherung für die ganze Familie, die zu sendenden Unterlagen und Ihre Ansprüche für Brille und Hörgeräte.",
+      "tagline": "Was Sécu und Mutuelle Ihnen noch schulden, welche Papiere zu senden sind und wann Ihre nächste Brille erstattet wird.",
       "features": [
+        "Ansprüche Brille und Hören",
         "Erwartet / zu senden",
         "Fristen, Erinnerungen",
-        "Ansprüche Brille und Hören",
         "Import der ameli-Abrechnungen und Jahresübersicht",
         "Familie und Zusatzversicherungen unbegrenzt"
       ]

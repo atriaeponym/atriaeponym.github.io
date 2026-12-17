@@ -198,11 +198,11 @@
       ]
     },
     "remboursements-mutuelle": {
-      "tagline": "Volg de vergoedingen van de Sécu en de aanvullende verzekering voor het hele gezin, de papieren die u moet versturen en uw rechten voor bril en gehoor.",
+      "tagline": "Wat de Sécu en uw mutuelle u nog verschuldigd zijn, de papieren om te versturen en de datum van uw volgende vergoede bril.",
       "features": [
+        "Rechten bril en gehoor",
         "Te ontvangen / te versturen",
         "Deadlines, herinneringen",
-        "Rechten bril en gehoor",
         "Import van ameli-overzichten en jaaroverzicht",
         "Onbeperkt gezinsleden en aanvullende verzekeringen"
       ]

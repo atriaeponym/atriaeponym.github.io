@@ -198,11 +198,11 @@
       ]
     },
     "remboursements-mutuelle": {
-      "tagline": "Zwroty z kasy chorych i ubezpieczenia dodatkowego dla całej rodziny, dokumenty do wysłania oraz uprawnienia do okularów i aparatów słuchowych.",
+      "tagline": "Ile Sécu i mutuelle są jeszcze winne, jakie dokumenty wysłać i kiedy nowe okulary znów zostaną zrefundowane.",
       "features": [
+        "Uprawnienia: okulary i słuch",
         "Do otrzymania / do wysłania",
         "Terminy, przypomnienia",
-        "Uprawnienia: okulary i słuch",
         "Import wyciągów ameli i roczne podsumowanie",
         "Bez limitu osób i ubezpieczeń dodatkowych"
       ]

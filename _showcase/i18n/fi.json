@@ -198,11 +198,11 @@
       ]
     },
     "remboursements-mutuelle": {
-      "tagline": "Seuratkaa koko perheen Sécu- ja lisävakuutuskorvauksia, lähetettäviä papereita sekä silmälasi- ja kuulokoje-etuuksianne.",
+      "tagline": "Mitä Sécu ja mutuellenne ovat teille vielä velkaa, lähetettävät paperit ja päivä, jolloin uudet silmälasit korvataan.",
       "features": [
+        "Silmälasi- ja kuulokoje-etuudet",
         "Saatavat / lähetettävät",
         "Määräajat, muistutukset",
-        "Silmälasi- ja kuulokoje-etuudet",
         "Amelin tiliotteiden tuonti ja vuosiyhteenveto",
         "Rajaton määrä perheenjäseniä ja lisävakuutuksia"
       ]

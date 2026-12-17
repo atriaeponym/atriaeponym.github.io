@@ -954,21 +954,21 @@
       "name": "Remboursements Mutuelle",
       "icon": "icons/remboursements-mutuelle.png",
       "tagline": {
-        "fr": "Suivez les remboursements Sécu et mutuelle de toute la famille, les papiers à envoyer et vos droits optique et audition.",
-        "en": "Follow the Sécu and mutuelle reimbursements of the whole family, the papers to send and your glasses and hearing rights."
+        "fr": "Ce que la Sécu et votre mutuelle vous doivent encore, les papiers à envoyer et la date de vos prochaines lunettes remboursées.",
+        "en": "What the Sécu and your mutuelle still owe you, the papers to send and the date of your next refunded glasses."
       },
       "features": {
         "fr": [
+          "Droits lunettes et audition",
           "À recevoir / à envoyer",
           "Dates limites, rappels",
-          "Droits lunettes et audition",
           "Import des relevés ameli et bilan annuel",
           "Famille et mutuelles illimitées"
         ],
         "en": [
+          "Glasses and hearing rights",
           "To receive / to send",
           "Deadlines, reminders",
-          "Glasses and hearing rights",
           "ameli statement import and yearly summary",
           "Unlimited family and mutuelles"
         ]
