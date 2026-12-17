@@ -225,6 +225,16 @@
         "Marktprijs per kwartier"
       ],
       "tagline": "Nu starten of wachten: één antwoord in één oogopslag, op basis van uw daluren, de kleur van de dag en de prijzen. Zonder account, zonder reclame."
+    },
+    "feries-vacances": {
+      "tagline": "De brugdagen met de meeste vrije dagen voor uw verlof, de schoolvakanties van elke zone in het gezin, feestdagen en een widget. Geen account, geen advertenties.",
+      "features": [
+        "Brugdagen met de meeste rust",
+        "Het gezin over meerdere zones",
+        "Zones A, B, C, Corsica, overzee",
+        "Feestdagen, ook Elzas-Moezel",
+        "Widget en herinneringen"
+      ]
     }
   }
 }

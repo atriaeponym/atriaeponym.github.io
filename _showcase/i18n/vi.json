@@ -225,6 +225,16 @@
         "Giá thị trường mỗi 15 phút"
       ],
       "tagline": "Bật ngay hay chờ: câu trả lời chỉ trong một cái nhìn, theo giờ thấp điểm của bạn, màu của ngày và giá điện. Không tài khoản, không quảng cáo."
+    },
+    "feries-vacances": {
+      "tagline": "Những kỳ nghỉ dài cho nhiều ngày nghỉ nhất với ngày phép của bạn, kỳ nghỉ học của từng vùng trong gia đình, ngày lễ và một widget. Không tài khoản, không quảng cáo.",
+      "features": [
+        "Kỳ nghỉ dài được nghỉ nhiều nhất",
+        "Gia đình ở nhiều vùng",
+        "Vùng A, B, C, Corse, hải ngoại",
+        "Ngày lễ, cả Alsace-Moselle",
+        "Widget và lời nhắc"
+      ]
     }
   }
 }

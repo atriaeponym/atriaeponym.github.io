@@ -225,6 +225,16 @@
         "Markedspris per kvarter"
       ],
       "tagline": "Start nå eller vent: ett svar med et blikk, ut fra lavpristimene dine, dagens farge og prisene. Ingen konto, ingen reklame."
+    },
+    "feries-vacances": {
+      "tagline": "De inneklemte dagene som gir flest fridager for ferien din, skoleferier for hver sone i familien, helligdager og en widget. Ingen konto, ingen reklame.",
+      "features": [
+        "Inneklemte dager med mest fri",
+        "Familien i flere soner",
+        "Sone A, B, C, Korsika, oversjøisk",
+        "Helligdager, også Alsace-Moselle",
+        "Widget og påminnelser"
+      ]
     }
   }
 }
