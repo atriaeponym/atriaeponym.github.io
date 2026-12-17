@@ -237,6 +237,16 @@
         "Helligdager, også Alsace-Moselle",
         "Widget og påminnelser"
       ]
+    },
+    "monprochaintel": {
+      "features": [
+        "Nøytral rangering",
+        "Totalpris, frakt inkludert",
+        "Ny og fornyet",
+        "Daterte priser med kilde",
+        "Dine butikker"
+      ],
+      "tagline": "Totalpris med frakt, ny eller fornyet: ingen butikk betaler for plasseringen."
     }
   }
 }

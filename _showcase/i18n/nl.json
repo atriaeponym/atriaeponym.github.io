@@ -237,6 +237,16 @@
         "Feestdagen, ook Elzas-Moezel",
         "Widget en herinneringen"
       ]
+    },
+    "monprochaintel": {
+      "features": [
+        "Neutrale rangschikking",
+        "Totaalprijs, incl. verzending",
+        "Nieuw en refurbished",
+        "Gedateerde prijzen met bron",
+        "Uw winkels"
+      ],
+      "tagline": "Totaalprijs incl. verzending, nieuw of refurbished. Plaatsing niet te koop."
     }
   }
 }

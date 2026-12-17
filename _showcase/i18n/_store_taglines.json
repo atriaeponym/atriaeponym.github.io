@@ -196,6 +196,34 @@
    "ur": "خاندان کی خریداری کی فہرست: دیکھیں کس نے کیا مانگا۔ بغیر اکاؤنٹ۔",
    "vi": "Danh sách mua sắm của cả nhà: thấy ai cần món gì. Không cần tài khoản.",
    "zh": "全家人的购物清单：谁要了什么一目了然。无需账户。"
+  },
+  "monprochaintel": {
+   "de": "Gesamtpreis inkl. Versand, neu oder generalüberholt. Ranking nicht käuflich.",
+   "es": "Precio total con envío, nuevo o reacondicionado: ninguna tienda paga su puesto.",
+   "it": "Prezzo totale con spedizione, nuovo o ricondizionato. Classifica non in vendita.",
+   "pt": "Preço total com portes, novo ou recondicionado: nenhuma loja paga pela posição.",
+   "pt-br": "Preço total com frete, novo ou recondicionado: nenhuma loja paga pela posição.",
+   "nl": "Totaalprijs incl. verzending, nieuw of refurbished. Plaatsing niet te koop.",
+   "sv": "Totalpris med frakt, ny eller renoverad: ingen butik betalar för sin placering.",
+   "nb": "Totalpris med frakt, ny eller fornyet: ingen butikk betaler for plasseringen.",
+   "fi": "Kokonaishinta toimituksineen, uusi tai kunnostettu: sijoitusta ei voi ostaa.",
+   "pl": "Cena całkowita z dostawą, nowy lub odnowiony: żaden sklep nie płaci za pozycję.",
+   "ru": "Итоговая цена с доставкой, новый или восстановленный: рейтинг не продаётся.",
+   "uk": "Повна ціна з доставкою, новий або відновлений: магазини не платять за місце.",
+   "el": "Χωρίς πληρωμένη κατάταξη: τελική τιμή με μεταφορικά, νέο ή ανακατασκευασμένο.",
+   "tr": "Kargo dahil toplam fiyat, sıfır veya yenilenmiş: hiçbir mağaza sıra için ödemez.",
+   "ar": "السعر الإجمالي مع التوصيل، جديدًا أو مُجدَّدًا: لا متجر يدفع مقابل الترتيب.",
+   "fa": "قیمت کل با هزینهٔ ارسال، نو یا بازسازی‌شده؛ هیچ فروشگاهی برای رتبه پول نمی‌دهد.",
+   "he": "מחיר כולל עם משלוח, חדש או מחודש: אף חנות לא משלמת על הדירוג.",
+   "ur": "ڈیلیوری سمیت کل قیمت، نیا یا ری فربشڈ: کوئی دکان درجے کے لیے پیسے نہیں دیتی۔",
+   "hi": "डिलीवरी सहित कुल कीमत, नया या रीफ़र्बिश्ड: रैंक के लिए कोई स्टोर पैसे नहीं देता।",
+   "bn": "ডেলিভারিসহ মোট দাম, নতুন বা রিফার্বিশড: র‍্যাঙ্কের জন্য কোনো দোকান টাকা দেয় না।",
+   "th": "ราคารวมค่าจัดส่ง ทั้งเครื่องใหม่และรีเฟอร์บิช ไม่มีร้านใดจ่ายเงินเพื่ออันดับ",
+   "vi": "Tổng giá gồm phí giao, mới hoặc tân trang: không cửa hàng nào trả tiền xếp hạng.",
+   "id": "Harga total plus ongkir, baru atau rekondisi: tak ada toko yang bayar peringkat.",
+   "ja": "送料込み総額だけで順位付け。新品・整備済み品とも。掲載順位を買うショップはありません。",
+   "ko": "배송비 포함 총 가격, 새 제품·리퍼 모두. 순위를 돈으로 사는 판매처는 없습니다.",
+   "zh": "按含运费总价排序，全新或翻新均可比较：没有商家付费换取排名。"
   }
  }
 }

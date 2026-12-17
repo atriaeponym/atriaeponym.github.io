@@ -237,6 +237,16 @@
         "Festivi, anche Alsazia-Mosella",
         "Widget e promemoria"
       ]
+    },
+    "monprochaintel": {
+      "features": [
+        "Classifica neutrale",
+        "Prezzo totale con spedizione",
+        "Nuovo e ricondizionato",
+        "Prezzi datati e con fonte",
+        "I suoi negozi"
+      ],
+      "tagline": "Prezzo totale con spedizione, nuovo o ricondizionato. Classifica non in vendita."
     }
   }
 }

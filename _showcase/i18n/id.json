@@ -237,6 +237,16 @@
         "Hari libur, termasuk Alsace-Moselle",
         "Widget dan pengingat"
       ]
+    },
+    "monprochaintel": {
+      "features": [
+        "Peringkat netral",
+        "Harga total plus ongkos kirim",
+        "Baru dan rekondisi",
+        "Harga bertanggal dan bersumber",
+        "Toko pilihan Anda"
+      ],
+      "tagline": "Harga total plus ongkir, baru atau rekondisi: tak ada toko yang bayar peringkat."
     }
   }
 }
