@@ -247,6 +247,16 @@
         "Dina butiker"
       ],
       "tagline": "Totalpris med frakt, ny eller renoverad: ingen butik betalar för sin placering."
+    },
+    "pharmaciemaison": {
+      "tagline": "Medicinskåp som jämför batchen på varje förpackning med ANSM:s återkallelser och påminner före utgångsdatum. Inget konto, ingen reklam.",
+      "features": [
+        "Skanning av förpackningar",
+        "Påminnelser om utgångsdatum",
+        "Varningar om återkallade batcher från ANSM",
+        "Krypterad säkerhetskopia",
+        "Inget konto"
+      ]
     }
   }
 }

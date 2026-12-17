@@ -247,6 +247,16 @@
         "Omat kauppasi"
       ],
       "tagline": "Kokonaishinta toimituksineen, uusi tai kunnostettu: sijoitusta ei voi ostaa."
+    },
+    "pharmaciemaison": {
+      "tagline": "Lääkekaappi, joka vertaa jokaisen pakkauksen erää ANSM:n takaisinvetoihin ja muistuttaa ennen vanhenemista. Ei tiliä, ei mainoksia.",
+      "features": [
+        "Pakkausten skannaus",
+        "Vanhenemismuistutukset",
+        "ANSM:n erien takaisinvetohälytykset",
+        "Salattu varmuuskopio",
+        "Ei tiliä"
+      ]
     }
   }
 }

@@ -247,6 +247,16 @@
         "Dine butikker"
       ],
       "tagline": "Totalpris med frakt, ny eller fornyet: ingen butikk betaler for plasseringen."
+    },
+    "pharmaciemaison": {
+      "tagline": "Medisinskap som sjekker batchen på hver eske mot tilbakekallinger fra franske ANSM og minner deg før utløp. Ingen konto, ingen reklame.",
+      "features": [
+        "Skanning av esker",
+        "Påminnelser om utløp",
+        "ANSM-varsler om tilbakekalte batcher",
+        "Kryptert sikkerhetskopi",
+        "Ingen konto"
+      ]
     }
   }
 }

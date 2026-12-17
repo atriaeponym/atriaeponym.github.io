@@ -247,6 +247,16 @@
         "Cửa hàng của bạn"
       ],
       "tagline": "Tổng giá gồm phí giao, mới hoặc tân trang: không cửa hàng nào trả tiền xếp hạng."
+    },
+    "pharmaciemaison": {
+      "tagline": "Tủ thuốc đối chiếu lô của mỗi hộp với thông báo thu hồi của ANSM (Pháp) và nhắc trước hạn sử dụng. Không cần tài khoản, không quảng cáo.",
+      "features": [
+        "Quét hộp thuốc",
+        "Nhắc hạn sử dụng",
+        "Cảnh báo thu hồi lô của ANSM",
+        "Sao lưu mã hóa",
+        "Không tài khoản"
+      ]
     }
   }
 }

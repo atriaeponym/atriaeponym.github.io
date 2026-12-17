@@ -247,6 +247,16 @@
         "Uw winkels"
       ],
       "tagline": "Totaalprijs incl. verzending, nieuw of refurbished. Plaatsing niet te koop."
+    },
+    "pharmaciemaison": {
+      "tagline": "Huisapotheek die elke doos via de partij vergelijkt met ANSM-terugroepacties en waarschuwt vóór de vervaldatum. Geen account of advertenties.",
+      "features": [
+        "Dozen scannen",
+        "Herinneringen voor vervaldatums",
+        "Meldingen over ANSM-terugroepacties",
+        "Versleutelde back-up",
+        "Geen account"
+      ]
     }
   }
 }

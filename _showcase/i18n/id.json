@@ -247,6 +247,16 @@
         "Toko pilihan Anda"
       ],
       "tagline": "Harga total plus ongkir, baru atau rekondisi: tak ada toko yang bayar peringkat."
+    },
+    "pharmaciemaison": {
+      "tagline": "Lemari obat yang mencocokkan bets setiap kemasan dengan penarikan ANSM Prancis dan mengingatkan sebelum kedaluwarsa. Tanpa akun, tanpa iklan.",
+      "features": [
+        "Pindai kemasan",
+        "Pengingat kedaluwarsa",
+        "Peringatan penarikan bets ANSM",
+        "Cadangan terenkripsi",
+        "Tanpa akun"
+      ]
     }
   }
 }

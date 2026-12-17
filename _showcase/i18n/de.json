@@ -247,6 +247,16 @@
         "Ihre Händler"
       ],
       "tagline": "Gesamtpreis inkl. Versand, neu oder generalüberholt. Ranking nicht käuflich."
+    },
+    "pharmaciemaison": {
+      "tagline": "Hausapotheke, die jede Charge mit den Rückrufen der französischen ANSM abgleicht und vor dem Verfall erinnert. Ohne Konto, ohne Werbung.",
+      "features": [
+        "Packungen scannen",
+        "Verfallserinnerungen",
+        "Hinweise zu ANSM-Chargenrückrufen",
+        "Verschlüsselte Sicherung",
+        "Kein Konto"
+      ]
     }
   }
 }

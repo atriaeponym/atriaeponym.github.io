@@ -47,7 +47,7 @@ CATEGORY = {"familypocket": "FinanceApplication", "speedgps": "TravelApplication
             "diapo": "MultimediaApplication", "phototheque": "MultimediaApplication", "impostorshield": "SecurityApplication",
             "assistantretraite": "FinanceApplication", "squashcall": "SportsApplication", "carburant": "TravelApplication", "fxy": "EducationalApplication",
             "yaplusdlait": "LifestyleApplication", "pronogoooal": "SportsApplication",
-            "qrcheck": "UtilitiesApplication", "remboursements-mutuelle": "FinanceApplication",
+            "qrcheck": "UtilitiesApplication", "pharmaciemaison": "HomeApplication", "remboursements-mutuelle": "FinanceApplication",
             "papiers": "ProductivityApplication", "electricite": "UtilitiesApplication",
             "feries-vacances": "LifestyleApplication", "monprochaintel": "ShoppingApplication"}
 PLATFORMS = ("android", "iphone", "mac")
