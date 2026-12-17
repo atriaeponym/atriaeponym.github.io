@@ -113,8 +113,8 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - Page: https://atriaeponym.com/squashcall/
 
 ### f(x,y)
-- Open Igor, Origin, Excel or instrument files, plot them and fit a curve with the uncertainty of every parameter.
-- FR : Ouvrez vos fichiers Igor, Origin, Excel ou d'instrument, tracez-les et ajustez une courbe avec l'incertitude de chaque paramètre.
+- Open your Origin and Igor Pro projects without those programs, on a Mac or a Windows PC: plot your data and fit your curves.
+- FR : Ouvrez vos projets Origin et Igor Pro sans ces logiciels, sur Mac comme sur PC Windows : tracez vos données et ajustez vos courbes.
 - Microsoft Store (Windows): https://apps.microsoft.com/detail/9MWW0K6GB4RM
 - App Store (Mac): https://apps.apple.com/app/id6840887317
 - Page: https://atriaeponym.com/fxy/
