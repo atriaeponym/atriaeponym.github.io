@@ -685,14 +685,14 @@
       "features": {
         "fr": [
           "Prix datés de chaque station",
-          "Autour de vous ou sur votre trajet",
+          "Prix relevé à la pompe",
           "Bornes de recharge au kWh",
           "Alertes de baisse de prix",
           "France, Espagne, Italie, Portugal"
         ],
         "en": [
           "Dated prices from every station",
-          "Around you or along your route",
+          "Price seen at the pump",
           "Charging stations, per kWh",
           "Price drop alerts",
           "France, Spain, Italy, Portugal"

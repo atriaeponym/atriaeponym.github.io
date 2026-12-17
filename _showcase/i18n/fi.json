@@ -151,7 +151,7 @@
     "carburant": {
       "features": [
         "Jokaisen aseman päivätyt hinnat",
-        "Lähellä tai reitin varrella",
+        "Mittarilla havaittu hinta",
         "Latausasemat, hinta per kWh",
         "Hälytykset hinnan laskusta",
         "Ranska, Espanja, Italia, Portugali"

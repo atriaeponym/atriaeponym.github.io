@@ -151,7 +151,7 @@
     "carburant": {
       "features": [
         "Ceny każdej stacji z datą",
-        "W pobliżu lub na trasie",
+        "Cena odczytana na dystrybutorze",
         "Stacje ładowania: cena za kWh",
         "Alerty o spadku ceny",
         "Francja, Hiszpania, Włochy, Portugalia"

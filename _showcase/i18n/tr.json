@@ -151,7 +151,7 @@
     "carburant": {
       "features": [
         "Her istasyonun tarihli fiyatları",
-        "Çevrenizde veya rotanızda",
+        "Pompada görülen fiyat",
         "Şarj istasyonları, kWh başına fiyat",
         "Fiyat düşüşü uyarıları",
         "Fransa, İspanya, İtalya, Portekiz"

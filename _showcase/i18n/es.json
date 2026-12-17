@@ -151,7 +151,7 @@
     "carburant": {
       "features": [
         "Precios con fecha de cada gasolinera",
-        "Cerca de usted o en su ruta",
+        "Precio visto en el surtidor",
         "Puntos de recarga, precio por kWh",
         "Alertas de bajada de precio",
         "Francia, España, Italia, Portugal"

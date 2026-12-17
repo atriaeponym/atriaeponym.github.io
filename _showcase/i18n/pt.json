@@ -151,7 +151,7 @@
     "carburant": {
       "features": [
         "Preços com data de cada posto",
-        "Perto de si ou no seu trajeto",
+        "Preço visto na bomba",
         "Postos de carregamento, preço por kWh",
         "Alertas de descida de preço",
         "França, Espanha, Itália, Portugal"

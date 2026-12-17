@@ -151,7 +151,7 @@
     "carburant": {
       "features": [
         "Prezzi con data di ogni distributore",
-        "Vicino a lei o sul suo percorso",
+        "Prezzo rilevato alla pompa",
         "Colonnine di ricarica, prezzo al kWh",
         "Avvisi di calo del prezzo",
         "Francia, Spagna, Italia, Portogallo"

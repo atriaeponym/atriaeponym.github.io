@@ -151,7 +151,7 @@
     "carburant": {
       "features": [
         "Priser med dato fra hver stasjon",
-        "Nær deg eller langs ruten din",
+        "Pris avlest på pumpen",
         "Ladestasjoner, pris per kWh",
         "Prisvarsler når prisen synker",
         "Frankrike, Spania, Italia, Portugal"
