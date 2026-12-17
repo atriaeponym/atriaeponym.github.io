@@ -205,6 +205,16 @@
         "Importación de extractos de ameli y resumen anual",
         "Familia y mutuas ilimitadas"
       ]
+    },
+    "papiers": {
+      "features": [
+        "Documentos de toda la familia",
+        "Aviso a tiempo para pedir cita",
+        "Comprobación antes de un viaje",
+        "Datos cifrados en el teléfono",
+        "28 idiomas"
+      ],
+      "tagline": "Las fechas de caducidad de los documentos de toda la familia, con un aviso a tiempo para conseguir cita. Sin publicidad, sin cuenta."
     }
   }
 }

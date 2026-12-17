@@ -205,6 +205,16 @@
         "Import van ameli-overzichten en jaaroverzicht",
         "Onbeperkt gezinsleden en aanvullende verzekeringen"
       ]
+    },
+    "papiers": {
+      "features": [
+        "Documenten van het hele gezin",
+        "Op tijd herinnerd voor afspraak",
+        "Controle vóór een reis",
+        "Versleuteld op de telefoon",
+        "28 talen"
+      ],
+      "tagline": "De vervaldata van de documenten van het hele gezin, met een herinnering op tijd voor een afspraak. Zonder reclame, zonder account."
     }
   }
 }

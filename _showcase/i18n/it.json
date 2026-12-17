@@ -205,6 +205,16 @@
         "Importazione estratti ameli e riepilogo annuale",
         "Famiglia e integrative illimitate"
       ]
+    },
+    "papiers": {
+      "features": [
+        "Documenti di tutta la famiglia",
+        "Promemoria per l'appuntamento",
+        "Verifica prima di un viaggio",
+        "Dati cifrati sul telefono",
+        "28 lingue"
+      ],
+      "tagline": "Le scadenze dei documenti di tutta la famiglia, con un promemoria abbastanza presto per ottenere un appuntamento. Senza pubblicità, senza account."
     }
   }
 }

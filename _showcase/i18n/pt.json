@@ -205,6 +205,16 @@
         "Importação de extratos ameli e resumo anual",
         "Família e seguros complementares ilimitados"
       ]
+    },
+    "papiers": {
+      "features": [
+        "Documentos de toda a família",
+        "Lembrete a tempo da marcação",
+        "Verificação antes de uma viagem",
+        "Dados encriptados no telemóvel",
+        "28 idiomas"
+      ],
+      "tagline": "As datas de validade dos documentos de toda a família, com um lembrete a tempo de obter uma marcação. Sem publicidade, sem conta."
     }
   }
 }

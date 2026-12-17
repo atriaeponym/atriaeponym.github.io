@@ -205,6 +205,16 @@
         "Import av ameli-oversikter og årsoversikt",
         "Ubegrenset familie og tilleggsforsikringer"
       ]
+    },
+    "papiers": {
+      "features": [
+        "Hele familiens dokumenter",
+        "Påminnelse i tide til en time",
+        "Sjekk før en reise",
+        "Krypterte data på telefonen",
+        "28 språk"
+      ],
+      "tagline": "Utløpsdatoene for hele familiens dokumenter, med en påminnelse tidlig nok til å få en time. Ingen reklame, ingen konto."
     }
   }
 }

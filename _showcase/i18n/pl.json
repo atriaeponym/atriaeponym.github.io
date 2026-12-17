@@ -205,6 +205,16 @@
         "Import wyciągów ameli i roczne podsumowanie",
         "Bez limitu osób i ubezpieczeń dodatkowych"
       ]
+    },
+    "papiers": {
+      "features": [
+        "Dokumenty całej rodziny",
+        "Przypomnienie w porę na wizytę",
+        "Sprawdzenie przed podróżą",
+        "Zaszyfrowane dane w telefonie",
+        "28 języków"
+      ],
+      "tagline": "Daty ważności dokumentów całej rodziny i przypomnienie na tyle wcześnie, by zdążyć umówić wizytę. Bez reklam, bez konta."
     }
   }
 }

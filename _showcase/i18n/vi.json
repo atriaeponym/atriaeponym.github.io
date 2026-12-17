@@ -205,6 +205,16 @@
         "Nhập sao kê ameli và tổng kết năm",
         "Không giới hạn gia đình và bảo hiểm bổ sung"
       ]
+    },
+    "papiers": {
+      "features": [
+        "Giấy tờ của cả gia đình",
+        "Nhắc đủ sớm để đặt lịch hẹn",
+        "Kiểm tra trước chuyến đi",
+        "Dữ liệu mã hóa trên điện thoại",
+        "28 ngôn ngữ"
+      ],
+      "tagline": "Ngày hết hạn giấy tờ của cả gia đình, kèm lời nhắc đủ sớm để Bạn kịp đặt lịch hẹn. Không quảng cáo, không tài khoản."
     }
   }
 }

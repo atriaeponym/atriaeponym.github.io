@@ -205,6 +205,16 @@
         "Impor laporan ameli dan ringkasan tahunan",
         "Keluarga dan asuransi tambahan tanpa batas"
       ]
+    },
+    "papiers": {
+      "features": [
+        "Dokumen seluruh keluarga",
+        "Pengingat awal untuk janji temu",
+        "Pemeriksaan sebelum perjalanan",
+        "Data terenkripsi di ponsel",
+        "28 bahasa"
+      ],
+      "tagline": "Tanggal kedaluwarsa dokumen seluruh keluarga, dengan pengingat cukup awal agar Anda sempat membuat janji temu. Tanpa iklan, tanpa akun."
     }
   }
 }

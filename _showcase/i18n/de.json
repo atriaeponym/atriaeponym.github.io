@@ -205,6 +205,16 @@
         "Import der ameli-Abrechnungen und Jahresübersicht",
         "Familie und Zusatzversicherungen unbegrenzt"
       ]
+    },
+    "papiers": {
+      "features": [
+        "Dokumente der ganzen Familie",
+        "Rechtzeitige Terminerinnerung",
+        "Prüfung vor einer Reise",
+        "Verschlüsselt auf dem Telefon",
+        "28 Sprachen"
+      ],
+      "tagline": "Die Ablaufdaten der Dokumente der ganzen Familie, mit einer Erinnerung früh genug für einen Termin. Ohne Werbung, ohne Konto."
     }
   }
 }

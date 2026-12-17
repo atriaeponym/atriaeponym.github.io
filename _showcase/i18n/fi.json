@@ -205,6 +205,16 @@
         "Amelin tiliotteiden tuonti ja vuosiyhteenveto",
         "Rajaton määrä perheenjäseniä ja lisävakuutuksia"
       ]
+    },
+    "papiers": {
+      "features": [
+        "Koko perheen asiakirjat",
+        "Muistutus ajoissa ajanvaraukseen",
+        "Tarkistus ennen matkaa",
+        "Salatut tiedot puhelimessa",
+        "28 kieltä"
+      ],
+      "tagline": "Koko perheen asiakirjojen voimassaolopäivät ja muistutus ajoissa, jotta ehditte varata ajan. Ei mainoksia, ei tiliä."
     }
   }
 }

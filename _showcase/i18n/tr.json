@@ -205,6 +205,16 @@
         "ameli dökümlerini içe aktarma ve yıllık rapor",
         "Sınırsız aile ve tamamlayıcı sigorta"
       ]
+    },
+    "papiers": {
+      "features": [
+        "Tüm ailenin belgeleri",
+        "Randevu için erken hatırlatma",
+        "Seyahat öncesi kontrol",
+        "Telefonda şifreli veriler",
+        "28 dil"
+      ],
+      "tagline": "Tüm ailenin belgelerinin son geçerlilik tarihleri ve randevu almaya yetecek kadar erken bir hatırlatma. Reklamsız, hesapsız."
     }
   }
 }

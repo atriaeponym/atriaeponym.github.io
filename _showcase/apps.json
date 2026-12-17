@@ -1003,6 +1003,53 @@
           "url": "remboursements-mutuelle/privacy/"
         }
       ]
+    },
+    {
+      "id": "papiers",
+      "name": "Mes Papiers",
+      "icon": "icons/papiers.png",
+      "tagline": {
+        "fr": "Les dates d'expiration des papiers de toute la famille, et un rappel assez tôt pour obtenir un rendez-vous en mairie. Sans publicité, sans compte.",
+        "en": "Expiry dates of the whole family's papers, and a reminder early enough to get a town-hall appointment. No ads, no account."
+      },
+      "features": {
+        "fr": [
+          "Papiers de toute la famille",
+          "Rappel assez tôt pour la mairie",
+          "Vérification avant un voyage",
+          "Chiffré sur le téléphone",
+          "28 langues"
+        ],
+        "en": [
+          "Papers of the whole family",
+          "Early town-hall reminder",
+          "Check before a trip",
+          "Encrypted on the phone",
+          "28 languages"
+        ]
+      },
+      "more_features": false,
+      "platforms": [
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "soon"
+        },
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "live",
+          "url": "https://apps.apple.com/fr/app/mes-papiers-famille/id6844886656",
+          "name": "Mes Papiers – Famille"
+        }
+      ],
+      "more": "papiers/",
+      "privacy": [
+        {
+          "url": "papiers/privacy/"
+        }
+      ],
+      "paid": true
     }
   ]
 }
