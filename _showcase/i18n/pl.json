@@ -187,12 +187,12 @@
       "tagline": "Typowanie wyników piłkarskich ze znajomymi: grupa, typy każdego, ranking obliczany automatycznie. Bez reklam, bez konta."
     },
     "qrcheck": {
-      "tagline": "Proszę zobaczyć, dokąd prowadzi kod QR, zanim się go otworzy, z jasno wyjaśnionymi oznakami oszustwa. Bez reklam, bez konta.",
+      "tagline": "Czytnik kodów QR, który wyjaśnia, dlaczego link wygląda podejrzanie: każda oznaka w jednym jasnym zdaniu, sprawdzona w telefonie, nigdy „zielone światło”. Bez reklam, bez konta.",
       "features": [
         "Adres jawnie przed otwarciem",
-        "Wyjaśnione oznaki oszustwa",
+        "Każda oznaka wyjaśniona zdaniem",
         "Płatność, Wi-Fi, SMS",
-        "Analiza w telefonie",
+        "Offline: nic nie jest wysyłane",
         "28 języków"
       ]
     },

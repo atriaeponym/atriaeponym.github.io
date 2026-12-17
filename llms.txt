@@ -126,8 +126,8 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - Page: https://atriaeponym.com/pronogoooal/
 
 ### QRcode check
-- See where a QR code leads before you open it, with the signs of a scam explained in plain words. No ads, no account.
-- FR : Voyez où mène un QR code avant de l'ouvrir, avec les signes d'arnaque expliqués en clair. Sans publicité, sans compte.
+- The QR scanner that explains why a link looks suspicious: each sign in one plain sentence, checked on your phone, never an “all clear”. No ads, no account.
+- FR : Le lecteur de QR code qui explique pourquoi un lien paraît suspect : chaque signe en une phrase claire, analysé sur votre téléphone, sans jamais dire « sans risque ». Sans publicité, sans compte.
 - Page: https://atriaeponym.com/qrcheck/
 
 ### Remboursements Mutuelle

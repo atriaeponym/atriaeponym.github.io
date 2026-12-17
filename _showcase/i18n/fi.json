@@ -187,12 +187,12 @@
       "tagline": "Jalkapalloveikkaukset kavereiden kesken: luokaa ryhmä, jokainen veikkaa tulokset, sijoitukset lasketaan automaattisesti. Ei mainoksia, ei tiliä."
     },
     "qrcheck": {
-      "tagline": "Näe, mihin QR-koodi johtaa ennen avaamista, ja huijauksen merkit selkeästi selitettyinä. Ei mainoksia, ei tiliä.",
+      "tagline": "QR-koodinlukija, joka selittää, miksi linkki vaikuttaa epäilyttävältä: jokainen merkki yhdellä selkeällä lauseella, tarkistettuna puhelimessa, ei koskaan ”vihreää valoa”. Ei mainoksia, ei tiliä.",
       "features": [
         "Osoite selkeästi ensin",
-        "Huijauksen merkit selitetty",
+        "Jokainen merkki selitetty lauseella",
         "Maksu, wifi, tekstiviesti",
-        "Analyysi puhelimessa",
+        "Offline: mitään ei lähetetä",
         "28 kieltä"
       ]
     },

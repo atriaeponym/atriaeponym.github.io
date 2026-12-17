@@ -187,12 +187,12 @@
       "tagline": "Pronósticos de fútbol entre amigos: cree un grupo, cada uno da sus resultados y la clasificación se calcula sola. Sin publicidad, sin cuenta."
     },
     "qrcheck": {
-      "tagline": "Vea adónde lleva un código QR antes de abrirlo, con las señales de estafa explicadas con claridad. Sin publicidad, sin cuenta.",
+      "tagline": "El lector de códigos QR que explica por qué un enlace parece sospechoso: cada señal en una frase clara, analizada en su teléfono, sin dar nunca «luz verde». Sin publicidad, sin cuenta.",
       "features": [
         "La dirección antes de abrir",
-        "Señales de estafa explicadas",
+        "Cada señal explicada en una frase",
         "Pago, Wi-Fi, SMS",
-        "Análisis en el teléfono",
+        "Sin conexión: no se envía nada",
         "28 idiomas"
       ]
     },

@@ -187,12 +187,12 @@
       "tagline": "Voetbalvoorspellingen onder vrienden: maak een groep, iedereen voorspelt de uitslagen, de ranglijst rekent zichzelf uit. Geen reclame, geen account."
     },
     "qrcheck": {
-      "tagline": "Zie waar een QR-code heengaat voordat u hem opent, met tekenen van oplichting helder uitgelegd. Zonder reclame, zonder account.",
+      "tagline": "De QR-code scanner die uitlegt waarom een link verdacht lijkt: elk teken in één duidelijke zin, op uw telefoon gecontroleerd, nooit “groen licht”. Zonder reclame, zonder account.",
       "features": [
         "Adres leesbaar vooraf",
-        "Tekenen van oplichting uitgelegd",
+        "Elk teken in één zin uitgelegd",
         "Betaling, wifi, sms",
-        "Analyse op de telefoon",
+        "Offline: niets wordt verzonden",
         "28 talen"
       ]
     },

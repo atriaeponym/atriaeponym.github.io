@@ -187,12 +187,12 @@
       "tagline": "Fotbollstips bland vänner: skapa en grupp, alla lämnar sina resultat och ställningen räknas ut av sig själv. Utan reklam, utan konto."
     },
     "qrcheck": {
-      "tagline": "Se vart en QR-kod leder innan du öppnar den, med tecken på bedrägeri förklarade i klartext. Ingen reklam, inget konto.",
+      "tagline": "QR-kodläsaren som förklarar varför en länk ser misstänkt ut: varje tecken i en tydlig mening, kontrollerat i din telefon, aldrig ”grönt ljus”. Ingen reklam, inget konto.",
       "features": [
         "Adressen i klartext först",
-        "Bedrägeritecken förklarade",
+        "Varje tecken förklarat i en mening",
         "Betalning, wifi, SMS",
-        "Analys i telefonen",
+        "Offline: inget skickas",
         "28 språk"
       ]
     },
