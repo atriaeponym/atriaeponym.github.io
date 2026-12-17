@@ -215,6 +215,16 @@
         "28 språk"
       ],
       "tagline": "Utløpsdatoene for hele familiens dokumenter, med en påminnelse tidlig nok til å få en time. Ingen reklame, ingen konto."
+    },
+    "electricite": {
+      "features": [
+        "Start nå eller vent",
+        "Dine lavpristimer, vinter og sommer",
+        "Dagens og morgendagens farge",
+        "Widgeter og varsler",
+        "Markedspris per kvarter"
+      ],
+      "tagline": "Start nå eller vent: ett svar med et blikk, ut fra lavpristimene dine, dagens farge og prisene. Ingen konto, ingen reklame."
     }
   }
 }

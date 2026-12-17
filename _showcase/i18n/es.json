@@ -215,6 +215,16 @@
         "28 idiomas"
       ],
       "tagline": "Las fechas de caducidad de los documentos de toda la familia, con un aviso a tiempo para conseguir cita. Sin publicidad, sin cuenta."
+    },
+    "electricite": {
+      "features": [
+        "Póngalo ya o espere",
+        "Sus horas valle, invierno y verano",
+        "Color de hoy y de mañana",
+        "Widgets y alertas",
+        "Precio del mercado cada 15 minutos"
+      ],
+      "tagline": "Póngalo ya o espere: una respuesta de un vistazo, según sus horas valle, el color del día y los precios. Sin cuenta y sin publicidad."
     }
   }
 }

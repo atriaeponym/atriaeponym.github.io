@@ -215,6 +215,16 @@
         "28 dil"
       ],
       "tagline": "Tüm ailenin belgelerinin son geçerlilik tarihleri ve randevu almaya yetecek kadar erken bir hatırlatma. Reklamsız, hesapsız."
+    },
+    "electricite": {
+      "features": [
+        "Şimdi çalıştırın ya da bekleyin",
+        "İndirimli saatleriniz, kış ve yaz",
+        "Bugünün ve yarının rengi",
+        "Widget'lar ve uyarılar",
+        "15 dakikada bir piyasa fiyatı"
+      ],
+      "tagline": "Şimdi çalıştırın ya da bekleyin: indirimli saatlerinize, günün rengine ve fiyatlara göre tek bakışta bir yanıt. Hesap yok, reklam yok."
     }
   }
 }

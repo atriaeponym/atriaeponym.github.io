@@ -215,6 +215,16 @@
         "28 Sprachen"
       ],
       "tagline": "Die Ablaufdaten der Dokumente der ganzen Familie, mit einer Erinnerung früh genug für einen Termin. Ohne Werbung, ohne Konto."
+    },
+    "electricite": {
+      "features": [
+        "Jetzt starten oder warten",
+        "Ihre Niedertarifzeiten, Winter und Sommer",
+        "Farbe von heute und morgen",
+        "Widgets und Alarme",
+        "Marktpreis im Viertelstundentakt"
+      ],
+      "tagline": "Jetzt starten oder warten: eine Antwort auf einen Blick, nach Ihren Niedertarifzeiten, der Farbe des Tages und den Preisen. Ohne Konto, ohne Werbung."
     }
   }
 }

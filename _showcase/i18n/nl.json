@@ -215,6 +215,16 @@
         "28 talen"
       ],
       "tagline": "De vervaldata van de documenten van het hele gezin, met een herinnering op tijd voor een afspraak. Zonder reclame, zonder account."
+    },
+    "electricite": {
+      "features": [
+        "Nu starten of wachten",
+        "Uw daluren, winter en zomer",
+        "Kleur van vandaag en morgen",
+        "Widgets en meldingen",
+        "Marktprijs per kwartier"
+      ],
+      "tagline": "Nu starten of wachten: één antwoord in één oogopslag, op basis van uw daluren, de kleur van de dag en de prijzen. Zonder account, zonder reclame."
     }
   }
 }

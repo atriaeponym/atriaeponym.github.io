@@ -1050,6 +1050,53 @@
         }
       ],
       "paid": true
+    },
+    {
+      "id": "electricite",
+      "name": "Heures Creuses Elec",
+      "icon": "icons/electricite.png",
+      "tagline": {
+        "fr": "Lancez maintenant ou attendez : une réponse d'un coup d'œil, selon vos heures creuses, la couleur du jour et les prix. Sans compte, sans publicité.",
+        "en": "Run now or wait: one answer at a glance, from your off-peak hours, the day's colour and the prices. No account, no ads."
+      },
+      "features": {
+        "fr": [
+          "Lancez maintenant ou attendez",
+          "Vos heures creuses, hiver et été",
+          "Couleur du jour et de demain",
+          "Widgets et alertes",
+          "Prix du marché au quart d'heure"
+        ],
+        "en": [
+          "Run now or wait",
+          "Your off-peak hours, winter and summer",
+          "Today's and tomorrow's colour",
+          "Widgets and alerts",
+          "Market price every 15 minutes"
+        ]
+      },
+      "more_features": false,
+      "platforms": [
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "soon"
+        },
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "live",
+          "url": "https://apps.apple.com/fr/app/heures-creuses-elec/id6844885888",
+          "name": "Heures Creuses Elec"
+        }
+      ],
+      "more": "electricite/",
+      "privacy": [
+        {
+          "url": "electricite/privacy/"
+        }
+      ],
+      "paid": true
     }
   ]
 }

@@ -215,6 +215,16 @@
         "28 kieltä"
       ],
       "tagline": "Koko perheen asiakirjojen voimassaolopäivät ja muistutus ajoissa, jotta ehditte varata ajan. Ei mainoksia, ei tiliä."
+    },
+    "electricite": {
+      "features": [
+        "Käynnistys nyt vai odotus",
+        "Omat edulliset tunnit, talvi ja kesä",
+        "Tämän päivän ja huomisen väri",
+        "Widgetit ja hälytykset",
+        "Markkinahinta vartin välein"
+      ],
+      "tagline": "Käynnistys nyt vai odotus? Vastaus yhdellä silmäyksellä edullisten tuntien, päivän värin ja hintojen mukaan. Ei tiliä, ei mainoksia."
     }
   }
 }

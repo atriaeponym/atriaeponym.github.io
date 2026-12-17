@@ -215,6 +215,16 @@
         "28 lingue"
       ],
       "tagline": "Le scadenze dei documenti di tutta la famiglia, con un promemoria abbastanza presto per ottenere un appuntamento. Senza pubblicità, senza account."
+    },
+    "electricite": {
+      "features": [
+        "Avvii ora o attenda",
+        "Le Sue fasce fuori punta, inverno ed estate",
+        "Colore di oggi e di domani",
+        "Widget e avvisi",
+        "Prezzo di mercato ogni 15 minuti"
+      ],
+      "tagline": "Avvii ora o attenda: una risposta a colpo d'occhio, secondo le Sue fasce fuori punta, il colore del giorno e i prezzi. Senza account, senza pubblicità."
     }
   }
 }

@@ -215,6 +215,16 @@
         "28 bahasa"
       ],
       "tagline": "Tanggal kedaluwarsa dokumen seluruh keluarga, dengan pengingat cukup awal agar Anda sempat membuat janji temu. Tanpa iklan, tanpa akun."
+    },
+    "electricite": {
+      "features": [
+        "Nyalakan sekarang atau tunggu",
+        "Jam hemat Anda, musim dingin dan panas",
+        "Warna hari ini dan besok",
+        "Widget dan peringatan",
+        "Harga pasar setiap 15 menit"
+      ],
+      "tagline": "Nyalakan sekarang atau tunggu: jawaban sekilas, berdasarkan jam hemat Anda, warna hari ini, dan harga. Tanpa akun, tanpa iklan."
     }
   }
 }

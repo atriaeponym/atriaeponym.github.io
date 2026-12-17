@@ -215,6 +215,16 @@
         "28 idiomas"
       ],
       "tagline": "As datas de validade dos documentos de toda a família, com um lembrete a tempo de obter uma marcação. Sem publicidade, sem conta."
+    },
+    "electricite": {
+      "features": [
+        "Ligue agora ou aguarde",
+        "As suas horas de vazio, inverno e verão",
+        "Cor de hoje e de amanhã",
+        "Widgets e alertas",
+        "Preço de mercado a cada 15 minutos"
+      ],
+      "tagline": "Ligue agora ou aguarde: uma resposta num relance, segundo as suas horas de vazio, a cor do dia e os preços. Sem conta, sem publicidade."
     }
   }
 }

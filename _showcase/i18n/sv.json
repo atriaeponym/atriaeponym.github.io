@@ -215,6 +215,16 @@
         "28 språk"
       ],
       "tagline": "Utgångsdatumen för hela familjens handlingar, med en påminnelse i god tid för att hinna boka en tid. Ingen reklam, inget konto."
+    },
+    "electricite": {
+      "features": [
+        "Starta nu eller vänta",
+        "Dina lågpristimmar, vinter och sommar",
+        "Dagens och morgondagens färg",
+        "Widgetar och aviseringar",
+        "Marknadspris per kvart"
+      ],
+      "tagline": "Starta nu eller vänta: ett svar med en blick, utifrån dina lågpristimmar, dagens färg och priserna. Inget konto, ingen reklam."
     }
   }
 }
