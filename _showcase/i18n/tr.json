@@ -237,6 +237,16 @@
         "Resmi tatiller, Alsace-Moselle dahil",
         "Widget ve hatırlatıcılar"
       ]
+    },
+    "monprochaintel": {
+      "features": [
+        "Tarafsız sıralama",
+        "Kargo dahil toplam fiyat",
+        "Sıfır ve yenilenmiş",
+        "Tarihli ve kaynaklı fiyatlar",
+        "Mağazalarınız"
+      ],
+      "tagline": "Kargo dahil toplam fiyat, sıfır veya yenilenmiş: hiçbir mağaza sıra için ödemez."
     }
   }
 }

@@ -237,6 +237,16 @@
         "Feriados, também Alsácia-Mosela",
         "Widget e lembretes"
       ]
+    },
+    "monprochaintel": {
+      "features": [
+        "Classificação neutra",
+        "Preço total, portes incluídos",
+        "Novo e recondicionado",
+        "Preços datados e com fonte",
+        "As suas lojas"
+      ],
+      "tagline": "Preço total com portes, novo ou recondicionado: nenhuma loja paga pela posição."
     }
   }
 }

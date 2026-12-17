@@ -237,6 +237,16 @@
         "Pyhät, myös Alsace-Moselle",
         "Widget ja muistutukset"
       ]
+    },
+    "monprochaintel": {
+      "features": [
+        "Puolueeton järjestys",
+        "Kokonaishinta toimituksineen",
+        "Uusi ja kunnostettu",
+        "Päivätyt hinnat lähteineen",
+        "Omat kauppasi"
+      ],
+      "tagline": "Kokonaishinta toimituksineen, uusi tai kunnostettu: sijoitusta ei voi ostaa."
     }
   }
 }

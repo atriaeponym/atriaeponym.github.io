@@ -237,6 +237,16 @@
         "Helgdagar, även Alsace-Moselle",
         "Widget och påminnelser"
       ]
+    },
+    "monprochaintel": {
+      "features": [
+        "Neutral rangordning",
+        "Totalpris, frakt inräknad",
+        "Ny och renoverad",
+        "Daterade priser med källa",
+        "Dina butiker"
+      ],
+      "tagline": "Totalpris med frakt, ny eller renoverad: ingen butik betalar för sin placering."
     }
   }
 }

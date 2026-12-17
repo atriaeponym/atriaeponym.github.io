@@ -237,6 +237,16 @@
         "Ngày lễ, cả Alsace-Moselle",
         "Widget và lời nhắc"
       ]
+    },
+    "monprochaintel": {
+      "features": [
+        "Xếp hạng trung lập",
+        "Tổng giá, gồm phí giao hàng",
+        "Máy mới và tân trang",
+        "Giá có ngày giờ và nguồn",
+        "Cửa hàng của bạn"
+      ],
+      "tagline": "Tổng giá gồm phí giao, mới hoặc tân trang: không cửa hàng nào trả tiền xếp hạng."
     }
   }
 }

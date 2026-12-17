@@ -237,6 +237,16 @@
         "Feiertage, auch Elsass-Mosel",
         "Widget und Erinnerungen"
       ]
+    },
+    "monprochaintel": {
+      "features": [
+        "Neutrales Ranking",
+        "Gesamtpreis inkl. Versand",
+        "Neu und generalüberholt",
+        "Preise mit Datum und Quelle",
+        "Ihre Händler"
+      ],
+      "tagline": "Gesamtpreis inkl. Versand, neu oder generalüberholt. Ranking nicht käuflich."
     }
   }
 }

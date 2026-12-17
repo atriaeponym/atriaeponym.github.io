@@ -237,6 +237,16 @@
         "Festivos, también Alsacia-Mosela",
         "Widget y recordatorios"
       ]
+    },
+    "monprochaintel": {
+      "features": [
+        "Clasificación neutral",
+        "Precio total, envío incluido",
+        "Nuevo y reacondicionado",
+        "Precios con fecha y fuente",
+        "Sus tiendas"
+      ],
+      "tagline": "Precio total con envío, nuevo o reacondicionado: ninguna tienda paga su puesto."
     }
   }
 }

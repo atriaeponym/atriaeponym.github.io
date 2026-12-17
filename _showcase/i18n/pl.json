@@ -237,6 +237,16 @@
         "Święta, także Alzacja-Mozela",
         "Widżet i przypomnienia"
       ]
+    },
+    "monprochaintel": {
+      "features": [
+        "Neutralny ranking",
+        "Cena całkowita z dostawą",
+        "Nowe i odnowione",
+        "Ceny z datą i źródłem",
+        "Wybrane sklepy"
+      ],
+      "tagline": "Cena całkowita z dostawą, nowy lub odnowiony: żaden sklep nie płaci za pozycję."
     }
   }
 }

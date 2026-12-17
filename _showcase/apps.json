@@ -1143,6 +1143,61 @@
         }
       ],
       "paid": true
+    },
+    {
+      "id": "monprochaintel",
+      "name": "Mon prochain tél",
+      "icon": "icons/monprochaintel.png",
+      "tagline": {
+        "fr": "Un classement neutre : aucune enseigne ne paie pour être mieux placée et aucun lien n'est affilié. Les offres de smartphones sont classées au seul prix total, livraison comprise, neuf et reconditionné côte à côte. Sans compte.",
+        "en": "A neutral ranking: no retailer pays to be placed higher and no link is an affiliate link. Smartphone offers are ranked only by total price, delivery included, new and refurbished side by side. No account."
+      },
+      "features": {
+        "fr": [
+          "Classement neutre",
+          "Prix total, livraison comprise",
+          "Neuf et reconditionné",
+          "Prix datés et sourcés",
+          "Vos enseignes"
+        ],
+        "en": [
+          "Neutral ranking",
+          "Total price, delivery included",
+          "New and refurbished",
+          "Dated, sourced prices",
+          "Your retailers"
+        ]
+      },
+      "more_features": false,
+      "platforms": [
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "soon"
+        },
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "soon"
+        },
+        {
+          "platform": "mac",
+          "channel": "appstore",
+          "status": "soon"
+        },
+        {
+          "platform": "mac",
+          "channel": "msstore",
+          "status": "soon"
+        }
+      ],
+      "more": "monprochaintel/",
+      "privacy": [
+        {
+          "url": "monprochaintel/privacy/"
+        }
+      ],
+      "paid": true
     }
   ]
 }
