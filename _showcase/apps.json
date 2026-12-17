@@ -402,8 +402,8 @@
       "name": "SoundCatch",
       "icon": "icons/soundcatch.png",
       "tagline": {
-        "fr": "Enregistreur audio : enregistre le son d'une appli ou ouvre un fichier, coupe les passages inutiles, exporte un fichier propre. Sans pub, sans compte.",
-        "en": "Audio recorder: record the sound of an app or open a file, cut out what you do not need, export one clean file. No ads, no account."
+        "fr": "Enregistreur audio qui repère les annonces et interruptions et vous propose de les couper. Son d'une appli ou fichier, export propre. Sans pub, sans compte.",
+        "en": "Audio recorder that spots ads and interruptions and offers to cut them. Sound of an app or a file, one clean export. No ads, no account."
       },
       "features": {
         "fr": [
