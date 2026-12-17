@@ -198,11 +198,11 @@
       ]
     },
     "remboursements-mutuelle": {
-      "tagline": "Följ ersättningarna från Sécu och tilläggsförsäkringen för hela familjen, papperen att skicka och er rätt till glasögon och hörapparat.",
+      "tagline": "Vad Sécu och er mutuelle fortfarande är skyldiga er, papperen att skicka och datumet för era nästa ersatta glasögon.",
       "features": [
+        "Rätt till glasögon och hörapparat",
         "Att få / att skicka",
         "Sista dagar, påminnelser",
-        "Rätt till glasögon och hörapparat",
         "Import av utdrag från ameli och årssammanställning",
         "Obegränsat antal familjemedlemmar och tilläggsförsäkringar"
       ]

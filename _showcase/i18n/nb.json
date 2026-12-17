@@ -198,11 +198,11 @@
       ]
     },
     "remboursements-mutuelle": {
-      "tagline": "Følg refusjonene fra Sécu og tilleggsforsikringen for hele familien, papirene som må sendes, og rettighetene Deres for briller og hørsel.",
+      "tagline": "Hva Sécu og Deres mutuelle fortsatt skylder Dem, papirene som skal sendes og datoen for Deres neste refunderte briller.",
       "features": [
+        "Rettigheter for briller og hørsel",
         "Å motta / å sende",
         "Frister, påminnelser",
-        "Rettigheter for briller og hørsel",
         "Import av ameli-oversikter og årsoversikt",
         "Ubegrenset familie og tilleggsforsikringer"
       ]
