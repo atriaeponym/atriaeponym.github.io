@@ -818,8 +818,8 @@
       "name": "f(x,y)",
       "icon": "icons/fxy.png",
       "tagline": {
-        "fr": "Ouvrez vos fichiers Igor, Origin, Excel ou d'instrument, tracez-les et ajustez une courbe avec l'incertitude de chaque paramètre.",
-        "en": "Open Igor, Origin, Excel or instrument files, plot them and fit a curve with the uncertainty of every parameter."
+        "fr": "Ouvrez vos projets Origin et Igor Pro sans ces logiciels, sur Mac comme sur PC Windows : tracez vos données et ajustez vos courbes.",
+        "en": "Open your Origin and Igor Pro projects without those programs, on a Mac or a Windows PC: plot your data and fit your curves."
       },
       "features": {
         "fr": [
