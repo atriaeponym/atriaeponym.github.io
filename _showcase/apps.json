@@ -138,8 +138,8 @@
       "name": "Computer Live",
       "icon": "icons/maclive.png",
       "tagline": {
-        "fr": "Votre Mac en direct sur votre téléphone : températures, processeur, batterie et alertes, même app fermée.",
-        "en": "Your Mac live on your phone: temperatures, processor, battery and alerts, even with the app closed."
+        "fr": "Votre Mac à puce Apple en direct sur Android, de partout : températures, batterie et alertes, même app fermée.",
+        "en": "Your Apple silicon Mac live on Android, from anywhere: temperatures, battery and alerts, even with the app closed."
       },
       "features": {
         "fr": [
