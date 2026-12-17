@@ -772,8 +772,8 @@
       "name": "Squash Call",
       "icon": "icons/squashcall.png",
       "tagline": {
-        "fr": "Le squash professionnel en direct : score point par point, tableaux, classement mondial et pronostics. Gratuit, sans pub.",
-        "en": "Professional squash live: point-by-point scores, draws, world ranking and predictions. Free, no ads."
+        "fr": "Le squash professionnel en direct : score point par point, tableaux, classement mondial et pronostics. Gratuit, sans pub. Mesurez-vous à l'arbitre sur les call !",
+        "en": "Professional squash live: point-by-point scores, draws, world ranking and predictions. Free, no ads. Pit yourself against the referee on the calls!"
       },
       "features": {
         "fr": [

@@ -106,8 +106,8 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - Page: https://atriaeponym.com/yaplusdlait/
 
 ### Squash Call
-- Professional squash live: point-by-point scores, draws, world ranking and predictions. Free, no ads.
-- FR : Le squash professionnel en direct : score point par point, tableaux, classement mondial et pronostics. Gratuit, sans pub.
+- Professional squash live: point-by-point scores, draws, world ranking and predictions. Free, no ads. Pit yourself against the referee on the calls!
+- FR : Le squash professionnel en direct : score point par point, tableaux, classement mondial et pronostics. Gratuit, sans pub. Mesurez-vous à l'arbitre sur les call !
 - Google Play (Android): https://play.google.com/store/apps/details?id=com.atriaeponym.squashpronos
 - App Store (iPhone): https://apps.apple.com/app/id6840627292
 - Page: https://atriaeponym.com/squashcall/
