@@ -61,8 +61,8 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - Page: https://atriaeponym.com/soundcatch/
 
 ### Diapo
-- Your photos, big, from a folder or a whole disk. They are never modified.
-- FR : Vos photos en grand, d'un dossier ou d'un disque entier. Elles ne sont jamais modifiées.
+- A whole disk, big, subfolders included, with no import and no catalog. Your photos are never modified.
+- FR : Un disque entier en grand, sous-dossiers compris, sans import ni catalogue. Vos photos ne sont jamais modifiées.
 - Microsoft Store (Windows): https://apps.microsoft.com/detail/9P6MPV8Q9ZP1
 - App Store (iPhone): https://apps.apple.com/fr/app/diapo-visionneuse-photos/id6826830204
 - Google Play (Android): https://play.google.com/store/apps/details?id=com.atriaeponym.diapo
