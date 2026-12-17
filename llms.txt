@@ -7,8 +7,8 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 ## Apps
 
 ### MyLilBudget (French: MonPtitBudget)
-- Pocket money and budget for teens, alone or with family. No ads, no account.
-- FR : Argent de poche et budget des ados, seul ou en famille. Sans pub, sans compte.
+- Pocket money and budget for teens, no card and no subscription: the teen joins the family with a QR code, no account.
+- FR : Argent de poche et budget des ados, sans carte ni abonnement : l'ado rejoint la famille par QR code, sans compte.
 - Google Play (Android): https://play.google.com/store/apps/details?id=com.atriaeponym.familypocket
 - App Store (iPhone): https://apps.apple.com/app/id6822458545
 - Microsoft Store (Windows): https://apps.microsoft.com/detail/9PMVV9S1H489
