@@ -150,6 +150,9 @@ h1{font-weight:800;font-size:clamp(34px,6vw,52px);line-height:1;margin:0 0 10px;
 .cloud{position:relative;height:220px;--k:.78}
 .cloud .tile{position:absolute;left:50%;top:50%;z-index:50;width:calc(var(--s) * var(--k, 1));height:calc(var(--s) * var(--k, 1));transform:translate(-50%,-50%);filter:drop-shadow(0 0 6px rgba(245,166,35,.45))}
 .cloud .tile canvas{display:block;width:100%;height:100%}.cloud .tile{pointer-events:none}.cloud a img{cursor:pointer;transition:box-shadow .2s}.cloud a:hover img,.cloud a:focus-visible img{box-shadow:0 12px 34px rgba(0,0,0,.55),0 0 0 2px var(--accent),0 0 34px rgba(245,166,35,.55)}html{scroll-behavior:smooth}.app:target{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent),0 0 40px rgba(245,166,35,.25)}
+.cloud .pop{position:absolute;z-index:300;transform:translate(calc(-50% + var(--dx,0px)),calc(-100% - 34px));display:flex;align-items:center;gap:9px;padding:7px 11px;border-radius:12px;background:rgba(17,24,35,.97);border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.6);color:var(--ink);font-size:13px;font-weight:650;line-height:1.2;white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .15s}
+.cloud a.open .pop{opacity:1;visibility:visible}
+.cloud .pop .lg{display:inline-flex;align-items:center;gap:6px}.cloud .pop .lg svg{width:16px;height:16px;stroke:none}.cloud .pop .lg .soon{opacity:.3;filter:grayscale(1)}
 .cloud img{position:absolute;width:calc(var(--s) * var(--k, 1));height:calc(var(--s) * var(--k, 1));border-radius:22%;box-shadow:0 12px 34px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08),0 0 30px rgba(245,166,35,.18);transform:translate(-50%,-50%) scale(var(--z,1)) rotate(var(--r));opacity:var(--o,1);will-change:left,top,transform}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 30px}
 .stat{background:var(--card);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:16px 18px;position:relative;overflow:hidden}
@@ -270,6 +273,33 @@ SCRIPT = """<script>
       setTimeout(gust, 3000 + Math.random() * 6000);
     })();
   }
+  // Pop-up on an app icon: its name and the systems it serves. Mouse hover or keyboard focus; on a touch screen the
+  // first tap opens it and a second tap follows the link. The ring stops while it is open.
+  (function () {
+    var cl = document.querySelector('.cloud'), open = null;
+    if (!cl) return;
+    function place(a) {
+      var im = a.querySelector('img'), p = a.querySelector('.pop'), r, dx = 0;
+      if (!im || !p) return;
+      p.style.left = im.style.left; p.style.top = im.style.top; p.style.setProperty('--dx', '0px');
+      r = p.getBoundingClientRect();
+      if (r.left < 8) dx = 8 - r.left; else if (r.right > innerWidth - 8) dx = innerWidth - 8 - r.right;
+      p.style.setProperty('--dx', dx + 'px');
+    }
+    function show(a) { if (open && open !== a) open.classList.remove('open'); open = a; a.classList.add('open'); cl.classList.add('popping'); place(a); }
+    function hide() { if (open) open.classList.remove('open'); open = null; cl.classList.remove('popping'); }
+    Array.prototype.forEach.call(cl.querySelectorAll('a'), function (a) {
+      a.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') show(a); });
+      a.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') hide(); });
+      a.addEventListener('focus', function () { show(a); });
+      a.addEventListener('blur', hide);
+      a.addEventListener('click', function (e) {
+        if (e.detail !== 0 && matchMedia('(hover:none)').matches && open !== a) { e.preventDefault(); show(a); }
+      });
+    });
+    document.addEventListener('pointerdown', function (e) { if (open && !open.contains(e.target)) hide(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
+  })();
   // Ring of app icons around the attractor: one slow turn every 150 s, icons in front larger and brighter.
   var ring = Array.prototype.slice.call(document.querySelectorAll('.cloud img'));
   if (ring.length && !still) {
@@ -278,7 +308,7 @@ SCRIPT = """<script>
     var rx = matchMedia('(max-width:860px)').matches ? .42 : .60, n = ring.length, tc = Math.cos(-.21), ts = Math.sin(-.21), ringOn = true;
     function turn(ms) {
       var dt = tp === null ? 0 : Math.min(.1, (ms - tp) / 1000); tp = ms;
-      if (!held) t0 += dt;
+      if (!held && !cl.classList.contains('popping')) t0 += dt;
       if (ringOn && !document.hidden) {
         var off = t0 * 2 * Math.PI / 150;
         ring.forEach(function(im, i){
@@ -451,15 +481,35 @@ def name(a: dict, lang: str) -> str:
 STORE_BADGE = {"appstore": "appstore.svg", "play": "play.png", "msstore": "msstore.svg"}
 
 
+def logo_names(p: dict) -> list:
+    """Brand marks of the systems a row serves."""
+    if p["platform"] == "android":
+        return ["android"]
+    if p["platform"] == "iphone":
+        return ["apple"]
+    # computer: what the channel really installs on, unless the row names its systems
+    return p.get("systems") or {"msstore": ["windows"], "appstore": ["apple"]}.get(p["channel"], ["apple", "windows"])
+
+
 def logos(p: dict) -> str:
     """Brand marks of the systems a row serves, so anyone recognises their device at a glance."""
-    if p["platform"] == "android":
-        names = ["android"]
-    elif p["platform"] == "iphone":
-        names = ["apple"]
-    else:   # computer: what the channel really installs on, unless the row names its systems
-        names = p.get("systems") or {"msstore": ["windows"], "appstore": ["apple"]}.get(p["channel"], ["apple", "windows"])
-    return "".join(ICON["logo_" + n] for n in names)
+    return "".join(ICON["logo_" + n] for n in logo_names(p))
+
+
+POP_BRAND = (("android", "Android"), ("apple", "Apple"), ("windows", "Windows"))
+
+
+def pop_up(a: dict, lang: str, T: dict) -> str:
+    """Pop-up of a ring icon (Romain, 17/12/2026): the app's name and the logos of the systems it serves,
+    those not published yet greyed out. Brand marks only, no drawing."""
+    live = {}
+    for p in a["platforms"]:
+        for n in logo_names(p):
+            live[n] = live.get(n, False) or p["status"] == "live"
+    marks = "".join(
+        f'<span class="{"" if live[n] else "soon"}" title="{label}{"" if live[n] else " · " + html.escape(T["soon"])}">{ICON["logo_" + n]}</span>'
+        for n, label in POP_BRAND if n in live)
+    return f'<span class="pop" aria-hidden="true"><b>{html.escape(name(a, lang))}</b><span class="lg">{marks}</span></span>'
 
 
 def row(p: dict, lang: str, T: dict, standalone: bool) -> str:
@@ -629,7 +679,7 @@ def page(apps: list, lang: str, texts: dict, standalone: bool) -> str:
                 f'--r:0deg;--z:{.55 + .55 * z:.2f};--o:{.5 + .5 * z:.2f};z-index:{int(10 + 80 * z)}" data-i="{i}"')
     # each icon opens its app's card further down (Romain, 03/12/2026)
     cloud = "".join(f'<a href="#{a["id"]}" aria-label="{html.escape(name(a, lang))}">'
-                    f'<img src="{html.escape(asset(a["icon"], standalone))}" alt="" {spot(i)}></a>' for i, a in enumerate(ring))
+                    f'<img src="{html.escape(asset(a["icon"], standalone))}" alt="" {spot(i)}>{pop_up(a, lang, T)}</a>' for i, a in enumerate(ring))
     cloud += '<div class="tile" style="--s:110px"><canvas class="aizawa"></canvas></div>'
     names = ", ".join(name(a, lang) for a in apps)
     title = f"Atria.Eponym – {T['title']}"
