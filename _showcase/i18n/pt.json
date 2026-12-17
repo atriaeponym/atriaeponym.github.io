@@ -98,7 +98,7 @@
         "AAC, MP3, FLAC, Apple Lossless",
         "Passagens suspeitas detetadas"
       ],
-      "tagline": "Gravador de áudio: grava o som de uma aplicação ou abre um ficheiro, corta o que não precisas e exporta um único ficheiro limpo. Sem anúncios, sem conta."
+      "tagline": "Gravador de áudio que deteta anúncios e interrupções e lhe propõe cortá-los. Som de uma app ou ficheiro, exportação limpa. Sem anúncios, sem conta."
     },
     "diapo": {
       "features": [
