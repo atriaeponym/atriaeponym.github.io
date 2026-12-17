@@ -225,6 +225,16 @@
         "Harga pasar setiap 15 menit"
       ],
       "tagline": "Nyalakan sekarang atau tunggu: jawaban sekilas, berdasarkan jam hemat Anda, warna hari ini, dan harga. Tanpa akun, tanpa iklan."
+    },
+    "feries-vacances": {
+      "tagline": "Akhir pekan panjang dengan hari libur terbanyak untuk cuti Anda, libur sekolah setiap zona keluarga, hari libur nasional, dan widget. Tanpa akun, tanpa iklan.",
+      "features": [
+        "Akhir pekan panjang paling banyak libur",
+        "Keluarga di beberapa zona",
+        "Zona A, B, C, Korsika, seberang laut",
+        "Hari libur, termasuk Alsace-Moselle",
+        "Widget dan pengingat"
+      ]
     }
   }
 }

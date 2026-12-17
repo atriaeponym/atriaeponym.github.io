@@ -225,6 +225,16 @@
         "Preço de mercado a cada 15 minutos"
       ],
       "tagline": "Ligue agora ou aguarde: uma resposta num relance, segundo as suas horas de vazio, a cor do dia e os preços. Sem conta, sem publicidade."
+    },
+    "feries-vacances": {
+      "tagline": "As pontes com mais dias de descanso para as suas férias, as férias de cada zona da família, os feriados e um widget. Sem conta nem publicidade.",
+      "features": [
+        "Pontes com o máximo descanso",
+        "A família em várias zonas",
+        "Zonas A, B, C, Córsega, ultramar",
+        "Feriados, também Alsácia-Mosela",
+        "Widget e lembretes"
+      ]
     }
   }
 }

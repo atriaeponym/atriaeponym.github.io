@@ -225,6 +225,16 @@
         "Markkinahinta vartin välein"
       ],
       "tagline": "Käynnistys nyt vai odotus? Vastaus yhdellä silmäyksellä edullisten tuntien, päivän värin ja hintojen mukaan. Ei tiliä, ei mainoksia."
+    },
+    "feries-vacances": {
+      "tagline": "Siltapäivät, joista lomillasi saa eniten vapaapäiviä, perheen jokaisen vyöhykkeen koululomat, pyhäpäivät ja widget. Ei tiliä, ei mainoksia.",
+      "features": [
+        "Siltapäivät, eniten lepoa",
+        "Perhe usealla vyöhykkeellä",
+        "Vyöhykkeet A, B, C, Korsika, merentakaiset",
+        "Pyhät, myös Alsace-Moselle",
+        "Widget ja muistutukset"
+      ]
     }
   }
 }

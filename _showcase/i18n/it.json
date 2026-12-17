@@ -225,6 +225,16 @@
         "Prezzo di mercato ogni 15 minuti"
       ],
       "tagline": "Avvii ora o attenda: una risposta a colpo d'occhio, secondo le Sue fasce fuori punta, il colore del giorno e i prezzi. Senza account, senza pubblicità."
+    },
+    "feries-vacances": {
+      "tagline": "I ponti con più giorni di riposo per le sue ferie, le vacanze di ogni zona della famiglia, i giorni festivi e un widget. Senza account né pubblicità.",
+      "features": [
+        "Ponti con il massimo riposo",
+        "La famiglia su più zone",
+        "Zone A, B, C, Corsica, oltremare",
+        "Festivi, anche Alsazia-Mosella",
+        "Widget e promemoria"
+      ]
     }
   }
 }

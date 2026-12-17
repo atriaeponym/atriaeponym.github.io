@@ -225,6 +225,16 @@
         "Marktpreis im Viertelstundentakt"
       ],
       "tagline": "Jetzt starten oder warten: eine Antwort auf einen Blick, nach Ihren Niedertarifzeiten, der Farbe des Tages und den Preisen. Ohne Konto, ohne Werbung."
+    },
+    "feries-vacances": {
+      "tagline": "Die Brückentage mit den meisten freien Tagen für Ihren Urlaub, die Schulferien jeder Zone der Familie, Feiertage und ein Widget. Ohne Konto, ohne Werbung.",
+      "features": [
+        "Brückentage mit maximaler Erholung",
+        "Die Familie über mehrere Zonen",
+        "Zonen A, B, C, Korsika, Übersee",
+        "Feiertage, auch Elsass-Mosel",
+        "Widget und Erinnerungen"
+      ]
     }
   }
 }

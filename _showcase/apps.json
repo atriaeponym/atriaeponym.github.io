@@ -1097,6 +1097,50 @@
         }
       ],
       "paid": true
+    },
+    {
+      "id": "feries-vacances",
+      "name": "Fériés & Vacances",
+      "icon": "icons/feries-vacances.png",
+      "tagline": {
+        "fr": "Les ponts qui donnent le plus de jours de repos pour vos congés, les vacances de chaque zone de la famille, les jours fériés, un widget. Sans compte ni publicité.",
+        "en": "The long weekends that give the most days off for your leave, school holidays for every zone in the family, bank holidays and a widget. No account, no ads."
+      },
+      "features": {
+        "fr": [
+          "Ponts au maximum de repos",
+          "La famille sur plusieurs zones",
+          "Zones A, B, C, Corse, outre-mer",
+          "Fériés, Alsace-Moselle comprise",
+          "Widget et rappels"
+        ],
+        "en": [
+          "Long weekends with the most rest",
+          "The family across several zones",
+          "Zones A, B, C, Corsica, overseas",
+          "Bank holidays, Alsace-Moselle too",
+          "Widget and reminders"
+        ]
+      },
+      "more_features": false,
+      "paid": true,
+      "platforms": [
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "soon"
+        },
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "soon"
+        }
+      ],
+      "privacy": [
+        {
+          "url": "feries-vacances/privacy/"
+        }
+      ]
     }
   ]
 }

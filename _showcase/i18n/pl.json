@@ -225,6 +225,16 @@
         "Cena rynkowa co 15 minut"
       ],
       "tagline": "Uruchomić teraz czy zaczekać? Odpowiedź na pierwszy rzut oka, według godzin pozaszczytowych, koloru dnia i cen. Bez konta, bez reklam."
+    },
+    "feries-vacances": {
+      "tagline": "Długie weekendy z największą liczbą dni wolnych przy Państwa urlopie, ferie każdej strefy w rodzinie, święta i widżet. Bez konta i bez reklam.",
+      "features": [
+        "Długie weekendy z największym odpoczynkiem",
+        "Rodzina w kilku strefach",
+        "Strefy A, B, C, Korsyka, terytoria zamorskie",
+        "Święta, także Alzacja-Mozela",
+        "Widżet i przypomnienia"
+      ]
     }
   }
 }

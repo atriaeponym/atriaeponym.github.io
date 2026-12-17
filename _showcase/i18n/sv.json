@@ -225,6 +225,16 @@
         "Marknadspris per kvart"
       ],
       "tagline": "Starta nu eller vänta: ett svar med en blick, utifrån dina lågpristimmar, dagens färg och priserna. Inget konto, ingen reklam."
+    },
+    "feries-vacances": {
+      "tagline": "Klämdagarna som ger flest lediga dagar för din ledighet, skollov för varje zon i familjen, helgdagar och en widget. Inget konto, ingen reklam.",
+      "features": [
+        "Klämdagar med mest vila",
+        "Familjen i flera zoner",
+        "Zon A, B, C, Korsika, utomeuropeiska",
+        "Helgdagar, även Alsace-Moselle",
+        "Widget och påminnelser"
+      ]
     }
   }
 }

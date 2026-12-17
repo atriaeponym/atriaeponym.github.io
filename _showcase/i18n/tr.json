@@ -225,6 +225,16 @@
         "15 dakikada bir piyasa fiyatı"
       ],
       "tagline": "Şimdi çalıştırın ya da bekleyin: indirimli saatlerinize, günün rengine ve fiyatlara göre tek bakışta bir yanıt. Hesap yok, reklam yok."
+    },
+    "feries-vacances": {
+      "tagline": "İzniniz için en çok dinlenme günü veren köprüler, ailedeki her bölgenin okul tatilleri, resmi tatiller ve bir widget. Hesap yok, reklam yok.",
+      "features": [
+        "En çok dinlenme veren köprüler",
+        "Birden fazla bölgede aile",
+        "A, B, C bölgeleri, Korsika, denizaşırı",
+        "Resmi tatiller, Alsace-Moselle dahil",
+        "Widget ve hatırlatıcılar"
+      ]
     }
   }
 }

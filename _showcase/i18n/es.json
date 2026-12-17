@@ -225,6 +225,16 @@
         "Precio del mercado cada 15 minutos"
       ],
       "tagline": "Póngalo ya o espere: una respuesta de un vistazo, según sus horas valle, el color del día y los precios. Sin cuenta y sin publicidad."
+    },
+    "feries-vacances": {
+      "tagline": "Los puentes con más días de descanso para sus días libres, las vacaciones de cada zona de la familia, los festivos y un widget. Sin cuenta ni publicidad.",
+      "features": [
+        "Puentes con el máximo descanso",
+        "La familia en varias zonas",
+        "Zonas A, B, C, Córcega, ultramar",
+        "Festivos, también Alsacia-Mosela",
+        "Widget y recordatorios"
+      ]
     }
   }
 }
