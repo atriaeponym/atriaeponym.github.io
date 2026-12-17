@@ -621,8 +621,8 @@
       "name": "Assistant Retraite",
       "icon": "icons/assistantretraite.png",
       "tagline": {
-        "fr": "Salariés du privé : vos relevés retraite vérifiés année par année sur les barèmes officiels, trimestres et points recalculés, anomalies repérées en quelques secondes. Rien ne quitte votre appareil.",
-        "en": "For employees of the French private sector: your pension statements checked year by year against the official scales, quarters and points recalculated, anomalies spotted in seconds. Nothing leaves your device."
+        "fr": "Salariés du privé : vos relevés retraite recalculés à partir de vos propres salaires et comparés entre eux, trimestres et points manquants repérés en quelques secondes. Rien ne quitte votre appareil.",
+        "en": "For employees of the French private sector: your pension statements recalculated from your own declared salaries and cross-checked against each other, missing quarters and points spotted in seconds. Nothing leaves your device."
       },
       "features": {
         "fr": [
