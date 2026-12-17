@@ -247,6 +247,16 @@
         "I suoi negozi"
       ],
       "tagline": "Prezzo totale con spedizione, nuovo o ricondizionato. Classifica non in vendita."
+    },
+    "pharmaciemaison": {
+      "tagline": "Medicinali di casa: lotto di ogni confezione confrontato con i ritiri dell'ANSM, avviso prima della scadenza. Senza account né pubblicità.",
+      "features": [
+        "Scansione delle confezioni",
+        "Promemoria di scadenza",
+        "Avvisi di ritiro dei lotti ANSM",
+        "Backup cifrato",
+        "Nessun account"
+      ]
     }
   }
 }

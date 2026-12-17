@@ -247,6 +247,16 @@
         "Mağazalarınız"
       ],
       "tagline": "Kargo dahil toplam fiyat, sıfır veya yenilenmiş: hiçbir mağaza sıra için ödemez."
+    },
+    "pharmaciemaison": {
+      "tagline": "Her kutunun partisini ANSM geri çağırmalarıyla karşılaştıran, son kullanma tarihinden önce hatırlatan ilaç dolabı. Hesap yok, reklam yok.",
+      "features": [
+        "Kutu tarama",
+        "Son kullanma hatırlatıcıları",
+        "ANSM parti geri çağırma uyarıları",
+        "Şifreli yedek",
+        "Hesap yok"
+      ]
     }
   }
 }

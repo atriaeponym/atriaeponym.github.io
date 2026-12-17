@@ -247,6 +247,16 @@
         "Suas lojas"
       ],
       "tagline": "Preço total com frete, novo ou recondicionado: nenhuma loja paga pela posição."
+    },
+    "pharmaciemaison": {
+      "tagline": "Farmacinha que compara o lote de cada caixa aos recolhimentos da ANSM francesa e avisa antes do vencimento. Sem conta, sem anúncios.",
+      "features": [
+        "Escaneamento de caixas",
+        "Lembretes de vencimento",
+        "Alertas de recolhimento de lotes da ANSM",
+        "Backup criptografado",
+        "Sem conta"
+      ]
     }
   }
 }

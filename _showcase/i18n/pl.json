@@ -247,6 +247,16 @@
         "Wybrane sklepy"
       ],
       "tagline": "Cena całkowita z dostawą, nowy lub odnowiony: żaden sklep nie płaci za pozycję."
+    },
+    "pharmaciemaison": {
+      "tagline": "Domowa apteczka, która porównuje serię każdego opakowania z wycofaniami ANSM i przypomina o terminie ważności. Bez konta, bez reklam.",
+      "features": [
+        "Skanowanie opakowań",
+        "Przypomnienia o terminie ważności",
+        "Alerty ANSM o wycofaniu serii",
+        "Zaszyfrowana kopia zapasowa",
+        "Bez konta"
+      ]
     }
   }
 }

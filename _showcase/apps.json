@@ -1198,6 +1198,51 @@
         }
       ],
       "paid": true
+    },
+    {
+      "id": "pharmaciemaison",
+      "name": "PharmacieMaison",
+      "icon": "icons/pharmaciemaison.png",
+      "tagline": {
+        "fr": "Armoire à pharmacie qui compare le lot de chaque boîte aux rappels de l'ANSM et prévient avant la péremption. Sans compte, sans pub.",
+        "en": "Medicine cabinet that checks each box's lot against French ANSM recalls and reminds you before expiry. No account, no ads."
+      },
+      "features": {
+        "fr": [
+          "Scan des boîtes",
+          "Rappels de péremption",
+          "Alertes de rappel de lots ANSM",
+          "Sauvegarde chiffrée",
+          "Aucun compte"
+        ],
+        "en": [
+          "Box scanning",
+          "Expiry reminders",
+          "ANSM lot recall alerts",
+          "Encrypted backup",
+          "No account"
+        ]
+      },
+      "more_features": true,
+      "paid": true,
+      "platforms": [
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "soon"
+        },
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "soon"
+        }
+      ],
+      "more": "pharmaciemaison/",
+      "privacy": [
+        {
+          "url": "pharmaciemaison/confidentialite/"
+        }
+      ]
     }
   ]
 }

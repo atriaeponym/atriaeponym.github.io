@@ -247,6 +247,16 @@
         "As suas lojas"
       ],
       "tagline": "Preço total com portes, novo ou recondicionado: nenhuma loja paga pela posição."
+    },
+    "pharmaciemaison": {
+      "tagline": "Armário de medicamentos que compara o lote de cada caixa com as recolhas da ANSM e avisa antes do fim da validade. Sem conta nem publicidade.",
+      "features": [
+        "Digitalização de caixas",
+        "Lembretes de validade",
+        "Alertas de recolha de lotes da ANSM",
+        "Cópia de segurança encriptada",
+        "Sem conta"
+      ]
     }
   }
 }
