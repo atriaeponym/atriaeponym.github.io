@@ -778,6 +778,7 @@
       "features": {
         "fr": [
           "Score en direct",
+          "Vous et l'arbitre",
           "Tableaux et résultats",
           "Joueurs favoris",
           "Pronostics",
@@ -785,6 +786,7 @@
         ],
         "en": [
           "Live score",
+          "You and the referee",
           "Draws and results",
           "Favourite players",
           "Predictions",
