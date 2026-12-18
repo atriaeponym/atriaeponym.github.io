@@ -144,6 +144,8 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 ### Fériés & Vacances
 - The long weekends that give the most days off for your leave, school holidays for every zone in the family, bank holidays and a widget. No account, no ads.
 - FR : Les ponts qui donnent le plus de jours de repos pour vos congés, les vacances de chaque zone de la famille, les jours fériés, un widget. Sans compte ni publicité.
+- App Store (iPhone): https://apps.apple.com/fr/app/feries-vacances-france/id6844886905
+- Page: https://atriaeponym.com/feries-vacances/
 
 ### Mes Papiers
 - The whole family's papers, with French validity rules built in (extended ID cards, children's passports, pink licences) and reminders timed to real town-hall appointment delays. No account.
