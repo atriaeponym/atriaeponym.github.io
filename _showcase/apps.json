@@ -1088,14 +1088,17 @@
         {
           "platform": "iphone",
           "channel": "appstore",
-          "status": "soon"
+          "status": "live",
+          "url": "https://apps.apple.com/fr/app/feries-vacances-france/id6844886905",
+          "name": "Fériés & Vacances – France"
         }
       ],
       "privacy": [
         {
           "url": "feries-vacances/privacy/"
         }
-      ]
+      ],
+      "more": "feries-vacances/"
     },
     {
       "id": "papiers",
