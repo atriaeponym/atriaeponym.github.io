@@ -148,12 +148,6 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - App Store (iPhone): https://apps.apple.com/fr/app/feries-vacances-france/id6844886905
 - Page: https://atriaeponym.com/feries-vacances/
 
-### Mes Papiers
-- The whole family's papers, with French validity rules built in (extended ID cards, children's passports, pink licences) and reminders timed to real town-hall appointment delays. No account.
-- FR : Les papiers de toute la famille, avec les règles françaises de validité intégrées (carte d'identité prolongée, passeport d'enfant, permis rose) et un rappel calé sur les vrais délais de rendez-vous en mairie. Sans compte.
-- App Store (iPhone): https://apps.apple.com/fr/app/mes-papiers-famille/id6844886656
-- Page: https://atriaeponym.com/papiers/
-
 ### Mon prochain tél
 - A neutral ranking: no retailer pays to be placed higher and no link is an affiliate link. Smartphone offers are ranked only by total price, delivery included, new and refurbished side by side. No account.
 - FR : Un classement neutre : aucune enseigne ne paie pour être mieux placée et aucun lien n'est affilié. Les offres de smartphones sont classées au seul prix total, livraison comprise, neuf et reconditionné côte à côte. Sans compte.
@@ -166,3 +160,10 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - FR : Armoire à pharmacie qui compare le lot de chaque boîte aux rappels de l'ANSM et prévient avant la péremption. Sans compte, sans pub.
 - Google Play (Android): https://play.google.com/store/apps/details?id=com.atriaeponym.armoire
 - Page: https://atriaeponym.com/pharmaciemaison/
+
+### Mes Papiers
+- The whole family's papers, with French validity rules built in (extended ID cards, children's passports, pink licences) and reminders timed to real town-hall appointment delays. No account.
+- FR : Les papiers de toute la famille, avec les règles françaises de validité intégrées (carte d'identité prolongée, passeport d'enfant, permis rose) et un rappel calé sur les vrais délais de rendez-vous en mairie. Sans compte.
+- Google Play (Android): https://play.google.com/store/apps/details?id=com.atriaeponym.papiers
+- App Store (iPhone): https://apps.apple.com/fr/app/mes-papiers-famille/id6844886656
+- Page: https://atriaeponym.com/papiers/

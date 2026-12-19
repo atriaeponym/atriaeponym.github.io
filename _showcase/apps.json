@@ -1102,53 +1102,6 @@
       "more": "feries-vacances/"
     },
     {
-      "id": "papiers",
-      "name": "Mes Papiers",
-      "icon": "icons/papiers.png",
-      "tagline": {
-        "fr": "Les papiers de toute la famille, avec les règles françaises de validité intégrées (carte d'identité prolongée, passeport d'enfant, permis rose) et un rappel calé sur les vrais délais de rendez-vous en mairie. Sans compte.",
-        "en": "The whole family's papers, with French validity rules built in (extended ID cards, children's passports, pink licences) and reminders timed to real town-hall appointment delays. No account."
-      },
-      "features": {
-        "fr": [
-          "Papiers de toute la famille",
-          "Rappel assez tôt pour la mairie",
-          "Vérification avant un voyage",
-          "Chiffré sur le téléphone",
-          "Règles françaises intégrées"
-        ],
-        "en": [
-          "Papers of the whole family",
-          "Early town-hall reminder",
-          "Check before a trip",
-          "Encrypted on the phone",
-          "French rules built in"
-        ]
-      },
-      "more_features": false,
-      "platforms": [
-        {
-          "platform": "android",
-          "channel": "play",
-          "status": "soon"
-        },
-        {
-          "platform": "iphone",
-          "channel": "appstore",
-          "status": "live",
-          "url": "https://apps.apple.com/fr/app/mes-papiers-famille/id6844886656",
-          "name": "Mes Papiers – Famille"
-        }
-      ],
-      "more": "papiers/",
-      "privacy": [
-        {
-          "url": "papiers/privacy/"
-        }
-      ],
-      "paid": true
-    },
-    {
       "id": "monprochaintel",
       "name": "Mon prochain tél",
       "icon": "icons/monprochaintel.png",
@@ -1250,6 +1203,54 @@
           "url": "pharmaciemaison/confidentialite/"
         }
       ]
+    },
+    {
+      "id": "papiers",
+      "name": "Mes Papiers",
+      "icon": "icons/papiers.png",
+      "tagline": {
+        "fr": "Les papiers de toute la famille, avec les règles françaises de validité intégrées (carte d'identité prolongée, passeport d'enfant, permis rose) et un rappel calé sur les vrais délais de rendez-vous en mairie. Sans compte.",
+        "en": "The whole family's papers, with French validity rules built in (extended ID cards, children's passports, pink licences) and reminders timed to real town-hall appointment delays. No account."
+      },
+      "features": {
+        "fr": [
+          "Papiers de toute la famille",
+          "Rappel assez tôt pour la mairie",
+          "Vérification avant un voyage",
+          "Chiffré sur le téléphone",
+          "Règles françaises intégrées"
+        ],
+        "en": [
+          "Papers of the whole family",
+          "Early town-hall reminder",
+          "Check before a trip",
+          "Encrypted on the phone",
+          "French rules built in"
+        ]
+      },
+      "more_features": false,
+      "platforms": [
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "live",
+          "url": "https://play.google.com/store/apps/details?id=com.atriaeponym.papiers"
+        },
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "live",
+          "url": "https://apps.apple.com/fr/app/mes-papiers-famille/id6844886656",
+          "name": "Mes Papiers – Famille"
+        }
+      ],
+      "more": "papiers/",
+      "privacy": [
+        {
+          "url": "papiers/privacy/"
+        }
+      ],
+      "paid": true
     }
   ]
 }
