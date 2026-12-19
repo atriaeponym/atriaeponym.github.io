@@ -257,6 +257,16 @@
         "Backup criptografado",
         "Sem conta"
       ]
+    },
+    "mesabonnements": {
+      "features": [
+        "Fim do teste grátis",
+        "Sem conta nem vínculo bancário",
+        "Total por mês e por ano",
+        "Lembrete antes de cada cobrança",
+        "Seus direitos para cancelar"
+      ],
+      "tagline": "Um lembrete antes do fim de cada teste grátis, com o último dia para cancelar sem pagar, e antes de cada cobrança: sem conectar seu banco nem criar conta."
     }
   }
 }

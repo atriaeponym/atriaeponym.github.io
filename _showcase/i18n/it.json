@@ -257,6 +257,16 @@
         "Backup cifrato",
         "Nessun account"
       ]
+    },
+    "mesabonnements": {
+      "features": [
+        "Fine della prova gratuita",
+        "Senza account né banca",
+        "Totale al mese e all'anno",
+        "Promemoria prima di ogni addebito",
+        "I Suoi diritti per disdire"
+      ],
+      "tagline": "Un promemoria prima della fine di ogni prova gratuita, con l'ultimo giorno per disdire senza pagare, e prima di ogni addebito: niente banca collegata, niente account."
     }
   }
 }

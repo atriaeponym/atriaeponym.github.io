@@ -257,6 +257,16 @@
         "Verschlüsselte Sicherung",
         "Kein Konto"
       ]
+    },
+    "mesabonnements": {
+      "features": [
+        "Ende des Gratis-Tests",
+        "Ohne Konto, ohne Bankzugriff",
+        "Summe pro Monat und Jahr",
+        "Erinnerung vor jeder Abbuchung",
+        "Ihre Rechte beim Kündigen"
+      ],
+      "tagline": "Eine Erinnerung vor dem Ende jedes Gratis-Tests, mit dem letzten Tag zum kostenlosen Kündigen, und vor jeder Abbuchung: ohne Bankverbindung, ohne Konto."
     }
   }
 }

@@ -257,6 +257,16 @@
         "Sao lưu mã hóa",
         "Không tài khoản"
       ]
+    },
+    "mesabonnements": {
+      "features": [
+        "Hết hạn dùng thử miễn phí",
+        "Không tài khoản, không ngân hàng",
+        "Tổng theo tháng và năm",
+        "Nhắc trước mỗi lần trừ tiền",
+        "Quyền hủy của Quý vị"
+      ],
+      "tagline": "Nhắc trước khi mỗi đợt dùng thử miễn phí kết thúc, kèm ngày cuối để hủy mà không mất tiền, và trước mỗi lần trừ tiền: không cần liên kết ngân hàng, không cần tài khoản."
     }
   }
 }

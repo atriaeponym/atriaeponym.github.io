@@ -257,6 +257,16 @@
         "Cadangan terenkripsi",
         "Tanpa akun"
       ]
+    },
+    "mesabonnements": {
+      "features": [
+        "Akhir uji coba gratis",
+        "Tanpa akun, tanpa tautan bank",
+        "Total per bulan dan per tahun",
+        "Pengingat sebelum setiap tagihan",
+        "Hak Anda untuk membatalkan"
+      ],
+      "tagline": "Pengingat sebelum setiap uji coba gratis berakhir, lengkap dengan hari terakhir untuk membatalkan tanpa membayar, dan sebelum setiap penagihan: tanpa menautkan bank dan tanpa akun."
     }
   }
 }

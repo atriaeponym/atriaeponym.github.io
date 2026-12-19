@@ -257,6 +257,16 @@
         "Zaszyfrowana kopia zapasowa",
         "Bez konta"
       ]
+    },
+    "mesabonnements": {
+      "features": [
+        "Koniec okresu próbnego",
+        "Bez konta i bez banku",
+        "Suma na miesiąc i na rok",
+        "Przypomnienie przed każdą płatnością",
+        "Państwa prawa przy rezygnacji"
+      ],
+      "tagline": "Przypomnienie przed końcem każdego bezpłatnego okresu próbnego, z ostatnim dniem na bezpłatną rezygnację, oraz przed każdym obciążeniem: bez łączenia z bankiem i bez konta."
     }
   }
 }

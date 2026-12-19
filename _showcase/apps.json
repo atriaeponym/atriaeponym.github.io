@@ -1251,6 +1251,52 @@
         }
       ],
       "paid": true
+    },
+    {
+      "id": "mesabonnements",
+      "name": "Mes Abonnements",
+      "icon": "icons/mes-abonnements.png",
+      "tagline": {
+        "fr": "Un rappel avant la fin de chaque essai gratuit, avec la date limite pour résilier sans payer, et avant chaque prélèvement : sans relier votre banque ni créer de compte.",
+        "en": "A reminder before each free trial ends, with the last day to cancel without paying, and before each renewal: no bank connection, no account."
+      },
+      "features": {
+        "fr": [
+          "Fin d'essai gratuit",
+          "Sans compte ni lien bancaire",
+          "Total par mois et par an",
+          "Rappel avant chaque prélèvement",
+          "Vos droits pour résilier"
+        ],
+        "en": [
+          "Free trial end",
+          "No account, no bank link",
+          "Monthly and yearly total",
+          "Reminder before each payment",
+          "Your rights to cancel"
+        ]
+      },
+      "more_features": false,
+      "platforms": [
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "live",
+          "url": "https://play.google.com/store/apps/details?id=com.atriaeponym.abonnements"
+        },
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "soon"
+        }
+      ],
+      "more": "mes-abonnements/",
+      "privacy": [
+        {
+          "url": "mes-abonnements/privacy/"
+        }
+      ],
+      "paid": true
     }
   ]
 }

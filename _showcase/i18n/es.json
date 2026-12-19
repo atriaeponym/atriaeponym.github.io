@@ -257,6 +257,16 @@
         "Copia de seguridad cifrada",
         "Sin cuenta"
       ]
+    },
+    "mesabonnements": {
+      "features": [
+        "Fin de la prueba gratuita",
+        "Sin cuenta ni vínculo bancario",
+        "Total al mes y al año",
+        "Aviso antes de cada cobro",
+        "Sus derechos para cancelar"
+      ],
+      "tagline": "Un aviso antes de que termine cada prueba gratuita, con el último día para cancelar sin pagar, y antes de cada cobro: sin conectar su banco ni crear una cuenta."
     }
   }
 }

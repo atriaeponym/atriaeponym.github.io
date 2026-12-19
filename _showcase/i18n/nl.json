@@ -257,6 +257,16 @@
         "Versleutelde back-up",
         "Geen account"
       ]
+    },
+    "mesabonnements": {
+      "features": [
+        "Einde van de gratis proef",
+        "Geen account, geen bankkoppeling",
+        "Totaal per maand en per jaar",
+        "Herinnering vóór elke afschrijving",
+        "Uw rechten bij opzeggen"
+      ],
+      "tagline": "Een herinnering vóór het einde van elke gratis proefperiode, met de laatste dag om kosteloos op te zeggen, en vóór elke afschrijving: zonder bankkoppeling of account."
     }
   }
 }

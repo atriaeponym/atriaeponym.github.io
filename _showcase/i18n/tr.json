@@ -257,6 +257,16 @@
         "Şifreli yedek",
         "Hesap yok"
       ]
+    },
+    "mesabonnements": {
+      "features": [
+        "Ücretsiz deneme bitişi",
+        "Hesap ve banka bağlantısı yok",
+        "Aylık ve yıllık toplam",
+        "Her ödemeden önce hatırlatma",
+        "İptal haklarınız"
+      ],
+      "tagline": "Her ücretsiz deneme bitmeden önce, ödeme yapmadan iptal için son günle birlikte, ve her ödemeden önce bir hatırlatma: banka bağlantısı yok, hesap yok."
     }
   }
 }
