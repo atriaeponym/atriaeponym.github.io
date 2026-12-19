@@ -257,6 +257,16 @@
         "Salattu varmuuskopio",
         "Ei tiliä"
       ]
+    },
+    "mesabonnements": {
+      "features": [
+        "Ilmaisen kokeilun loppu",
+        "Ei tiliä, ei pankkiyhteyttä",
+        "Summa kuukaudessa ja vuodessa",
+        "Muistutus ennen jokaista veloitusta",
+        "Oikeutenne irtisanoessa"
+      ],
+      "tagline": "Muistutus ennen jokaisen ilmaisen kokeilun päättymistä, mukana viimeinen päivä irtisanoa maksutta, sekä ennen jokaista veloitusta: ilman pankkiyhteyttä ja ilman tiliä."
     }
   }
 }

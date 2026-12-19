@@ -257,6 +257,16 @@
         "Kryptert sikkerhetskopi",
         "Ingen konto"
       ]
+    },
+    "mesabonnements": {
+      "features": [
+        "Slutt på gratis prøveperiode",
+        "Ingen konto, ingen bankkobling",
+        "Totalt per måned og år",
+        "Påminnelse før hvert trekk",
+        "Dine rettigheter ved oppsigelse"
+      ],
+      "tagline": "En påminnelse før hver gratis prøveperiode slutter, med siste dag for å si opp uten å betale, og før hvert trekk: uten bankkobling og uten konto."
     }
   }
 }
