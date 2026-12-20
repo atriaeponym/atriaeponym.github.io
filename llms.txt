@@ -128,6 +128,7 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 ### QRcode check
 - The QR scanner that explains why a link looks suspicious: each sign in one plain sentence, checked on your phone, never an “all clear”. No ads, no account.
 - FR : Le lecteur de QR code qui explique pourquoi un lien paraît suspect : chaque signe en une phrase claire, analysé sur votre téléphone, sans jamais dire « sans risque ». Sans publicité, sans compte.
+- Google Play (Android): https://play.google.com/store/apps/details?id=com.atriaeponym.qrcheck
 - Page: https://atriaeponym.com/qrcheck/
 
 ### Remboursements Mutuelle
