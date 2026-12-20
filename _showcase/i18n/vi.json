@@ -276,6 +276,16 @@
         "Trạm gần đây, tính ngay trên điện thoại",
         "Không tài khoản, không quảng cáo"
       ]
+    },
+    "garde-alternee": {
+      "features": [
+        "Tối nay ở nhà ai",
+        "Tuần A / tuần B",
+        "Chia kỳ nghỉ học",
+        "Đổi đêm",
+        "Không tài khoản, mã hóa"
+      ],
+      "tagline": "Tối nay ở nhà ai? Lịch nuôi con chung của bố mẹ, không cần tài khoản, mã hóa."
     }
   }
 }

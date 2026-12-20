@@ -276,6 +276,16 @@
         "Haltestellen in der Nähe, auf dem Telefon berechnet",
         "Kein Konto, keine Werbung"
       ]
+    },
+    "garde-alternee": {
+      "features": [
+        "Bei wem heute Abend",
+        "Wochenweise im Wechsel",
+        "Geteilte Schulferien",
+        "Tausch von Nächten",
+        "Ohne Konto, verschlüsselt"
+      ],
+      "tagline": "Bei wem heute Abend? Gemeinsamer Betreuungskalender, ohne Konto, verschlüsselt."
     }
   }
 }

@@ -276,6 +276,16 @@
         "Yakındaki duraklar, telefonda hesaplanır",
         "Hesap yok, reklam yok"
       ]
+    },
+    "garde-alternee": {
+      "features": [
+        "Bu gece kimde",
+        "A haftası / B haftası",
+        "Paylaşılan okul tatilleri",
+        "Gece değişimleri",
+        "Hesap yok, şifreli"
+      ],
+      "tagline": "Bu gece kimde? İki ebeveynin ortak velayet takvimi. Hesap yok, şifreli."
     }
   }
 }

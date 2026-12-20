@@ -276,6 +276,16 @@
         "Halte terdekat, dihitung di ponsel",
         "Tanpa akun, tanpa iklan"
       ]
+    },
+    "garde-alternee": {
+      "features": [
+        "Malam ini di rumah siapa",
+        "Minggu A / minggu B",
+        "Libur sekolah dibagi",
+        "Tukar malam",
+        "Tanpa akun, terenkripsi"
+      ],
+      "tagline": "Malam ini di rumah siapa? Kalender hak asuh bersama, tanpa akun, terenkripsi."
     }
   }
 }

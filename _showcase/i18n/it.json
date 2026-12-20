@@ -276,6 +276,16 @@
         "Fermate vicine, calcolate sul telefono",
         "Nessun account, nessuna pubblicità"
       ]
+    },
+    "garde-alternee": {
+      "features": [
+        "Da chi stasera",
+        "Settimane alterne",
+        "Vacanze scolastiche divise",
+        "Scambi di notti",
+        "Senza account, cifrato"
+      ],
+      "tagline": "Da chi stasera? Il calendario dell'affido dei genitori. Senza account, cifrato."
     }
   }
 }

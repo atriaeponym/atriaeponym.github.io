@@ -276,6 +276,16 @@
         "Przystanki w pobliżu, wyliczane w telefonie",
         "Bez konta, bez reklam"
       ]
+    },
+    "garde-alternee": {
+      "features": [
+        "U kogo dziś w nocy",
+        "Tydzień A / tydzień B",
+        "Wspólne ferie szkolne",
+        "Wymiany nocy",
+        "Bez konta, szyfrowane"
+      ],
+      "tagline": "U kogo dziś wieczorem? Kalendarz opieki obojga rodziców, bez konta, szyfrowany."
     }
   }
 }

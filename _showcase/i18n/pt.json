@@ -276,6 +276,16 @@
         "Paragens por perto, calculadas no telemóvel",
         "Sem conta, sem publicidade"
       ]
+    },
+    "garde-alternee": {
+      "features": [
+        "Em casa de quem esta noite",
+        "Semanas alternadas",
+        "Férias escolares partilhadas",
+        "Trocas de noites",
+        "Sem conta, cifrado"
+      ],
+      "tagline": "Em casa de quem hoje? O calendário da guarda dos dois pais. Sem conta, cifrado."
     }
   }
 }

@@ -276,6 +276,16 @@
         "Holdeplasser i nærheten, beregnet på telefonen",
         "Ingen konto, ingen reklame"
       ]
+    },
+    "garde-alternee": {
+      "features": [
+        "Hos hvem i kveld",
+        "Annenhver uke",
+        "Delte skoleferier",
+        "Bytte av netter",
+        "Uten konto, kryptert"
+      ],
+      "tagline": "Hos hvem i kveld? Kalender for delt bosted, uten konto og kryptert."
     }
   }
 }
