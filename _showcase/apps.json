@@ -1349,6 +1349,52 @@
           "url": "mes-bus/privacy/"
         }
       ]
+    },
+    {
+      "id": "garde-alternee",
+      "name": "Garde Alternée",
+      "icon": "icons/garde-alternee.png",
+      "tagline": {
+        "fr": "Chez qui ce soir ? Calendrier de garde des deux parents. Sans compte, chiffré.",
+        "en": "Whose home tonight? A shared custody calendar. No account, encrypted."
+      },
+      "features": {
+        "fr": [
+          "Chez qui ce soir",
+          "Semaine A / semaine B",
+          "Vacances scolaires partagées",
+          "Échanges de nuits",
+          "Sans compte, chiffré"
+        ],
+        "en": [
+          "Whose home tonight",
+          "Week on, week off",
+          "Shared school holidays",
+          "Night swaps",
+          "No account, encrypted"
+        ]
+      },
+      "more_features": false,
+      "platforms": [
+        {
+          "platform": "android",
+          "channel": "play",
+          "status": "live",
+          "url": "https://play.google.com/store/apps/details?id=com.atriaeponym.gardealternee"
+        },
+        {
+          "platform": "iphone",
+          "channel": "appstore",
+          "status": "soon"
+        }
+      ],
+      "more": "garde-alternee/",
+      "privacy": [
+        {
+          "url": "garde-alternee/confidentialite/"
+        }
+      ],
+      "paid": true
     }
   ]
 }

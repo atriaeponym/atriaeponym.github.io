@@ -276,6 +276,16 @@
         "Haltes in de buurt, berekend op de telefoon",
         "Geen account, geen reclame"
       ]
+    },
+    "garde-alternee": {
+      "features": [
+        "Bij wie vanavond",
+        "Week om week",
+        "Gedeelde schoolvakanties",
+        "Nachten ruilen",
+        "Zonder account, versleuteld"
+      ],
+      "tagline": "Bij wie vanavond? De kalender voor co-ouders. Geen account, versleuteld."
     }
   }
 }

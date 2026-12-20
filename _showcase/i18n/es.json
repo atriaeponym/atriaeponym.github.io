@@ -276,6 +276,16 @@
         "Paradas cercanas, calculadas en el teléfono",
         "Sin cuenta, sin publicidad"
       ]
+    },
+    "garde-alternee": {
+      "features": [
+        "¿En qué casa esta noche?",
+        "Semanas alternas",
+        "Vacaciones escolares repartidas",
+        "Cambios de noches",
+        "Sin cuenta, cifrado"
+      ],
+      "tagline": "¿En qué casa hoy? Calendario de custodia de ambos padres, sin cuenta, cifrado."
     }
   }
 }

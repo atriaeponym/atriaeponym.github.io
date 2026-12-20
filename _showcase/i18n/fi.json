@@ -276,6 +276,16 @@
         "Lähellä olevat pysäkit, laskettu puhelimessa",
         "Ei tiliä, ei mainoksia"
       ]
+    },
+    "garde-alternee": {
+      "features": [
+        "Kenen luona tänä yönä",
+        "Viikko A / viikko B",
+        "Jaetut koululomat",
+        "Öiden vaihdot",
+        "Ilman tiliä, salattu"
+      ],
+      "tagline": "Kenen luona tänä iltana? Vuoroasumisen kalenteri ilman tiliä, salattu."
     }
   }
 }

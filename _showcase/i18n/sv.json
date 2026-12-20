@@ -276,6 +276,16 @@
         "Hållplatser i närheten, beräknade på telefonen",
         "Inget konto, ingen reklam"
       ]
+    },
+    "garde-alternee": {
+      "features": [
+        "Hos vem i kväll",
+        "Varannan vecka",
+        "Delade skollov",
+        "Byten av nätter",
+        "Utan konto, krypterat"
+      ],
+      "tagline": "Hos vem i kväll? Kalender för växelvis boende, utan konto och krypterad."
     }
   }
 }

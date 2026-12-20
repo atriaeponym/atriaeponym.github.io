@@ -276,6 +276,16 @@
         "Paradas por perto, calculadas no celular",
         "Sem conta, sem anúncios"
       ]
+    },
+    "garde-alternee": {
+      "features": [
+        "Na casa de quem hoje à noite",
+        "Semanas alternadas",
+        "Férias escolares divididas",
+        "Trocas de noites",
+        "Sem conta, criptografado"
+      ],
+      "tagline": "Na casa de quem hoje? Calendário de guarda dos pais, sem conta, criptografado."
     }
   }
 }
