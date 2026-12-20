@@ -267,6 +267,15 @@
         "Quyền hủy của Quý vị"
       ],
       "tagline": "Nhắc trước khi mỗi đợt dùng thử miễn phí kết thúc, kèm ngày cuối để hủy mà không mất tiền, và trước mỗi lần trừ tiền: không cần liên kết ngân hàng, không cần tài khoản."
+    },
+    "mesbus": {
+      "features": [
+        "Đánh dấu thời gian thực, giờ theo lịch ghi rõ",
+        "Cảnh báo “Đến giờ đi” và widget",
+        "Sơ đồ tuyến và vị trí ước tính của xe buýt",
+        "Trạm gần đây, tính ngay trên điện thoại",
+        "Không tài khoản, không quảng cáo"
+      ]
     }
   }
 }

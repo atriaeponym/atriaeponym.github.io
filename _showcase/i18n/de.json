@@ -267,6 +267,15 @@
         "Ihre Rechte beim Kündigen"
       ],
       "tagline": "Eine Erinnerung vor dem Ende jedes Gratis-Tests, mit dem letzten Tag zum kostenlosen Kündigen, und vor jeder Abbuchung: ohne Bankverbindung, ohne Konto."
+    },
+    "mesbus": {
+      "features": [
+        "Echtzeit markiert, Fahrplanzeit im Klartext",
+        "„Jetzt losgehen“-Alarme und Widgets",
+        "Linienpläne und geschätzte Busposition",
+        "Haltestellen in der Nähe, auf dem Telefon berechnet",
+        "Kein Konto, keine Werbung"
+      ]
     }
   }
 }

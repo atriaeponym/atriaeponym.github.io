@@ -174,3 +174,9 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - A reminder before each free trial ends, with the last day to cancel without paying, and before each renewal: no bank connection, no account.
 - FR : Un rappel avant la fin de chaque essai gratuit, avec la date limite pour résilier sans payer, et avant chaque prélèvement : sans relier votre banque ni créer de compte.
 - Google Play (Android): https://play.google.com/store/apps/details?id=com.atriaeponym.abonnements
+
+### Mes Bus
+- Grenoble bus times that tell real time from scheduled, and a “Leave now” alert that follows the bus. No account, no ads.
+- FR : Horaires de bus à Grenoble : le temps réel distingué du prévu, et l’alerte « Partir maintenant » qui suit le bus. Sans compte, sans pub.
+- Google Play (Android): https://play.google.com/store/apps/details?id=com.atriaeponym.mesbus
+- App Store (iPhone): https://apps.apple.com/app/id6844886201

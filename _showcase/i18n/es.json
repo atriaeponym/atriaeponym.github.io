@@ -267,6 +267,15 @@
         "Sus derechos para cancelar"
       ],
       "tagline": "Un aviso antes de que termine cada prueba gratuita, con el último día para cancelar sin pagar, y antes de cada cobro: sin conectar su banco ni crear una cuenta."
+    },
+    "mesbus": {
+      "features": [
+        "Tiempo real indicado, horario teórico escrito con claridad",
+        "Avisos «Salga ahora» y widgets",
+        "Planos de líneas y posición estimada de los autobuses",
+        "Paradas cercanas, calculadas en el teléfono",
+        "Sin cuenta, sin publicidad"
+      ]
     }
   }
 }

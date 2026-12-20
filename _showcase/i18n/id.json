@@ -267,6 +267,15 @@
         "Hak Anda untuk membatalkan"
       ],
       "tagline": "Pengingat sebelum setiap uji coba gratis berakhir, lengkap dengan hari terakhir untuk membatalkan tanpa membayar, dan sebelum setiap penagihan: tanpa menautkan bank dan tanpa akun."
+    },
+    "mesbus": {
+      "features": [
+        "Waktu nyata ditandai, jadwal ditulis jelas",
+        "Peringatan \"Saatnya berangkat\" dan widget",
+        "Peta jalur dan perkiraan posisi bus",
+        "Halte terdekat, dihitung di ponsel",
+        "Tanpa akun, tanpa iklan"
+      ]
     }
   }
 }
