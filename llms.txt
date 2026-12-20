@@ -139,6 +139,7 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 ### Heures Creuses Elec
 - Run now or wait: one answer at a glance, from your off-peak hours, the day's colour and the prices. No account, no ads.
 - FR : Lancez maintenant ou attendez : une réponse d'un coup d'œil, selon vos heures creuses, la couleur du jour et les prix. Sans compte, sans publicité.
+- Google Play (Android): https://play.google.com/store/apps/details?id=com.atriaeponym.electricite
 - App Store (iPhone): https://apps.apple.com/fr/app/heures-creuses-elec/id6844885888
 - Page: https://atriaeponym.com/electricite/
 
