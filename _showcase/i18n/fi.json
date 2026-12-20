@@ -267,6 +267,15 @@
         "Oikeutenne irtisanoessa"
       ],
       "tagline": "Muistutus ennen jokaisen ilmaisen kokeilun päättymistä, mukana viimeinen päivä irtisanoa maksutta, sekä ennen jokaista veloitusta: ilman pankkiyhteyttä ja ilman tiliä."
+    },
+    "mesbus": {
+      "features": [
+        "Reaaliaika merkitty, aikataulun aika selkeästi",
+        "”Lähde nyt” -hälytykset ja widgetit",
+        "Linjakartat ja bussien arvioitu sijainti",
+        "Lähellä olevat pysäkit, laskettu puhelimessa",
+        "Ei tiliä, ei mainoksia"
+      ]
     }
   }
 }

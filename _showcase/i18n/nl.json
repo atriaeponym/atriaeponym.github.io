@@ -267,6 +267,15 @@
         "Uw rechten bij opzeggen"
       ],
       "tagline": "Een herinnering vóór het einde van elke gratis proefperiode, met de laatste dag om kosteloos op te zeggen, en vóór elke afschrijving: zonder bankkoppeling of account."
+    },
+    "mesbus": {
+      "features": [
+        "Realtime gemarkeerd, geplande tijd duidelijk vermeld",
+        "Meldingen 'Nu vertrekken' en widgets",
+        "Lijnkaarten en geschatte positie van de bussen",
+        "Haltes in de buurt, berekend op de telefoon",
+        "Geen account, geen reclame"
+      ]
     }
   }
 }

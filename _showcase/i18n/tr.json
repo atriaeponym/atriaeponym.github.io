@@ -267,6 +267,15 @@
         "İptal haklarınız"
       ],
       "tagline": "Her ücretsiz deneme bitmeden önce, ödeme yapmadan iptal için son günle birlikte, ve her ödemeden önce bir hatırlatma: banka bağlantısı yok, hesap yok."
+    },
+    "mesbus": {
+      "features": [
+        "Canlı veriler işaretli, planlı saat açıkça yazılı",
+        "“Şimdi çıkın” uyarıları ve widget'lar",
+        "Hat planları ve tahmini otobüs konumu",
+        "Yakındaki duraklar, telefonda hesaplanır",
+        "Hesap yok, reklam yok"
+      ]
     }
   }
 }

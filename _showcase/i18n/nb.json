@@ -267,6 +267,15 @@
         "Dine rettigheter ved oppsigelse"
       ],
       "tagline": "En påminnelse før hver gratis prøveperiode slutter, med siste dag for å si opp uten å betale, og før hvert trekk: uten bankkobling og uten konto."
+    },
+    "mesbus": {
+      "features": [
+        "Sanntid merket, planlagt tid tydelig angitt",
+        "«Gå nå»-varsler og widgeter",
+        "Linjekart og anslått posisjon for bussene",
+        "Holdeplasser i nærheten, beregnet på telefonen",
+        "Ingen konto, ingen reklame"
+      ]
     }
   }
 }

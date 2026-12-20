@@ -267,6 +267,15 @@
         "Dina rättigheter vid uppsägning"
       ],
       "tagline": "En påminnelse innan varje gratis provperiod tar slut, med sista dagen att säga upp utan att betala, och före varje dragning: utan bankkoppling och utan konto."
+    },
+    "mesbus": {
+      "features": [
+        "Realtid markerad, planerad tid i klartext",
+        "”Gå nu”-påminnelser och widgetar",
+        "Linjekartor och bussarnas uppskattade position",
+        "Hållplatser i närheten, beräknade på telefonen",
+        "Inget konto, ingen reklam"
+      ]
     }
   }
 }

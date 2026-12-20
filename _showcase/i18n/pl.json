@@ -267,6 +267,15 @@
         "Państwa prawa przy rezygnacji"
       ],
       "tagline": "Przypomnienie przed końcem każdego bezpłatnego okresu próbnego, z ostatnim dniem na bezpłatną rezygnację, oraz przed każdym obciążeniem: bez łączenia z bankiem i bez konta."
+    },
+    "mesbus": {
+      "features": [
+        "Dane na żywo oznaczone, godzina z rozkładu podana wprost",
+        "Alerty „Czas wyjść” i widżety",
+        "Plan linii i szacowana pozycja autobusów",
+        "Przystanki w pobliżu, wyliczane w telefonie",
+        "Bez konta, bez reklam"
+      ]
     }
   }
 }

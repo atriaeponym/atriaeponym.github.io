@@ -224,6 +224,34 @@
    "ja": "送料込み総額だけで順位付け。新品・整備済み品とも。掲載順位を買うショップはありません。",
    "ko": "배송비 포함 총 가격, 새 제품·리퍼 모두. 순위를 돈으로 사는 판매처는 없습니다.",
    "zh": "按含运费总价排序，全新或翻新均可比较：没有商家付费换取排名。"
+  },
+  "mesbus": {
+   "ar": "مواعيد الحافلات والوقت الفعلي: غرونوبل وGrésivaudan وVoironnais وحافلات إيزير.",
+   "bn": "বাসের সময় ও রিয়েল-টাইম: গ্রেনোবল, Grésivaudan, Voironnais, ইজের-এর কোচ।",
+   "de": "Busfahrplan und Echtzeit: Grenoble, Grésivaudan, Voironnais, Busse in Isère.",
+   "el": "Δρομολόγια και πραγματικός χρόνος: Grenoble, Grésivaudan, Voironnais, Isère.",
+   "es": "Horarios de bus y tiempo real: Grenoble, Grésivaudan, Voironnais, Isère.",
+   "fa": "ساعت اتوبوس و زمان واقعی: گرونوبل، Grésivaudan، Voironnais، اتوبوس‌های ایزر.",
+   "fi": "Bussiaikataulut ja reaaliaika: Grenoble, Grésivaudan, Voironnais, Isèren bussit.",
+   "he": "זמני אוטובוסים בזמן אמת: גרנובל, Grésivaudan, Voironnais ואוטובוסי איזר.",
+   "hi": "बस समय-सारणी और रियल-टाइम: ग्रेनोबल, Grésivaudan, Voironnais, इज़ेर के कोच।",
+   "id": "Jadwal bus dan waktu nyata: Grenoble, Grésivaudan, Voironnais, bus Isère.",
+   "it": "Orari bus e tempo reale: Grenoble, Grésivaudan, Voironnais, pullman dell'Isère.",
+   "ja": "バスの時刻表とリアルタイム情報：グルノーブル、Grésivaudan、Voironnais、イゼール県のバス",
+   "ko": "버스 시간표와 실시간 정보: 그르노블, Grésivaudan, Voironnais, 이제르 버스",
+   "nb": "Bussavganger i sanntid: Grenoble, Grésivaudan, Voironnais, regionbusser i Isère.",
+   "nl": "Busvertrektijden en realtime: Grenoble, Grésivaudan, Voironnais, Isère.",
+   "pl": "Rozkład autobusów i dane na żywo: Grenoble, Grésivaudan, Voironnais, Isère.",
+   "pt": "Horários de autocarro e tempo real: Grenoble, Grésivaudan, Voironnais, Isère.",
+   "pt-br": "Horários de ônibus e tempo real: Grenoble, Grésivaudan, Voironnais, Isère.",
+   "ru": "Расписание автобусов и реальное время: Гренобль, Grésivaudan, Voironnais, Изер.",
+   "sv": "Busstider och realtid: Grenoble, Grésivaudan, Voironnais, regionbussar i Isère.",
+   "th": "ตารางเวลารถบัสและเรียลไทม์: เกรอนอบล์ Grésivaudan Voironnais รถโค้ชอีแซร์",
+   "tr": "Otobüs saatleri ve canlı veriler: Grenoble, Grésivaudan, Voironnais, Isère.",
+   "uk": "Розклад автобусів і реальний час: Гренобль, Grésivaudan, Voironnais, Ізер.",
+   "ur": "بس کے اوقات اور ریئل ٹائم: گرینوبل، Grésivaudan، Voironnais، ایزیر کی کوچز۔",
+   "vi": "Giờ xe buýt, thời gian thực: Grenoble, Grésivaudan, Voironnais, xe khách Isère.",
+   "zh": "公交时刻表与实时到站：格勒诺布尔、Grésivaudan、Voironnais、伊泽尔省客车。"
   }
  }
 }

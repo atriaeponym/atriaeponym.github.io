@@ -267,6 +267,15 @@
         "I Suoi diritti per disdire"
       ],
       "tagline": "Un promemoria prima della fine di ogni prova gratuita, con l'ultimo giorno per disdire senza pagare, e prima di ogni addebito: niente banca collegata, niente account."
+    },
+    "mesbus": {
+      "features": [
+        "Tempo reale segnalato, orario teorico scritto chiaramente",
+        "Avvisi «Parta ora» e widget",
+        "Mappe delle linee e posizione stimata degli autobus",
+        "Fermate vicine, calcolate sul telefono",
+        "Nessun account, nessuna pubblicità"
+      ]
     }
   }
 }
