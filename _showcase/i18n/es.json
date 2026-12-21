@@ -286,6 +286,16 @@
         "Sin cuenta, cifrado"
       ],
       "tagline": "¿En qué casa hoy? Calendario de custodia de ambos padres, sin cuenta, cifrado."
+    },
+    "assistantpageemploi": {
+      "features": [
+        "Pajemploi y Cesu",
+        "Explicado línea por línea",
+        "Vacaciones pagadas",
+        "Fin de contrato",
+        "Sin cuenta"
+      ],
+      "tagline": "Pajemploi y Cesu en una sola aplicación, sin cuenta: el salario de su cuidadora, niñera o empleado del hogar en Francia, explicado línea por línea."
     }
   }
 }

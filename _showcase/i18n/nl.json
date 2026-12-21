@@ -286,6 +286,16 @@
         "Zonder account, versleuteld"
       ],
       "tagline": "Bij wie vanavond? De kalender voor co-ouders. Geen account, versleuteld."
+    },
+    "assistantpageemploi": {
+      "features": [
+        "Pajemploi en Cesu",
+        "Regel voor regel uitgelegd",
+        "Betaald verlof",
+        "Einde contract",
+        "Zonder account"
+      ],
+      "tagline": "Pajemploi en Cesu in één app, zonder account: het loon van uw gastouder, oppas of huishoudelijke hulp in Frankrijk, regel voor regel uitgelegd."
     }
   }
 }

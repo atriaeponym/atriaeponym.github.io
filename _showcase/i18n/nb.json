@@ -286,6 +286,16 @@
         "Uten konto, kryptert"
       ],
       "tagline": "Hos hvem i kveld? Kalender for delt bosted, uten konto og kryptert."
+    },
+    "assistantpageemploi": {
+      "features": [
+        "Pajemploi og Cesu",
+        "Forklart linje for linje",
+        "Betalt ferie",
+        "Avsluttet kontrakt",
+        "Uten konto"
+      ],
+      "tagline": "Pajemploi og Cesu i én app, uten konto: lønnen til dagmammaen, barnepiken eller husholdningshjelpen Deres i Frankrike, forklart linje for linje."
     }
   }
 }

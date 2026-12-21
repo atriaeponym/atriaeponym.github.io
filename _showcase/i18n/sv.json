@@ -286,6 +286,16 @@
         "Utan konto, krypterat"
       ],
       "tagline": "Hos vem i kväll? Kalender för växelvis boende, utan konto och krypterad."
+    },
+    "assistantpageemploi": {
+      "features": [
+        "Pajemploi och Cesu",
+        "Förklarad rad för rad",
+        "Betald semester",
+        "Avslutad anställning",
+        "Utan konto"
+      ],
+      "tagline": "Pajemploi och Cesu i en app, utan konto: lönen till er dagmamma, barnflicka eller hushållsanställda i Frankrike, förklarad rad för rad."
     }
   }
 }

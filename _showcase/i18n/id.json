@@ -286,6 +286,16 @@
         "Tanpa akun, terenkripsi"
       ],
       "tagline": "Malam ini di rumah siapa? Kalender hak asuh bersama, tanpa akun, terenkripsi."
+    },
+    "assistantpageemploi": {
+      "features": [
+        "Pajemploi dan Cesu",
+        "Dijelaskan baris demi baris",
+        "Cuti berbayar",
+        "Akhir kontrak",
+        "Tanpa akun"
+      ],
+      "tagline": "Pajemploi dan Cesu dalam satu aplikasi, tanpa akun: gaji pengasuh anak, babysitter, atau pekerja rumah tangga Anda di Prancis, dijelaskan baris demi baris."
     }
   }
 }

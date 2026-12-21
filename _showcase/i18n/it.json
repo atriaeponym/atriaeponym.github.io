@@ -286,6 +286,16 @@
         "Senza account, cifrato"
       ],
       "tagline": "Da chi stasera? Il calendario dell'affido dei genitori. Senza account, cifrato."
+    },
+    "assistantpageemploi": {
+      "features": [
+        "Pajemploi e Cesu",
+        "Spiegato riga per riga",
+        "Ferie retribuite",
+        "Fine contratto",
+        "Senza account"
+      ],
+      "tagline": "Pajemploi e Cesu in un'unica app, senza account: lo stipendio della sua assistente materna, tata o collaboratore domestico in Francia, spiegato riga per riga."
     }
   }
 }
