@@ -138,8 +138,8 @@
       "name": "Computer Live",
       "icon": "icons/maclive.png",
       "tagline": {
-        "fr": "Votre Mac à puce Apple en direct sur Android, de partout : températures, batterie et alertes, même app fermée.",
-        "en": "Your Apple silicon Mac live on Android, from anywhere: temperatures, battery and alerts, even with the app closed."
+        "fr": "Surveillez votre Mac depuis votre téléphone Android ou iPhone (iPhone bientôt). Appli gratuite à installer sur le Mac.",
+        "en": "Monitor your Mac from your Android phone or iPhone (iPhone coming soon). Free app to install on the Mac."
       },
       "features": {
         "fr": [
