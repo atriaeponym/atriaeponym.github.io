@@ -286,6 +286,16 @@
         "Không tài khoản, mã hóa"
       ],
       "tagline": "Tối nay ở nhà ai? Lịch nuôi con chung của bố mẹ, không cần tài khoản, mã hóa."
+    },
+    "assistantpageemploi": {
+      "features": [
+        "Pajemploi và Cesu",
+        "Giải thích từng dòng",
+        "Nghỉ phép có lương",
+        "Kết thúc hợp đồng",
+        "Không cần tài khoản"
+      ],
+      "tagline": "Pajemploi và Cesu trong một ứng dụng, không cần tài khoản: lương của người giữ trẻ, bảo mẫu hoặc người giúp việc của quý vị tại Pháp, giải thích từng dòng."
     }
   }
 }

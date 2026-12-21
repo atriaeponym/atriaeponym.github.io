@@ -286,6 +286,16 @@
         "Bez konta, szyfrowane"
       ],
       "tagline": "U kogo dziś wieczorem? Kalendarz opieki obojga rodziców, bez konta, szyfrowany."
+    },
+    "assistantpageemploi": {
+      "features": [
+        "Pajemploi i Cesu",
+        "Wyjaśnione wiersz po wierszu",
+        "Płatny urlop",
+        "Koniec umowy",
+        "Bez konta"
+      ],
+      "tagline": "Pajemploi i Cesu w jednej aplikacji, bez konta: wynagrodzenie Państwa opiekunki dziennej, niani lub pomocy domowej we Francji, wyjaśnione wiersz po wierszu."
     }
   }
 }

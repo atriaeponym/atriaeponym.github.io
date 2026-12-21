@@ -286,6 +286,16 @@
         "Sem conta, cifrado"
       ],
       "tagline": "Em casa de quem hoje? O calendário da guarda dos dois pais. Sem conta, cifrado."
+    },
+    "assistantpageemploi": {
+      "features": [
+        "Pajemploi e Cesu",
+        "Explicado linha a linha",
+        "Férias pagas",
+        "Fim de contrato",
+        "Sem conta"
+      ],
+      "tagline": "Pajemploi e Cesu numa só aplicação, sem conta: o salário da sua ama, baby-sitter ou empregado doméstico em França, explicado linha a linha."
     }
   }
 }

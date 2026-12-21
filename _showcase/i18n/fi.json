@@ -286,6 +286,16 @@
         "Ilman tiliä, salattu"
       ],
       "tagline": "Kenen luona tänä iltana? Vuoroasumisen kalenteri ilman tiliä, salattu."
+    },
+    "assistantpageemploi": {
+      "features": [
+        "Pajemploi ja Cesu",
+        "Selitetty rivi riviltä",
+        "Palkallinen loma",
+        "Työsuhteen päättyminen",
+        "Ilman tiliä"
+      ],
+      "tagline": "Pajemploi ja Cesu yhdessä sovelluksessa, ilman tiliä: perhepäivähoitajanne, lastenhoitajanne tai kotiapulaisenne palkka Ranskassa, selitettynä rivi riviltä."
     }
   }
 }

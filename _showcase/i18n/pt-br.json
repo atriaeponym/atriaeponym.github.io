@@ -286,6 +286,16 @@
         "Sem conta, criptografado"
       ],
       "tagline": "Na casa de quem hoje? Calendário de guarda dos pais, sem conta, criptografado."
+    },
+    "assistantpageemploi": {
+      "features": [
+        "Pajemploi e Cesu",
+        "Explicado linha por linha",
+        "Férias remuneradas",
+        "Fim de contrato",
+        "Sem conta"
+      ],
+      "tagline": "Pajemploi e Cesu em um só aplicativo, sem conta: o salário da sua cuidadora, babá ou empregado doméstico na França, explicado linha por linha."
     }
   }
 }

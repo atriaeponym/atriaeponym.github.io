@@ -286,6 +286,16 @@
         "Hesap yok, şifreli"
       ],
       "tagline": "Bu gece kimde? İki ebeveynin ortak velayet takvimi. Hesap yok, şifreli."
+    },
+    "assistantpageemploi": {
+      "features": [
+        "Pajemploi ve Cesu",
+        "Satır satır açıklama",
+        "Ücretli izin",
+        "Sözleşme sonu",
+        "Hesap gerekmez"
+      ],
+      "tagline": "Pajemploi ve Cesu tek uygulamada, hesap gerekmeden: Fransa'daki çocuk bakıcınızın, dadınızın veya ev çalışanınızın maaşı, satır satır açıklanmış."
     }
   }
 }

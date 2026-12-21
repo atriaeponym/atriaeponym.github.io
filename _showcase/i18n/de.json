@@ -286,6 +286,16 @@
         "Ohne Konto, verschlüsselt"
       ],
       "tagline": "Bei wem heute Abend? Gemeinsamer Betreuungskalender, ohne Konto, verschlüsselt."
+    },
+    "assistantpageemploi": {
+      "features": [
+        "Pajemploi und Cesu",
+        "Zeile für Zeile erklärt",
+        "Bezahlter Urlaub",
+        "Vertragsende",
+        "Ohne Konto"
+      ],
+      "tagline": "Pajemploi und Cesu in einer App, ohne Konto: das Gehalt Ihrer Tagesmutter, Nanny oder Haushaltshilfe in Frankreich, Zeile für Zeile erklärt."
     }
   }
 }
