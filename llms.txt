@@ -23,8 +23,8 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - Page: https://atriaeponym.com/speedgps/
 
 ### Computer Live
-- Your Apple silicon Mac live on Android, from anywhere: temperatures, battery and alerts, even with the app closed.
-- FR : Votre Mac à puce Apple en direct sur Android, de partout : températures, batterie et alertes, même app fermée.
+- Monitor your Mac from your Android phone or iPhone (iPhone coming soon). Free app to install on the Mac.
+- FR : Surveillez votre Mac depuis votre téléphone Android ou iPhone (iPhone bientôt). Appli gratuite à installer sur le Mac.
 - Google Play (Android): https://play.google.com/store/apps/details?id=com.atriaeponym.maclive
 - Page: https://atriaeponym.com/maclive/
 
