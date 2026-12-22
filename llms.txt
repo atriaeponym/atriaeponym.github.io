@@ -193,3 +193,4 @@ Contact: atria.eponym@gmail.com. Showcase in 28 languages: https://atriaeponym.c
 - Pajemploi and Cesu in one app, no account: the pay of your childminder, nanny or home employee in France, explained line by line.
 - FR : Pajemploi et Cesu dans une seule application, sans compte : la paie de l'assistante maternelle, de la nounou ou du salarié à domicile, expliquée ligne par ligne.
 - Google Play (Android): https://play.google.com/store/apps/details?id=com.atriaeponym.assistantpageemploi
+- App Store (iPhone): https://apps.apple.com/app/id6844886792
