@@ -775,7 +775,7 @@
     },
     {
       "id": "squashcall",
-      "teaser": {"fr": {"video": "teasers/squashcall-fr.mp4", "poster": "teasers/squashcall-fr.jpg"}, "en": {"video": "teasers/squashcall-en.mp4", "poster": "teasers/squashcall-en.jpg"}},
+      "teaser": {"fr": {"video": "teasers/squashcall.mp4", "poster": "teasers/squashcall.jpg"}, "en": {"video": "teasers/squashcall.mp4", "poster": "teasers/squashcall.jpg"}},
       "name": "Squash Call",
       "icon": "icons/squashcall.png",
       "tagline": {
