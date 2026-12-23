@@ -301,6 +301,7 @@
     },
     {
       "id": "parfumpocket",
+      "teaser": {"fr": {"video": "teasers/parfumpocket.mp4", "poster": "teasers/parfumpocket.jpg"}, "en": {"video": "teasers/parfumpocket.mp4", "poster": "teasers/parfumpocket.jpg"}},
       "name": "Perfume Price Tracker",
       "icon": "icons/parfumpocket.png",
       "tagline": {
@@ -347,6 +348,7 @@
     },
     {
       "id": "stockcockpit",
+      "teaser": {"fr": {"video": "teasers/stockcockpit.mp4", "poster": "teasers/stockcockpit.jpg"}, "en": {"video": "teasers/stockcockpit.mp4", "poster": "teasers/stockcockpit.jpg"}},
       "name": "Stock Cockpit",
       "icon": "icons/stockcockpit.png",
       "tagline": {
@@ -515,6 +517,7 @@
     },
     {
       "id": "phototheque",
+      "teaser": {"fr": {"video": "teasers/phototheque-fr.mp4", "poster": "teasers/phototheque-fr.jpg"}, "en": {"video": "teasers/phototheque-en.mp4", "poster": "teasers/phototheque-en.jpg"}},
       "name": "Photothèque",
       "icon": "icons/phototheque.png",
       "tagline": {
@@ -568,6 +571,7 @@
     },
     {
       "id": "impostorshield",
+      "teaser": {"fr": {"video": "teasers/impostorshield.mp4", "poster": "teasers/impostorshield.jpg"}, "en": {"video": "teasers/impostorshield.mp4", "poster": "teasers/impostorshield.jpg"}},
       "name": {
         "fr": "Bouclier anti-imposteur",
         "en": "Call Impostor Shield"
@@ -676,6 +680,7 @@
     },
     {
       "id": "carburant",
+      "teaser": {"fr": {"video": "teasers/carburant-fr.mp4", "poster": "teasers/carburant-fr.jpg"}, "en": {"video": "teasers/carburant-en.mp4", "poster": "teasers/carburant-en.jpg"}},
       "name": "Mon Carburant",
       "icon": "icons/carburant.png",
       "tagline": {
@@ -723,6 +728,7 @@
     },
     {
       "id": "yaplusdlait",
+      "teaser": {"fr": {"video": "teasers/yaplusdlait-fr.mp4", "poster": "teasers/yaplusdlait-fr.jpg"}, "en": {"video": "teasers/yaplusdlait-en.mp4", "poster": "teasers/yaplusdlait-en.jpg"}},
       "name": "Y'a plus d'lait !",
       "icon": "icons/yaplusdlait.png",
       "tagline": {
@@ -769,6 +775,7 @@
     },
     {
       "id": "squashcall",
+      "teaser": {"fr": {"video": "teasers/squashcall-fr.mp4", "poster": "teasers/squashcall-fr.jpg"}, "en": {"video": "teasers/squashcall-en.mp4", "poster": "teasers/squashcall-en.jpg"}},
       "name": "Squash Call",
       "icon": "icons/squashcall.png",
       "tagline": {
@@ -863,6 +870,7 @@
     },
     {
       "id": "pronogoooal",
+      "teaser": {"fr": {"video": "teasers/pronogoooal.mp4", "poster": "teasers/pronogoooal.jpg"}, "en": {"video": "teasers/pronogoooal.mp4", "poster": "teasers/pronogoooal.jpg"}},
       "name": "Pronogoooal",
       "icon": "icons/pronogoooal.png",
       "tagline": {
