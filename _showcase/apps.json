@@ -958,7 +958,17 @@
         {
           "url": "qrcheck/privacy/"
         }
-      ]
+      ],
+      "teaser": {
+        "fr": {
+          "video": "teasers/qrcheck.mp4",
+          "poster": "teasers/qrcheck.jpg"
+        },
+        "en": {
+          "video": "teasers/qrcheck.mp4",
+          "poster": "teasers/qrcheck.jpg"
+        }
+      }
     },
     {
       "id": "remboursements-mutuelle",
