@@ -31,16 +31,18 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
 </head>
 <body>
 <h1>Politique de confidentialité — <bdi>Diapo</bdi></h1>
-<div class="sub">Dernière mise à jour : 8 décembre 2026 · <a href="en/">English</a></div>
+<div class="sub">Dernière mise à jour : 25 décembre 2026 · <a href="en/">English</a></div>
 
 <p><bdi>Diapo</bdi> montre en grand les photos d'un dossier ou d'un disque entier, sous-dossiers compris,
 sur Mac, Windows, iPhone et Android.</p>
 
 <div class="box">
-  <p><strong>L'essentiel :</strong> aucun compte, aucune publicité, aucun outil de mesure d'audience,
-  aucune photo ni donnée personnelle envoyée sur Internet. Seul le fond de la carte des photos est
-  demandé à Apple Plans ou à OpenStreetMap. Vos photos restent où elles sont : Diapo les lit sans jamais les
-  modifier, les déplacer ni les supprimer.</p>
+  <p><strong>L'essentiel :</strong> aucun compte chez Atria.Eponym, aucune publicité, aucun outil de mesure
+  d'audience, aucune photo ni donnée personnelle envoyée par Diapo sur Internet. Diapo ne fait que
+  <strong>recevoir</strong> : le fond de la carte des photos, d'Apple Plans ou d'OpenStreetMap, et, sur Android à partir
+  de la version 1.1.10, les photos OneDrive ou Google Photos que vous choisissez d'ouvrir, de Microsoft ou de Google,
+  sous votre compte chez eux. Vos photos restent où elles sont : Diapo les lit sans jamais les modifier, les
+  déplacer ni les supprimer.</p>
 </div>
 
 <h2>Qui est responsable du traitement</h2>
@@ -64,6 +66,10 @@ dans le fichier pour « Ce jour-là » et la carte, restent elles aussi en mémo
   <li><strong>Les autorisations d'accès</strong> aux dossiers et disques que vous avez choisis, pour les
       rouvrir sans vous redemander.</li>
   <li><strong>L'essai gratuit</strong> : sa date de début, pour compter les jours restants.</li>
+  <li><strong>Sur Android, à partir de la version 1.1.10</strong>, seulement si vous les utilisez :
+      pour OneDrive, le jeton de connexion remis par Microsoft et le nom du compte (effacés par « Se déconnecter ») ;
+      pour Google Photos, l'identifiant de votre dernier choix chez Google et son nombre de photos ;
+      pour Google Drive, l'adresse, le nom, la taille et la date des photos choisies (effacés par « Oublier »).</li>
 </ul>
 <p>Tout cela reste dans l'espace de l'application sur votre appareil et s'efface avec elle.</p>
 
@@ -74,16 +80,31 @@ partagez une photo, c'est le système (feuille de partage, presse-papiers) qui l
 que vous choisissez ; Diapo n'envoie rien elle-même.</p>
 
 <h2>Disques en ligne</h2>
-<p>Si vous ouvrez un dossier Google Drive, OneDrive ou iCloud Drive, c'est le service concerné, installé
-sur votre appareil, qui télécharge les photos à afficher, sous votre compte chez lui. Diapo ne reçoit et ne
-transmet rien à ces services.</p>
+<p>Sur Mac, Windows et iPhone, si vous ouvrez un dossier Google Drive, OneDrive ou iCloud Drive, c'est
+l'application du service, installée sur votre appareil, qui télécharge les photos à afficher, sous votre compte
+chez lui. Diapo ne reçoit et ne transmet rien à ces services.</p>
+<p>Sur Android, à partir de la version 1.1.10 :</p>
+<ul>
+  <li><strong>Google Drive</strong> : vous choisissez des photos, une ou plusieurs à la fois, dans la fenêtre de
+      fichiers d'Android (un dossier Drive entier ne peut pas y être choisi). C'est l'application Google Drive qui
+      les télécharge, sous votre compte ; Diapo garde l'autorisation de les relire quand Android le permet, et ne
+      communique pas avec Google pour cela.</li>
+  <li><strong>OneDrive</strong> : après votre connexion sur la page de Microsoft, dans votre navigateur, Diapo
+      lit vos fichiers OneDrive en lecture seule (autorisation « Files.Read » : rien ne peut y être modifié) par
+      Microsoft Graph, directement depuis les serveurs de Microsoft.</li>
+  <li><strong>Google Photos</strong> : après votre accord avec le compte Google du téléphone, vous choisissez des
+      photos ou des albums dans la fenêtre de Google Photos ; Diapo ne voit que ce choix, en lecture seule
+      (autorisation « photospicker.mediaitems.readonly »), et le télécharge depuis les serveurs de Google.</li>
+</ul>
+<p>Les photos reçues restent en mémoire le temps de l'affichage, jamais enregistrées ; rien n'est envoyé à
+Atria.Eponym, qui n'a aucun serveur.</p>
 
 <h2>Carte des photos</h2>
 <p>À partir de la version 1.1.10, Diapo peut placer vos photos sur une carte, d'après leur position GPS.
 Le fond de carte vient d'<strong>Apple Plans</strong> sur Mac et iPhone, et d'<strong>OpenStreetMap</strong>
 sur Windows et Android. Pour le dessiner, l'application demande à ce service la zone affichée ; comme pour
 toute page web, il voit aussi l'adresse IP de votre appareil. Il ne reçoit jamais vos photos ni leur position.
-En dehors de la carte, Diapo n'envoie rien sur Internet.</p>
+En dehors de la carte et des disques en ligne décrits plus haut, Diapo ne se connecte à rien.</p>
 
 <h2>Essai gratuit et achat</h2>
 <p>Diapo est gratuite pendant la période d'essai, puis s'achète une fois. Le paiement est traité
@@ -95,7 +116,8 @@ votre nom, ni votre adresse e-mail. L'application demande seulement au store si 
 <ul>
   <li><strong>Accès aux photos, dossiers et disques</strong> que vous ouvrez : afficher leurs photos, et
       copier une sélection dans le dossier que vous avez choisi.</li>
-  <li><strong>Internet</strong> : seulement pour le fond de la carte des photos.</li>
+  <li><strong>Internet</strong> : pour le fond de la carte des photos et, sur Android à partir de la version
+      1.1.10, pour OneDrive et Google Photos.</li>
 </ul>
 
 <h2>Services de tiers</h2>
@@ -105,15 +127,22 @@ votre nom, ni votre adresse e-mail. L'application demande seulement au store si 
   <li><strong>Apple Plans</strong> (Mac, iPhone) et <strong>OpenStreetMap</strong> (Windows, Android) :
       fond de la carte des photos (<a href="https://www.apple.com/fr/legal/privacy/">confidentialité Apple</a>,
       <a href="https://osmfoundation.org/wiki/Privacy_Policy">confidentialité OpenStreetMap</a>).</li>
+  <li><strong>Microsoft</strong> (OneDrive) et <strong>Google</strong> (Google Photos, Google Drive) : sur
+      Android à partir de la version 1.1.10, seulement si vous les utilisez, sous votre compte chez eux
+      (<a href="https://privacy.microsoft.com/fr-fr/privacystatement">confidentialité Microsoft</a>,
+      <a href="https://policies.google.com/privacy?hl=fr">confidentialité Google</a>).</li>
 </ul>
 
 <h2>Vos droits</h2>
 <p>Diapo ne recueille aucune donnée personnelle : il n'y a rien à consulter ni à effacer chez
 Atria.Eponym. Supprimer l'application efface ses réglages, vos favoris et vos sélections ; les dossiers
-de copies, eux, restent à vous. Pour toute question :
+de copies, eux, restent à vous. Pour retirer à Diapo l'accès à OneDrive : « Se déconnecter » dans
+l'application ; à OneDrive ou à Google Photos : les réglages de votre compte
+(<a href="https://account.live.com/consent/Manage">Microsoft</a>,
+<a href="https://myaccount.google.com/connections">Google</a>). Pour toute question :
 <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a>. Vous pouvez aussi saisir la CNIL
 (<a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
 
-<footer>Diapo — Atria.Eponym · France<br>Politique de confidentialité, version du 8 décembre 2026</footer>
+<footer>Diapo — Atria.Eponym · France<br>Politique de confidentialité, version du 25 décembre 2026</footer>
 </body>
 </html>
