@@ -1318,7 +1318,17 @@
           "url": "mes-abonnements/privacy/"
         }
       ],
-      "paid": true
+      "paid": true,
+      "teaser": {
+        "fr": {
+          "video": "teasers/mesabonnements.mp4",
+          "poster": "teasers/mesabonnements.jpg"
+        },
+        "en": {
+          "video": "teasers/mesabonnements.mp4",
+          "poster": "teasers/mesabonnements.jpg"
+        }
+      }
     },
     {
       "id": "mesbus",
