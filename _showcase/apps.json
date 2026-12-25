@@ -1470,7 +1470,17 @@
           "url": "assistant-page-emploi/privacy/"
         }
       ],
-      "paid": true
+      "paid": true,
+      "teaser": {
+        "fr": {
+          "video": "teasers/pageemploi.mp4",
+          "poster": "teasers/pageemploi.jpg"
+        },
+        "en": {
+          "video": "teasers/pageemploi.mp4",
+          "poster": "teasers/pageemploi.jpg"
+        }
+      }
     }
   ]
 }
