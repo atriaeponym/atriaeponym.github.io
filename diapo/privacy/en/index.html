@@ -31,15 +31,17 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
 </head>
 <body>
 <h1>Privacy policy — <bdi>Diapo</bdi></h1>
-<div class="sub">Last updated: 8 December 2026 · <a href="../">Français</a></div>
+<div class="sub">Last updated: 25 December 2026 · <a href="../">Français</a></div>
 
 <p><bdi>Diapo</bdi> shows the photos of a folder or a whole disk full screen, subfolders included, on Mac,
 Windows, iPhone and Android.</p>
 
 <div class="box">
-  <p><strong>In short:</strong> no account, no ads, no analytics, no photo or personal data sent over the
-  Internet. Only the background of the photo map is requested from Apple Maps or OpenStreetMap. Your
-  photos stay where they are: Diapo reads them and never edits, moves or deletes them.</p>
+  <p><strong>In short:</strong> no account with Atria.Eponym, no ads, no analytics, no photo or personal data
+  sent over the Internet by Diapo. Diapo only <strong>receives</strong>: the background of the photo map, from Apple
+  Maps or OpenStreetMap, and, on Android from version 1.1.10, the OneDrive or Google Photos photos you choose to
+  open, from Microsoft or Google, under your account with them. Your photos stay where they are: Diapo reads them
+  and never edits, moves or deletes them.</p>
 </div>
 
 <h2>Who is responsible</h2>
@@ -62,6 +64,10 @@ read from the file for « On this day » and the map, also stay in memory and ar
   <li><strong>Access permissions</strong> to the folders and disks you chose, to reopen them without
       asking again.</li>
   <li><strong>The free trial</strong>: its start date, to count the days left.</li>
+  <li><strong>On Android, from version 1.1.10</strong>, only if you use them: for OneDrive, the sign-in token
+      given by Microsoft and the account name (erased by « Sign out »); for Google Photos, the identifier of your
+      last choice at Google and its number of photos; for Google Drive, the address, name, size and date of the
+      photos chosen (erased by « Forget »).</li>
 </ul>
 <p>All of this stays in the app's own storage on your device and goes away with it.</p>
 
@@ -71,16 +77,30 @@ are not touched, no existing file is replaced, and nothing is deleted. When you 
 (share sheet, clipboard) passes it to the app you pick; Diapo itself sends nothing.</p>
 
 <h2>Online drives</h2>
-<p>If you open a Google Drive, OneDrive or iCloud Drive folder, the service itself, installed on your
-device, downloads the photos to show, under your account with it. Diapo receives and sends nothing to these
-services.</p>
+<p>On Mac, Windows and iPhone, if you open a Google Drive, OneDrive or iCloud Drive folder, the service's own
+app, installed on your device, downloads the photos to show, under your account with it. Diapo receives and
+sends nothing to these services.</p>
+<p>On Android, from version 1.1.10:</p>
+<ul>
+  <li><strong>Google Drive</strong>: you choose photos, one or several at a time, in Android's file window (a whole
+      Drive folder cannot be chosen there). The Google Drive app downloads them, under your account; Diapo keeps
+      the permission to read them again when Android allows it, and does not talk to Google for this.</li>
+  <li><strong>OneDrive</strong>: after you sign in on Microsoft's page, in your browser, Diapo reads your OneDrive
+      files read-only (permission « Files.Read »: nothing can be changed there) through Microsoft Graph, straight
+      from Microsoft's servers.</li>
+  <li><strong>Google Photos</strong>: after you agree with the phone's Google account, you choose photos or albums
+      in Google Photos' own window; Diapo sees only that choice, read-only (permission
+      « photospicker.mediaitems.readonly »), and downloads it from Google's servers.</li>
+</ul>
+<p>The photos received stay in memory while they are shown, never saved; nothing is sent to Atria.Eponym, which
+has no server.</p>
 
 <h2>Photo map</h2>
 <p>From version 1.1.10, Diapo can place your photos on a map, from their GPS position. The map background
 comes from <strong>Apple Maps</strong> on Mac and iPhone, and from <strong>OpenStreetMap</strong> on Windows
 and Android. To draw it, the app asks this service for the area shown; as with any web page, the service
-also sees your device's IP address. It never receives your photos or their position. Apart from the map,
-Diapo sends nothing over the Internet.</p>
+also sees your device's IP address. It never receives your photos or their position. Apart from the map and
+the online drives above, Diapo connects to nothing.</p>
 
 <h2>Free trial and purchase</h2>
 <p>Diapo is free during the trial period, then bought once. Payment is handled entirely by your device's
@@ -92,7 +112,8 @@ app only asks the store whether Diapo was bought.</p>
 <ul>
   <li><strong>Access to the photos, folders and disks</strong> you open: to show their photos, and to copy
       a selection into the folder you chose.</li>
-  <li><strong>Internet</strong>: only for the background of the photo map.</li>
+  <li><strong>Internet</strong>: for the background of the photo map and, on Android from version 1.1.10, for
+      OneDrive and Google Photos.</li>
 </ul>
 
 <h2>Third-party services</h2>
@@ -102,14 +123,21 @@ app only asks the store whether Diapo was bought.</p>
   <li><strong>Apple Maps</strong> (Mac, iPhone) and <strong>OpenStreetMap</strong> (Windows, Android): the
       background of the photo map (<a href="https://www.apple.com/legal/privacy/">Apple privacy</a>,
       <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap privacy</a>).</li>
+  <li><strong>Microsoft</strong> (OneDrive) and <strong>Google</strong> (Google Photos, Google Drive): on Android
+      from version 1.1.10, only if you use them, under your account with them
+      (<a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft privacy</a>,
+      <a href="https://policies.google.com/privacy?hl=en">Google privacy</a>).</li>
 </ul>
 
 <h2>Your rights</h2>
 <p>Diapo collects no personal data: there is nothing to look up or delete at Atria.Eponym. Deleting the
-app deletes its settings, your favorites and your selections; the copy folders stay yours. For any
+app deletes its settings, your favorites and your selections; the copy folders stay yours. To take back Diapo's access to OneDrive: « Sign out » in
+the app; to OneDrive or Google Photos: your account settings
+(<a href="https://account.live.com/consent/Manage">Microsoft</a>,
+<a href="https://myaccount.google.com/connections">Google</a>). For any
 question: <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a>. You may also contact the
 CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
 
-<footer>Diapo — Atria.Eponym · France<br>Privacy policy, version of 8 December 2026</footer>
+<footer>Diapo — Atria.Eponym · France<br>Privacy policy, version of 25 December 2026</footer>
 </body>
 </html>
