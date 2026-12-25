@@ -1272,7 +1272,17 @@
           "url": "papiers/privacy/"
         }
       ],
-      "paid": true
+      "paid": true,
+      "teaser": {
+        "fr": {
+          "video": "teasers/mespapiers.mp4",
+          "poster": "teasers/mespapiers.jpg"
+        },
+        "en": {
+          "video": "teasers/mespapiers.mp4",
+          "poster": "teasers/mespapiers.jpg"
+        }
+      }
     },
     {
       "id": "mesabonnements",
