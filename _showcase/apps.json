@@ -75,7 +75,7 @@
     {
       "id": "speedgps",
       "name": "Speed GPS",
-      "icon": "icons/speedgps.png",
+      "icon": "icons/speedgps-orbit.png",
       "tagline": {
         "fr": "Compteur de vitesse GPS, carte du ciel et trajets, et bien plus encore. Hors ligne, sans pub.",
         "en": "GPS speedometer, sky map and trips, and much more. Offline, no ads."
