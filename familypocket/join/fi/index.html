@@ -44,6 +44,7 @@
   document.addEventListener('DOMContentLoaded', function(){
     var code = document.getElementById('code'); if (code) code.textContent = t;
     var open = document.getElementById('open'); if (open) open.href = android ? intent : play;
+    var openIos = document.getElementById('open-ios'); if (openIos) openIos.href = 'familypocket://join?t=' + t;
     document.body.classList.add(android ? 'is-android' : ios ? 'is-ios' : 'is-desktop');
     if (!t) document.body.classList.add('no-code');
   });
@@ -129,12 +130,14 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
 </div>
 
 <div class="only-ios">
-  <p><bdi>MyLilBudgetin</bdi> iPhone-versio ei ole vielä saatavilla. Säilytä tämä linkki:
-  se toimii heti, kun versio julkaistaan.</p>
+  <p>1. Asenna <bdi>MyLilBudget</bdi> App Storesta.</p>
+  <a class="btn" href="https://apps.apple.com/app/id6822458545">App Store</a>
+  <p>2. Palaa tälle sivulle ja napauta alla olevaa painiketta: sovellus avautuu perheeseesi.</p>
+  <a id="open-ios" class="btn" href="#">Avaa MyLilBudget</a>
 </div>
 
 <div class="only-desktop">
-  <p>Avaa tämä linkki Android-puhelimellasi, esimerkiksi tekstiviestistä tai WhatsApp-viestistä,
+  <p>Avaa tämä linkki puhelimellasi (Android tai iPhone), esimerkiksi tekstiviestistä tai WhatsApp-viestistä,
   jolla se lähetettiin sinulle.</p>
 </div>
 

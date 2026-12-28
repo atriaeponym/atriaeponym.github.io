@@ -44,6 +44,7 @@
   document.addEventListener('DOMContentLoaded', function(){
     var code = document.getElementById('code'); if (code) code.textContent = t;
     var open = document.getElementById('open'); if (open) open.href = android ? intent : play;
+    var openIos = document.getElementById('open-ios'); if (openIos) openIos.href = 'familypocket://join?t=' + t;
     document.body.classList.add(android ? 'is-android' : ios ? 'is-ios' : 'is-desktop');
     if (!t) document.body.classList.add('no-code');
   });
@@ -129,11 +130,14 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
 </div>
 
 <div class="only-ios">
-  <p><bdi>MyLilBudget</bdi> 的 iPhone 版本尚未推出。请保留这个链接:版本发布后它就能使用。</p>
+  <p>1. 从 App Store 安装 <bdi>MyLilBudget</bdi>。</p>
+  <a class="btn" href="https://apps.apple.com/app/id6822458545">App Store</a>
+  <p>2. 回到本页面,点一下下面的按钮:应用会打开并进入您的家庭。</p>
+  <a id="open-ios" class="btn" href="#">打开 MyLilBudget</a>
 </div>
 
 <div class="only-desktop">
-  <p>请在您的 Android 手机上打开这个链接,例如从发给您链接的短信或 WhatsApp 消息中打开。</p>
+  <p>请在您的 手机(Android 或 iPhone)上打开这个链接,例如从发给您链接的短信或 WhatsApp 消息中打开。</p>
 </div>
 
 <div class="needs-code">

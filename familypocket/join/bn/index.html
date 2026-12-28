@@ -44,6 +44,7 @@
   document.addEventListener('DOMContentLoaded', function(){
     var code = document.getElementById('code'); if (code) code.textContent = t;
     var open = document.getElementById('open'); if (open) open.href = android ? intent : play;
+    var openIos = document.getElementById('open-ios'); if (openIos) openIos.href = 'familypocket://join?t=' + t;
     document.body.classList.add(android ? 'is-android' : ios ? 'is-ios' : 'is-desktop');
     if (!t) document.body.classList.add('no-code');
   });
@@ -130,12 +131,14 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
 </div>
 
 <div class="only-ios">
-  <p><bdi>MyLilBudget</bdi>-এর আইফোন সংস্করণ এখনও পাওয়া যাচ্ছে না। এই লিঙ্কটি রেখে দিন:
-  প্রকাশিত হলেই এটি কাজ করবে।</p>
+  <p>1. App Store থেকে <bdi>MyLilBudget</bdi> ইনস্টল করুন।</p>
+  <a class="btn" href="https://apps.apple.com/app/id6822458545">App Store</a>
+  <p>2. এই পাতায় ফিরে এসে নিচের বোতামে ট্যাপ করুন: অ্যাপটি আপনার পরিবারে খুলবে।</p>
+  <a id="open-ios" class="btn" href="#">MyLilBudget খুলুন</a>
 </div>
 
 <div class="only-desktop">
-  <p>এই লিঙ্কটি আপনার অ্যান্ড্রয়েড ফোনে খুলুন, যেমন যে SMS বা
+  <p>এই লিঙ্কটি আপনার ফোনে (অ্যান্ড্রয়েড বা আইফোন) খুলুন, যেমন যে SMS বা
   WhatsApp বার্তায় এটি আপনাকে পাঠানো হয়েছে সেখান থেকে।</p>
 </div>
 

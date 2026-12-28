@@ -67,6 +67,7 @@
   document.addEventListener('DOMContentLoaded', function(){
     var code = document.getElementById('code'); if (code) code.textContent = t;
     var open = document.getElementById('open'); if (open) open.href = android ? intent : play;
+    var openIos = document.getElementById('open-ios'); if (openIos) openIos.href = 'familypocket://join?t=' + t;
     document.body.classList.add(android ? 'is-android' : ios ? 'is-ios' : 'is-desktop');
     if (!t) document.body.classList.add('no-code');
   });
@@ -153,12 +154,14 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
 </div>
 
 <div class="only-ios">
-  <p>La version iPhone de <bdi>MonPtitBudget</bdi> n'est pas encore disponible. Gardez ce lien :
-  il fonctionnera dès sa sortie.</p>
+  <p>1. Installez <bdi>MonPtitBudget</bdi> depuis l'App Store.</p>
+  <a class="btn" href="https://apps.apple.com/app/id6822458545">App Store</a>
+  <p>2. Revenez sur cette page et touchez le bouton ci-dessous : l'application s'ouvre dans votre famille.</p>
+  <a id="open-ios" class="btn" href="#">Ouvrir MonPtitBudget</a>
 </div>
 
 <div class="only-desktop">
-  <p>Ouvrez ce lien sur votre téléphone Android, par exemple depuis le SMS ou le message
+  <p>Ouvrez ce lien sur votre téléphone, Android ou iPhone, par exemple depuis le SMS ou le message
   WhatsApp qui vous l'a envoyé.</p>
 </div>
 

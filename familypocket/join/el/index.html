@@ -44,6 +44,7 @@
   document.addEventListener('DOMContentLoaded', function(){
     var code = document.getElementById('code'); if (code) code.textContent = t;
     var open = document.getElementById('open'); if (open) open.href = android ? intent : play;
+    var openIos = document.getElementById('open-ios'); if (openIos) openIos.href = 'familypocket://join?t=' + t;
     document.body.classList.add(android ? 'is-android' : ios ? 'is-ios' : 'is-desktop');
     if (!t) document.body.classList.add('no-code');
   });
@@ -130,12 +131,14 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
 </div>
 
 <div class="only-ios">
-  <p>Η έκδοση του <bdi>MyLilBudget</bdi> για iPhone δεν είναι ακόμη διαθέσιμη. Κρατήστε αυτόν
-  τον σύνδεσμο: θα λειτουργήσει μόλις κυκλοφορήσει.</p>
+  <p>1. Εγκαταστήστε το <bdi>MyLilBudget</bdi> από το App Store.</p>
+  <a class="btn" href="https://apps.apple.com/app/id6822458545">App Store</a>
+  <p>2. Επιστρέψτε σε αυτήν τη σελίδα και πατήστε το κουμπί παρακάτω: η εφαρμογή ανοίγει στην οικογένειά σας.</p>
+  <a id="open-ios" class="btn" href="#">Άνοιγμα του MyLilBudget</a>
 </div>
 
 <div class="only-desktop">
-  <p>Ανοίξτε αυτόν τον σύνδεσμο στο τηλέφωνό σας Android, για παράδειγμα από το SMS ή το μήνυμα
+  <p>Ανοίξτε αυτόν τον σύνδεσμο στο τηλέφωνό σας (Android ή iPhone), για παράδειγμα από το SMS ή το μήνυμα
   WhatsApp που σας τον έστειλε.</p>
 </div>
 

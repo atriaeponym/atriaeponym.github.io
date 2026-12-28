@@ -44,6 +44,7 @@
   document.addEventListener('DOMContentLoaded', function(){
     var code = document.getElementById('code'); if (code) code.textContent = t;
     var open = document.getElementById('open'); if (open) open.href = android ? intent : play;
+    var openIos = document.getElementById('open-ios'); if (openIos) openIos.href = 'familypocket://join?t=' + t;
     document.body.classList.add(android ? 'is-android' : ios ? 'is-ios' : 'is-desktop');
     if (!t) document.body.classList.add('no-code');
   });
@@ -129,12 +130,14 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
 </div>
 
 <div class="only-ios">
-  <p><bdi>MyLilBudget</bdi>의 iPhone 버전은 아직 나오지 않았어요. 이 링크를 보관해 두세요.
-  출시되면 바로 작동해요.</p>
+  <p>1. App Store에서 <bdi>MyLilBudget</bdi>을 설치해 주세요.</p>
+  <a class="btn" href="https://apps.apple.com/app/id6822458545">App Store</a>
+  <p>2. 이 페이지로 돌아와 아래 버튼을 누르면 앱이 열리면서 내 가족으로 들어가요.</p>
+  <a id="open-ios" class="btn" href="#">MyLilBudget 열기</a>
 </div>
 
 <div class="only-desktop">
-  <p>이 링크를 Android 휴대전화에서 열어 주세요. 예를 들어 링크를 보내 준 문자 메시지나 WhatsApp 메시지에서 열 수 있어요.</p>
+  <p>이 링크를 휴대전화(Android 또는 iPhone)에서 열어 주세요. 예를 들어 링크를 보내 준 문자 메시지나 WhatsApp 메시지에서 열 수 있어요.</p>
 </div>
 
 <div class="needs-code">
