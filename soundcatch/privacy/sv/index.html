@@ -95,16 +95,14 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid #26263A;font-size:1
 </div>
 
 <h1>Integritetspolicy — SoundCatch</h1>
-<div class="sub">Senast uppdaterad: 23 oktober 2026</div>
+<div class="sub">Senast uppdaterad: 2 januari 2027</div>
 
 <p>SoundCatch (tidigare ”MP3 Universal Converter” på Mac) är en ljudinspelare för Mac, Windows, iPhone och Android.
 Den spelar in ljudet från en app, eller öppnar en ljud- eller videofil, låter dig klippa bort avsnitt och exporterar
 sedan en fil dit du bestämmer. Den här sidan beskriver varje version.</p>
 
 <div class="box">
-  <p><strong>Det viktigaste:</strong> inga data samlas in, inget konto, ingen reklam, inga verktyg för
-  besöksstatistik. Appen ansluter inte till någon server: ljudet du spelar in, filerna du öppnar och filerna du
-  exporterar stannar på din enhet.</p>
+  <p><strong>Det viktigaste:</strong> inget konto, ingen reklam, ingen besöksmätning, och ingenting skickas till utgivaren. Ljudet du spelar in, filerna du öppnar och filerna du exporterar stannar på din enhet. De enda anslutningarna går via butiken som appen kommer från (Google Play, App Store, Microsoft Store): prenumeration, donationer, förfrågan om betyg och ny version. De beskrivs nedan, enhet för enhet.</p>
 </div>
 
 <h2>Vem är personuppgiftsansvarig</h2>
@@ -140,7 +138,8 @@ Kontakt: <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
   <li><strong>Inställningar och förfrågan om betyg</strong>: precis som på Mac stannar inställningarna på din dator;
       versionen från Microsoft Store ber Windows att visa det officiella betygsfönstret efter den andra lyckade
       exporten, högst en gång var 120:e dag.</li>
-  <li>Inga data samlas in, inget konto, ingen reklam, ingen anslutning till någon server.</li>
+  <li><strong>Donationer (versionen från Microsoft Store)</strong>: när du öppnar fönstret Om ber appen Microsoft Store om listan över erbjudna donationer och deras priser. Om du donerar sker betalningen i Microsoft Stores fönster, med ditt Microsoft-konto; appen får bara veta om donationen gick igenom. En donation låser inte upp något.</li>
+  <li>Ingenting skickas till utgivaren: inget konto, ingen reklam, inga statistikverktyg.</li>
 </ul>
 
 <h2>På iPhone</h2>
@@ -152,7 +151,11 @@ Kontakt: <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
   <li><strong>Filer och videor</strong>: SoundCatch läser bara filen eller videon du väljer (väljarna i iOS, utan
       åtkomst till hela bildbiblioteket). Den exporterade filen hamnar där du bestämmer (Filer eller delning); appen
       behåller ingen kopia.</li>
-  <li>Inga data samlas in, inget konto, ingen reklam, ingen anslutning till någon server.</li>
+  <li><strong>Prenumeration (sedan version 1.25.0)</strong>: den kostnadsfria provperioden på 14 dagar, års- eller månadsprenumerationen, återställning av köp och hanteringen av dem går via App Store, med ditt Apple-konto. För att veta om en prenumeration är aktiv frågar appen StoreKit, Apples köptjänst på iPhone. Betalningen hanteras av Apple enligt Apples egen integritetspolicy; SoundCatch skickar ingenting till utgivaren.</li>
+  <li><strong>Befintliga användare</strong>: via StoreKit läser appen SoundCatchs köpbevis, signerat av Apple, som visar vilken version som installerades först. Om SoundCatch installerades före version 1.25.0 förblir alla funktioner öppna, kostnadsfritt. Denna status sparas på iPhone.</li>
+  <li><strong>Ny version</strong>: vid start och när du återvänder till appen, högst en gång var sjätte timme, frågar SoundCatch Apples offentliga tjänst (itunes.apple.com) efter numret på den senast publicerade versionen. Förfrågan innehåller bara appens identifierare och det land som är inställt på iPhone; som varje internetanslutning visar den din IP-adress för Apple. Om det finns en nyare version visas en banderoll som kan öppna App Store.</li>
+  <li><strong>Förfrågan om betyg</strong>: efter den andra lyckade exporten, högst en gång var 120:e dag, ber appen iOS att visa App Stores officiella betygsfönster. Fönstret hanteras av Apple; appen vet inte om du har gett ett betyg.</li>
+  <li>Ingenting skickas till utgivaren: inget konto, ingen reklam, inga statistikverktyg.</li>
 </ul>
 
 <h2>På Android</h2>
@@ -162,12 +165,14 @@ Kontakt: <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a></p>
       appar (musik, videor, spel), aldrig mikrofonen. En avisering visas så länge inspelningen pågår.</li>
   <li><strong>Filer</strong>: SoundCatch läser bara filen du väljer med Androids väljare och skriver den exporterade
       filen dit du väljer. Inspelningar och arbetskopior stannar i appens privata utrymme på din telefon.</li>
-  <li>Inga data samlas in, inget konto, ingen reklam, ingen anslutning till någon server.</li>
+  <li><strong>Prenumeration (sedan version 1.25.0) och donationer</strong>: den kostnadsfria provperioden på 14 dagar, års- eller månadsprenumerationen, återställning av köp och donationer går via Google Play, med ditt Google-konto. Google Play meddelar appen priserna och om en prenumeration är aktiv; det senaste svaret sparas på telefonen ifall Google Play inte kan svara (högst 7 dagar). Betalningen hanteras av Google enligt Googles egen integritetspolicy; SoundCatch skickar ingenting till utgivaren.</li>
+  <li><strong>Befintliga användare</strong>: en enda gång jämför appen installationsdatumet och datumet för den senaste uppdateringen som Android har för SoundCatch. Om SoundCatch installerades före version 1.25.0 förblir alla funktioner öppna, kostnadsfritt, och Google Play tillfrågas inte om prenumerationen. Denna status sparas bara på telefonen.</li>
+  <li><strong>Ny version och förfrågan om betyg</strong>: vid start och när du återvänder till appen frågar SoundCatch Google Play om det finns en nyare version; i så fall erbjuder en banderoll att ladda ned den via Google Play. Efter den andra lyckade exporten, högst en gång var 120:e dag, ber appen Google Play att visa sitt officiella betygsfönster; Google berättar inte för appen om du har gett ett betyg.</li>
+  <li>Ingenting skickas till utgivaren: inget konto, ingen reklam, inga statistikverktyg.</li>
 </ul>
 
 <h2>Det appen inte skickar</h2>
-<p>Ingenting. Den innehåller inga verktyg för statistik, reklam eller kraschrapporter, och utbyter inga data med
-utgivaren eller med tredje part.</p>
+<p>Ingenting till utgivaren, och ingenting till tredje part utöver utbytet med butiken som beskrivs ovan. Appen innehåller inga verktyg för statistik, reklam eller kraschrapporter, och utgivaren har ingen server som tar emot data från appen.</p>
 
 <h2>Länken ”Rapportera ett problem”</h2>
 <p>Länken öppnar din e-postapp med ett meddelande till utgivaren. Ingenting skickas förrän du själv skickar det;
@@ -178,8 +183,7 @@ utgivaren får då bara det du har skrivit och din e-postadress, och använder d
 lyssnar på.</p>
 
 <h2>Dina rättigheter</h2>
-<p>Eftersom inga personuppgifter samlas in finns det ingenting att se, rätta eller radera hos utgivaren. Frågor:
-<a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a>.</p>
+<p>Eftersom utgivaren inte samlar in några personuppgifter finns det ingenting att se, rätta eller radera hos utgivaren. Dina köp och prenumerationer hanteras av butiken (Google, Apple eller Microsoft): du hanterar dem från ditt konto där. Frågor: <a href="mailto:atria.eponym@gmail.com">atria.eponym@gmail.com</a>.</p>
 
 <footer>© 2026 Atria.Eponym — Alla rättigheter förbehållna</footer>
 
