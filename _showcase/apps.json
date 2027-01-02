@@ -301,7 +301,16 @@
     },
     {
       "id": "parfumpocket",
-      "teaser": {"fr": {"video": "teasers/parfumpocket.mp4", "poster": "teasers/parfumpocket.jpg"}, "en": {"video": "teasers/parfumpocket.mp4", "poster": "teasers/parfumpocket.jpg"}},
+      "teaser": {
+        "fr": {
+          "video": "teasers/parfumpocket.mp4",
+          "poster": "teasers/parfumpocket.jpg"
+        },
+        "en": {
+          "video": "teasers/parfumpocket.mp4",
+          "poster": "teasers/parfumpocket.jpg"
+        }
+      },
       "name": "Perfume Price Tracker",
       "icon": "icons/parfumpocket.png",
       "tagline": {
@@ -348,7 +357,16 @@
     },
     {
       "id": "stockcockpit",
-      "teaser": {"fr": {"video": "teasers/stockcockpit.mp4", "poster": "teasers/stockcockpit.jpg"}, "en": {"video": "teasers/stockcockpit.mp4", "poster": "teasers/stockcockpit.jpg"}},
+      "teaser": {
+        "fr": {
+          "video": "teasers/stockcockpit.mp4",
+          "poster": "teasers/stockcockpit.jpg"
+        },
+        "en": {
+          "video": "teasers/stockcockpit.mp4",
+          "poster": "teasers/stockcockpit.jpg"
+        }
+      },
       "name": "Stock Cockpit",
       "icon": "icons/stockcockpit.png",
       "tagline": {
@@ -455,7 +473,13 @@
         {
           "url": "soundcatch/privacy/"
         }
-      ]
+      ],
+      "teaser": {
+        "fr": {
+          "video": "teasers/soundcatch.mp4",
+          "poster": "teasers/soundcatch.jpg"
+        }
+      }
     },
     {
       "id": "diapo",
@@ -513,11 +537,26 @@
         {
           "url": "diapo/privacy/"
         }
-      ]
+      ],
+      "teaser": {
+        "fr": {
+          "video": "teasers/diapo.mp4",
+          "poster": "teasers/diapo.jpg"
+        }
+      }
     },
     {
       "id": "phototheque",
-      "teaser": {"fr": {"video": "teasers/phototheque-fr.mp4", "poster": "teasers/phototheque-fr.jpg"}, "en": {"video": "teasers/phototheque-en.mp4", "poster": "teasers/phototheque-en.jpg"}},
+      "teaser": {
+        "fr": {
+          "video": "teasers/phototheque-fr.mp4",
+          "poster": "teasers/phototheque-fr.jpg"
+        },
+        "en": {
+          "video": "teasers/phototheque-en.mp4",
+          "poster": "teasers/phototheque-en.jpg"
+        }
+      },
       "name": "Photothèque",
       "icon": "icons/phototheque.png",
       "tagline": {
@@ -571,7 +610,16 @@
     },
     {
       "id": "impostorshield",
-      "teaser": {"fr": {"video": "teasers/impostorshield.mp4", "poster": "teasers/impostorshield.jpg"}, "en": {"video": "teasers/impostorshield.mp4", "poster": "teasers/impostorshield.jpg"}},
+      "teaser": {
+        "fr": {
+          "video": "teasers/impostorshield.mp4",
+          "poster": "teasers/impostorshield.jpg"
+        },
+        "en": {
+          "video": "teasers/impostorshield.mp4",
+          "poster": "teasers/impostorshield.jpg"
+        }
+      },
       "name": {
         "fr": "Bouclier anti-imposteur",
         "en": "Call Impostor Shield"
@@ -676,11 +724,26 @@
         {
           "url": "assistant-retraite/privacy/"
         }
-      ]
+      ],
+      "teaser": {
+        "fr": {
+          "video": "teasers/assistantretraite.mp4",
+          "poster": "teasers/assistantretraite.jpg"
+        }
+      }
     },
     {
       "id": "carburant",
-      "teaser": {"fr": {"video": "teasers/carburant-fr.mp4", "poster": "teasers/carburant-fr.jpg"}, "en": {"video": "teasers/carburant-en.mp4", "poster": "teasers/carburant-en.jpg"}},
+      "teaser": {
+        "fr": {
+          "video": "teasers/carburant-fr.mp4",
+          "poster": "teasers/carburant-fr.jpg"
+        },
+        "en": {
+          "video": "teasers/carburant-en.mp4",
+          "poster": "teasers/carburant-en.jpg"
+        }
+      },
       "name": "Mon Carburant",
       "icon": "icons/carburant.png",
       "tagline": {
@@ -728,7 +791,16 @@
     },
     {
       "id": "yaplusdlait",
-      "teaser": {"fr": {"video": "teasers/yaplusdlait-fr.mp4", "poster": "teasers/yaplusdlait-fr.jpg"}, "en": {"video": "teasers/yaplusdlait-en.mp4", "poster": "teasers/yaplusdlait-en.jpg"}},
+      "teaser": {
+        "fr": {
+          "video": "teasers/yaplusdlait-fr.mp4",
+          "poster": "teasers/yaplusdlait-fr.jpg"
+        },
+        "en": {
+          "video": "teasers/yaplusdlait-en.mp4",
+          "poster": "teasers/yaplusdlait-en.jpg"
+        }
+      },
       "name": "Y'a plus d'lait !",
       "icon": "icons/yaplusdlait.png",
       "tagline": {
@@ -775,7 +847,16 @@
     },
     {
       "id": "squashcall",
-      "teaser": {"fr": {"video": "teasers/squashcall.mp4", "poster": "teasers/squashcall.jpg"}, "en": {"video": "teasers/squashcall.mp4", "poster": "teasers/squashcall.jpg"}},
+      "teaser": {
+        "fr": {
+          "video": "teasers/squashcall.mp4",
+          "poster": "teasers/squashcall.jpg"
+        },
+        "en": {
+          "video": "teasers/squashcall.mp4",
+          "poster": "teasers/squashcall.jpg"
+        }
+      },
       "name": "Squash Call",
       "icon": "icons/squashcall.png",
       "tagline": {
@@ -866,11 +947,27 @@
         {
           "url": "fxy/privacy/"
         }
-      ]
+      ],
+      "teaser": {
+        "fr": {
+          "video": "teasers/fxy.mp4",
+          "poster": "teasers/fxy.jpg",
+          "wide": true
+        }
+      }
     },
     {
       "id": "pronogoooal",
-      "teaser": {"fr": {"video": "teasers/pronogoooal.mp4", "poster": "teasers/pronogoooal.jpg"}, "en": {"video": "teasers/pronogoooal.mp4", "poster": "teasers/pronogoooal.jpg"}},
+      "teaser": {
+        "fr": {
+          "video": "teasers/pronogoooal.mp4",
+          "poster": "teasers/pronogoooal.jpg"
+        },
+        "en": {
+          "video": "teasers/pronogoooal.mp4",
+          "poster": "teasers/pronogoooal.jpg"
+        }
+      },
       "name": "Pronogoooal",
       "icon": "icons/pronogoooal.png",
       "tagline": {
@@ -1025,7 +1122,13 @@
         {
           "url": "remboursements-mutuelle/privacy/"
         }
-      ]
+      ],
+      "teaser": {
+        "fr": {
+          "video": "teasers/remboursements.mp4",
+          "poster": "teasers/remboursements.jpg"
+        }
+      }
     },
     {
       "id": "electricite",
@@ -1073,7 +1176,13 @@
           "url": "electricite/privacy/"
         }
       ],
-      "paid": true
+      "paid": true,
+      "teaser": {
+        "fr": {
+          "video": "teasers/electricite.mp4",
+          "poster": "teasers/electricite.jpg"
+        }
+      }
     },
     {
       "id": "feries-vacances",
@@ -1121,7 +1230,13 @@
           "url": "feries-vacances/privacy/"
         }
       ],
-      "more": "feries-vacances/"
+      "more": "feries-vacances/",
+      "teaser": {
+        "fr": {
+          "video": "teasers/feriesvacances.mp4",
+          "poster": "teasers/feriesvacances.jpg"
+        }
+      }
     },
     {
       "id": "monprochaintel",
@@ -1178,7 +1293,13 @@
           "url": "monprochaintel/privacy/"
         }
       ],
-      "paid": true
+      "paid": true,
+      "teaser": {
+        "fr": {
+          "video": "teasers/monprochaintel.mp4",
+          "poster": "teasers/monprochaintel.jpg"
+        }
+      }
     },
     {
       "id": "pharmaciemaison",
@@ -1224,7 +1345,13 @@
         {
           "url": "pharmaciemaison/confidentialite/"
         }
-      ]
+      ],
+      "teaser": {
+        "fr": {
+          "video": "teasers/pharmaciemaison.mp4",
+          "poster": "teasers/pharmaciemaison.jpg"
+        }
+      }
     },
     {
       "id": "papiers",
@@ -1387,7 +1514,13 @@
         {
           "url": "mes-bus/privacy/"
         }
-      ]
+      ],
+      "teaser": {
+        "fr": {
+          "video": "teasers/mesbus.mp4",
+          "poster": "teasers/mesbus.jpg"
+        }
+      }
     },
     {
       "id": "garde-alternee",
@@ -1433,7 +1566,13 @@
           "url": "garde-alternee/confidentialite/"
         }
       ],
-      "paid": true
+      "paid": true,
+      "teaser": {
+        "fr": {
+          "video": "teasers/gardealternee.mp4",
+          "poster": "teasers/gardealternee.jpg"
+        }
+      }
     },
     {
       "id": "assistantpageemploi",

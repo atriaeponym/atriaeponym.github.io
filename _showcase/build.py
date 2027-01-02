@@ -166,12 +166,12 @@ h1{font-weight:800;font-size:clamp(34px,6vw,52px);line-height:1;margin:0 0 10px;
 .filters button:hover{color:var(--ink);border-color:var(--tile)}
 .filters button[aria-pressed="true"]{color:#1A1206;background:linear-gradient(135deg,#FFCF6E,#F5A623);border-color:transparent;box-shadow:0 4px 18px rgba(245,166,35,.35)}
 .filters em{font-style:normal;opacity:.7;font-size:12px}
-.grid{display:grid;gap:18px}@media (min-width:861px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .app{padding:18px}.grid .app.has-media{grid-template-columns:minmax(0,1fr) 170px;gap:16px;align-items:start}.grid .media{width:170px}.grid .row{gap:8px;padding:8px 10px}.grid .row .pf b{font-size:14px}.grid .row .pf small{font-size:12px}.grid .sb{height:32px}}
-.app.has-media{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:28px;align-items:center}
-.body{display:flex;flex-direction:column;min-width:0}
+.grid{display:grid;gap:18px}@media (min-width:861px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .app{padding:18px}.grid .app.has-media{grid-template-columns:minmax(0,1fr) 170px;gap:16px;align-items:start}.grid .media{width:170px}.grid .row{gap:8px;padding:8px 10px}.grid .row .pf b{font-size:14px}.grid .row .pf{min-width:0}.grid .row .pf small{font-size:12px;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}.grid .sb{height:32px}}
+.app.has-media{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:18px 28px;align-items:start;align-content:start}
+.app>.head{grid-column:1/-1;margin:0}.body{display:flex;flex-direction:column;min-width:0}
 .media{justify-self:center;width:230px}
 .phone{position:relative;border-radius:34px;padding:7px;background:linear-gradient(160deg,#2a3242,#0d1118);box-shadow:0 22px 50px rgba(0,0,0,.6),0 0 40px rgba(245,166,35,.12),inset 0 0 0 1px rgba(255,255,255,.1)}
-.phone video{display:block;width:100%;aspect-ratio:540/1174;border-radius:28px;background:#0d1118;object-fit:cover}
+.grid .app.wide{grid-template-columns:minmax(0,1fr)}.grid .app.wide .media{order:0;width:100%;max-width:520px;grid-row:2}.app.wide .phone{border-radius:16px;padding:6px}.app.wide .phone video{aspect-ratio:16/10;border-radius:11px}.phone video{display:block;width:100%;aspect-ratio:540/1174;border-radius:28px;background:#0d1118;object-fit:cover}
 .example{display:block;text-align:center;color:var(--dim);font-size:12px;margin-top:8px}
 .app{position:relative;display:flex;flex-direction:column;background:linear-gradient(160deg,rgba(26,34,48,.85),rgba(12,17,26,.85));backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--tile);border-radius:22px;padding:22px;overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s}
 .app:before{content:"";position:absolute;width:320px;height:320px;left:-120px;top:-160px;background:radial-gradient(closest-side,rgba(245,166,35,.16),transparent);pointer-events:none}
@@ -217,7 +217,7 @@ footer .visits{font-size:12.5px;margin:14px 0 0;color:var(--dim);opacity:.75}
 footer .visits b{font-weight:650}
 @keyframes fadein{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
 @media (max-width:860px){html,body{overflow-x:clip}.hero{grid-template-columns:1fr}.cloud{height:210px;max-width:300px;width:calc(100% - 40px);margin:0 auto;--k:.7}.orbit{width:380px;height:380px;right:-120px;top:-40px}[dir="rtl"] .orbit{right:auto;left:-120px}}
-@media (max-width:760px){.app.has-media{grid-template-columns:1fr;gap:20px}.media{width:min(230px,70vw);order:-1}}
+@media (max-width:760px){.app.has-media{grid-template-columns:minmax(0,1fr);gap:18px}.app>.head{order:-2}.media{width:min(230px,70vw);order:-1}}
 @media (max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.orbit .moving,.sky{display:none}}
 """
@@ -562,9 +562,11 @@ def card(a: dict, lang: str, T: dict, standalone: bool) -> str:
         links.append(f'<a href="{local(p["url"], lang)}">{html.escape(label)}</a>')
     platforms = " ".join(p["platform"] for p in a["platforms"])
     m = media(a, lang, standalone).replace("{example}", html.escape(T["example"]))
-    return (f'<article class="app{" has-media" if m else ""}" id="{a["id"]}" data-p="{platforms}"><div class="body">'
+    wide = any(tz.get("wide") for tz in a["teaser"].values())   # a computer-only app: its window, not a phone
+    # Romain, 02/01/2027: icon and name on top of every tile, then the animation, on every screen width
+    return (f'<article class="app has-media{" wide" if wide else ""}" id="{a["id"]}" data-p="{platforms}">'
             f'<div class="head"><img src="{html.escape(asset(a["icon"], standalone))}" alt="" width="66" height="66">'
-            f'<h2>{html.escape(name(a, lang))}</h2></div>'
+            f'<h2>{html.escape(name(a, lang))}</h2></div><div class="body">'
             f'<p class="tag">{html.escape(own["tagline"])}</p>'
             f'<div class="chips">{chips}</div>'
             f'<div class="rows">{"".join(row(p, lang, T, standalone) for p in sorted(a["platforms"], key=lambda p: PLATFORMS.index(p["platform"])))}</div>'
@@ -575,6 +577,7 @@ def check(apps: list) -> None:
     for a in apps:
         assert (ROOT / a["icon"]).is_file(), a["icon"]
         assert a["id"] in CATEGORY, a["id"]
+        assert a.get("teaser"), f"{a['id']}: no animation (every tile has one, Romain 02/01/2027)"
         for l, tz in a.get("teaser", {}).items():
             assert l in TEXT and (ROOT / tz["video"]).is_file() and (ROOT / tz["poster"]).is_file(), (a["id"], l)
         for p in a["platforms"]:
